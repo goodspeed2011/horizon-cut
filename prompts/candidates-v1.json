@@ -1,0 +1,636 @@
+{
+  "version": 1,
+  "note": "Subjects whose top outline is naturally a convex arc. Prompts are composed by tools/prompt_sheet.py.",
+  "subjects": [
+    {
+      "id": "01-dalhangari",
+      "name_ko": "백자 달항아리",
+      "name_en": "white porcelain moon jar",
+      "name_zh": "白瓷月亮罐",
+      "kind": "still",
+      "subject": "A Joseon white porcelain moon jar (dalhangari): a large, plain, round jar about 40 cm tall, made by joining two thrown halves at the belly, so its outline is slightly uneven and one side sags a little. Milk-white glaze with a soft, low sheen and a few faint stains from use; no decoration of any kind. A short, low rim at the mouth; the mouth is about half as wide as the belly.",
+      "arc": "the upper half of the jar, from the widest part of the belly up over the shoulders to the short rim",
+      "below": "the white body of the jar",
+      "above": "a plain, dark warm-grey wall, evenly lit",
+      "light": "Soft daylight from one side, so the curve shades gently from light into shadow.",
+      "avoid": [
+        "a perfectly symmetrical sphere",
+        "any painted or carved pattern",
+        "a tall narrow neck, a lid or handles",
+        "a glossy enamel or plastic look",
+        "a wooden stand",
+        "seals or inscriptions"
+      ]
+    },
+    {
+      "id": "02-daereungwon",
+      "name_ko": "경주 대릉원",
+      "name_en": "Silla burial mound at Daereungwon, Gyeongju",
+      "name_zh": "庆州大陵苑古坟",
+      "kind": "still",
+      "subject": "One of the great grass-covered burial mounds of the Silla kings at Daereungwon in Gyeongju: a low, wide, smooth dome of closely mown grass, three to four times as wide as it is tall, rising straight from a flat lawn. Nothing stands on the mound: no trees, stones, steps, paths or people.",
+      "arc": "the skyline of the single mound, seen from the side at eye level",
+      "below": "the mown green grass of the mound",
+      "above": "open sky with a thin morning haze",
+      "light": "Early morning, low sun from one side, pale blue sky.",
+      "avoid": [
+        "a pointed hill or a pyramid",
+        "gravestones, stairs, gates or statues",
+        "a keyhole-shaped mound",
+        "long wild grass",
+        "anyone on the mound"
+      ],
+      "moves": "mist drifting, cloud shadow crossing the grass"
+    },
+    {
+      "id": "03-seungseongyo",
+      "name_ko": "순천 선암사 승선교",
+      "name_en": "Seungseon Bridge, Seonam Temple",
+      "name_zh": "仙岩寺升仙桥（石拱桥）",
+      "kind": "video",
+      "subject": "Seungseon Bridge at Seonam Temple in Suncheon: a single semicircular arch of long, weathered granite blocks spanning a rocky mountain stream, its feet resting directly on the natural bedrock, with rough stone masonry above the arch. A small carved stone dragon head juts downward from the centre of the underside of the arch. Forest all around.",
+      "arc": "the underside of the stone arch, seen from the stream bed looking straight through the bridge",
+      "below": "the opening of the arch: the stream, wet boulders and the forest beyond, softly out of focus",
+      "above": "the granite blocks of the arch and the stonework over it",
+      "light": "Overcast forest light; a few fallen autumn leaves on the water.",
+      "avoid": [
+        "railings, steps, stone lions, lanterns or steles",
+        "a red wooden bridge",
+        "several arches or built piers",
+        "any carved writing"
+      ],
+      "moves": "the stream flowing, reflections trembling, a leaf falling"
+    },
+    {
+      "id": "04-choga",
+      "name_ko": "순천 낙안읍성 초가",
+      "name_en": "thatched roof, Naganeupseong",
+      "name_zh": "乐安邑城的草屋顶",
+      "kind": "still",
+      "subject": "The rice-straw thatched roof of a small farmhouse in the Naganeupseong folk village in Suncheon: a thick, rounded, hump-like roof of layered straw with a straw ridge cap along the top, held down by straw ropes; a blunt, low outline, the eaves straight and not turned up, no tiles. A few pale green round gourds on vines lie on the slope of the thatch, below the top.",
+      "arc": "the rounded top of the thatched roof, seen from the side",
+      "below": "golden-brown weathered straw thatch with its ropes",
+      "above": "a clear, pale autumn sky",
+      "light": "Warm late-afternoon sun.",
+      "avoid": [
+        "a tall steep thatch like a Japanese gassho house or an English cottage",
+        "upturned roof corners or roof tiles",
+        "red pillars or painted eaves",
+        "a dense square rope net over the roof",
+        "hourglass-shaped gourds or pumpkins",
+        "writing on doors"
+      ]
+    },
+    {
+      "id": "05-jangdok-snow",
+      "name_ko": "눈 내린 장독대",
+      "name_en": "sauce jar under snow",
+      "name_zh": "雪后的酱缸",
+      "kind": "video",
+      "subject": "A large Korean onggi jar for fermenting soy sauce, standing on a jangdokdae (the low stone platform for sauce jars in the back yard of a house) just after snowfall: a yellowish-brown glazed earthenware jar with a swelling belly, covered by its own lid, an upturned shallow earthenware dish much wider at the rim than at the base. A thick cap of fresh snow lies on the lid and the shoulders, while the dark sides of the jar stay bare. Other jars of different sizes stand behind, out of focus.",
+      "arc": "the snow-capped lid and shoulders of the nearest jar, at eye level",
+      "below": "the snow cap and the dark brown glazed shoulder of the jar",
+      "above": "the dim back yard, blurred: a dark stone wall and bare branches, with light snow falling",
+      "light": "Blue-grey winter daylight.",
+      "avoid": [
+        "blue-and-white porcelain jars",
+        "wine jars sealed with clay or red paper",
+        "wooden, straw, glass or plastic lids",
+        "any characters written on the jars",
+        "jars in a perfectly regular grid",
+        "jet-black or red clay"
+      ],
+      "moves": "snow falling, a little snow sliding off the lid"
+    },
+    {
+      "id": "06-hallasan",
+      "name_ko": "운해 위의 한라산",
+      "name_en": "Hallasan above a sea of clouds",
+      "name_zh": "云海上的汉拿山",
+      "kind": "video",
+      "subject": "Hallasan on Jeju Island seen from far away above a sea of clouds: a very wide, very gently sloping shield volcano whose ridges run out evenly to east and west. At the centre of the summit there is a short, steeper rocky step, the crater wall, not a sharp peak; a few small rounded cinder cones show as bumps on the slopes. No snow cap, no smoke.",
+      "arc": "the whole skyline of the mountain",
+      "below": "the dark blue-green mountain and, lower down, a flat white sea of clouds hiding its foot",
+      "above": "a clear dawn sky, pale orange near the mountain and fading to blue",
+      "light": "First light, just before sunrise.",
+      "avoid": [
+        "a symmetrical pointed cone like Mount Fuji",
+        "a snow cap",
+        "jagged alpine peaks",
+        "smoke or an eruption",
+        "gates, shrines or towers",
+        "a mountain drawn too steep and too tall"
+      ],
+      "moves": "the clouds flowing slowly, the light warming"
+    },
+    {
+      "id": "07-yongnuni",
+      "name_ko": "용눈이오름",
+      "name_en": "ridge of Yongnuni Oreum, Jeju",
+      "name_zh": "龙眼岳的棱线",
+      "kind": "video",
+      "subject": "The ridge of Yongnuni Oreum, a low grass-covered volcanic cone in eastern Jeju: a soft, treeless, grassy ridge line against the sky, the tall autumn grass bending one way in the wind. One tiny walker in a dark jacket, seen from far away as a small silhouette with no visible face, follows the path along the top of the ridge, a little to one side of its highest point.",
+      "arc": "one smooth section of the ridge, seen from the side through a long lens",
+      "below": "the grass slope",
+      "above": "a wide, bright, overcast sky",
+      "light": "Soft, low afternoon light.",
+      "avoid": [
+        "high mountains or open prairie",
+        "trees, pavilions, fences or wind turbines on the ridge",
+        "horses",
+        "a close view of the walker"
+      ],
+      "people": "One tiny distant walker only, as a silhouette; no face visible.",
+      "moves": "grass waving, the walker moving along the ridge"
+    },
+    {
+      "id": "08-songpyeon",
+      "name_ko": "송편",
+      "name_en": "songpyeon rice cake",
+      "name_zh": "松饼（中秋米糕）",
+      "kind": "still",
+      "subject": "A songpyeon, the half-moon-shaped rice cake steamed on pine needles for the Chuseok harvest festival: smooth rice dough with a soft sheen, a plump curved back on one side and a pinched seam on the other, in a pale natural colour (white or soft mugwort green), with faint marks of pine needles on its surface. It rests on a bed of fresh green pine needles in a steamer; more cakes lie behind, out of focus.",
+      "arc": "the plump curved back of the nearest cake, in a macro side view",
+      "below": "the pale rice cake",
+      "above": "the dim inside of the steamer, blurred, with a little steam",
+      "light": "Soft window light from one side.",
+      "avoid": [
+        "thin pleated dumplings",
+        "Japanese mochi or dango",
+        "bright candy colours",
+        "bamboo leaves or baking paper",
+        "a coating of bean or sesame powder",
+        "a dish of soy sauce"
+      ]
+    },
+    {
+      "id": "09-gobongbap",
+      "name_ko": "고봉밥",
+      "name_en": "heaped bowl of rice",
+      "name_zh": "冒尖的一碗米饭",
+      "kind": "still",
+      "subject": "A bowl of freshly cooked white rice heaped high above the rim (gobong-bap): short, round, sticky grains piled into a steaming dome, in a traditional Korean brass rice bowl with low walls and a mouth slightly wider than its base, softly gleaming. Nothing is stuck into the rice.",
+      "arc": "the dome of rice rising above the rim of the bowl, in a level side view",
+      "below": "the white rice and, in the bottom corners, the brass rim of the bowl",
+      "above": "a dark wooden room, blurred, with thin steam rising",
+      "light": "Warm light from one side.",
+      "avoid": [
+        "chopsticks or a spoon standing upright in the rice",
+        "a Japanese rice bowl with wooden chopsticks",
+        "long loose grains",
+        "a huge soup bowl or a blue-and-white bowl",
+        "toppings such as egg or seaweed",
+        "a lidded stainless-steel bowl"
+      ],
+      "moves": "steam rising"
+    },
+    {
+      "id": "10-gamasot",
+      "name_ko": "가마솥",
+      "name_en": "cast-iron cauldron on the hearth",
+      "name_zh": "灶上的铸铁大锅",
+      "kind": "video",
+      "subject": "A gamasot, the heavy black cast-iron cauldron of a traditional Korean kitchen, set into a hearth of clay and stone: its domed cast-iron lid, slightly wider than the pot, oiled to a dull black shine, with a small iron knob at its centre. Steam escapes around the edge of the lid. Seen from a little above, so that the knob sits inside the silhouette and not on the skyline.",
+      "arc": "the domed top of the iron lid",
+      "below": "the black iron lid",
+      "above": "the smoke-darkened earthen wall of the kitchen, with white steam drifting up",
+      "light": "Warm firelight from below and soft daylight from a doorway at one side.",
+      "avoid": [
+        "a wooden lid",
+        "a wide flange round the pot with a wooden lid, like a Japanese rice pot",
+        "an open wok or a three-legged cauldron",
+        "a hanging cauldron",
+        "cast letters or marks on the lid",
+        "tiled or gas stoves"
+      ],
+      "moves": "steam escaping round the lid, firelight flickering"
+    },
+    {
+      "id": "11-dolhareubang",
+      "name_ko": "돌하르방",
+      "name_en": "dol hareubang, Jeju guardian statue",
+      "name_zh": "济州石头爷爷",
+      "kind": "still",
+      "subject": "A dol hareubang, the old guardian statue of Jeju Island, carved from dark grey porous basalt: on its head a round, brimless cap; below the cap, just inside the bottom of the frame, large round bulging eyes. Rough, pitted volcanic stone.",
+      "arc": "the rounded top of the statue's stone cap, seen from the front at eye level",
+      "below": "the dark pitted basalt of the cap and the brow",
+      "above": "an even, bright, overcast sky",
+      "light": "Flat, soft daylight.",
+      "avoid": [
+        "an Easter Island head",
+        "a smooth, grinning souvenir cartoon",
+        "red cloth bibs",
+        "pale granite",
+        "a pointed hat",
+        "carved writing"
+      ]
+    },
+    {
+      "id": "12-jwibulnori",
+      "name_ko": "쥐불놀이",
+      "name_en": "jwibulnori, whirling fire can",
+      "name_zh": "甩火罐",
+      "kind": "video",
+      "subject": "Jwibulnori, the Korean first-full-moon custom of whirling a small perforated tin can of burning embers on a wire: a long-exposure photograph at night in an open, harvested rice field, where the whirling can draws one large ring of orange fire with sparks flying outward. The person swinging it is a small black silhouette in modern winter clothes at the centre of the ring, face not visible.",
+      "arc": "the upper half of the ring of fire",
+      "below": "the glowing ring, the flying sparks and the dark silhouette inside it",
+      "above": "a black night sky",
+      "light": "Night; the fire is the only light.",
+      "avoid": [
+        "a fire-dance show or steel-wool photography with dense, even sparks",
+        "hand-held fireworks",
+        "traditional costume",
+        "a city square or a beach",
+        "a floating neon ring"
+      ],
+      "people": "One small black silhouette only; no face visible.",
+      "moves": "the fire can circling, sparks flying off"
+    },
+    {
+      "id": "13-tewak",
+      "name_ko": "제주 해녀의 테왁",
+      "name_en": "tewak, float of a Jeju woman diver",
+      "name_zh": "海女的浮球",
+      "kind": "video",
+      "subject": "A tewak, the round float that a Jeju haenyeo (woman diver) leaves on the surface while she works below, drifting alone on the open sea: an orange cloth-covered foam ball about the size of a large gourd, bound with rope; under it, half seen through the water, hangs a net bag with a hoop at its mouth. No diver in view.",
+      "arc": "the half of the float that rides above the water, seen from just above the surface",
+      "below": "the orange float and the dark blue-green swell around it",
+      "above": "a pale, hazy sky over a low sea horizon",
+      "light": "Bright overcast morning light on the water.",
+      "avoid": [
+        "a lifebuoy ring",
+        "a string of plastic net buoys",
+        "a bamboo basket",
+        "divers with air tanks",
+        "any person"
+      ],
+      "moves": "the swell lifting and dropping the float, small splashes"
+    },
+    {
+      "id": "14-busan-fireworks",
+      "name_ko": "부산불꽃축제",
+      "name_en": "Busan Fireworks Festival",
+      "name_zh": "釜山烟火节",
+      "kind": "video",
+      "subject": "The Busan Fireworks Festival at Gwangalli Beach: one huge spherical firework shell bursting in the night sky into a single, perfectly round dome of golden trails, above the Gwangan Bridge, a long double-deck suspension bridge lit along its length; reflections on the dark bay.",
+      "arc": "the upper half of the single great burst",
+      "below": "the glittering trails of the burst and, small at the very bottom, the lit bridge and its reflection",
+      "above": "a black night sky with a little drifting smoke",
+      "light": "Night.",
+      "avoid": [
+        "many small scattered bursts with no main one",
+        "a cable-stayed bridge or a red bridge",
+        "writing or pictures drawn by drones",
+        "palm trees",
+        "festival stalls and paper lanterns"
+      ],
+      "moves": "the burst opening, spreading and falling"
+    },
+    {
+      "id": "15-wafer",
+      "name_ko": "반도체 웨이퍼",
+      "name_en": "silicon semiconductor wafer",
+      "name_zh": "半导体晶圆",
+      "kind": "still",
+      "subject": "A 300 mm silicon semiconductor wafer lying flat in a clean room: a thin, mirror-polished disc whose surface is a regular grid of identical square chips separated by fine scribe lines, with incomplete chips along the round edge; rainbow diffraction colours sweep across the grid.",
+      "arc": "the far edge of the round wafer, seen at a low, slanting angle",
+      "below": "the gridded, iridescent surface of the wafer",
+      "above": "a soft, even, dark neutral background",
+      "light": "Cool, even light with one bright reflection crossing the disc.",
+      "avoid": [
+        "a green printed circuit board with copper tracks",
+        "round or uneven chips",
+        "a thick plate or a vinyl record",
+        "printed marks, logos or numbers",
+        "bare fingers on the surface",
+        "glowing science-fiction circuitry"
+      ],
+      "moves": "a reflection sweeping across the grid"
+    },
+    {
+      "id": "16-insubong",
+      "name_ko": "북한산 인수봉",
+      "name_en": "Insubong granite peak, Bukhansan",
+      "name_zh": "北汉山仁寿峰",
+      "kind": "still",
+      "subject": "Insubong, the bare pale-grey granite peak of Bukhansan on the northern edge of Seoul: a massive, smooth rock dome with steep walls streaked by dark water stains, a few small pines clinging to cracks low on its flanks.",
+      "arc": "the rounded summit of the granite dome, seen from a neighbouring ridge",
+      "below": "bare pale granite",
+      "above": "a clear, cold blue sky",
+      "light": "Low morning sun raking across the rock.",
+      "avoid": [
+        "a half dome cut away on one side",
+        "a sugarloaf rising from a bay",
+        "pavilions, stairs, temples, flags or carved characters on the rock",
+        "red sandstone",
+        "a forest of stone pillars",
+        "climbers"
+      ]
+    },
+    {
+      "id": "17-sanbangsan",
+      "name_ko": "산방산",
+      "name_en": "Sanbangsan lava dome, Jeju",
+      "name_zh": "济州山房山",
+      "kind": "still",
+      "subject": "Sanbangsan on the south-west coast of Jeju Island: a single bell-shaped lava dome about 395 m high, rising alone from the coastal plain with no ridge attached to it; steep shoulders and a rounded top without a crater; bare grey rock walls with vertical columnar joints and honeycomb weathering, scrub and low trees elsewhere. A strip of yellow canola flowers runs along the very bottom of the picture.",
+      "arc": "the rounded top of the mountain, seen from the plain through a long lens",
+      "below": "the grey rock and dark green scrub of the dome",
+      "above": "a clear, pale blue sky",
+      "light": "Clear early-spring morning.",
+      "avoid": [
+        "a cone with a crater or smoke",
+        "a symmetrical snow-capped cone",
+        "a row of limestone pinnacles",
+        "a flat-topped, crown-shaped crater",
+        "statues, wind turbines or signboards",
+        "temples or Buddha figures",
+        "visitors in the flower field"
+      ]
+    },
+    {
+      "id": "18-chwihyanggyo",
+      "name_ko": "경복궁 향원정 취향교",
+      "name_en": "Chwihyanggyo footbridge, Gyeongbokgung",
+      "name_zh": "景福宫香远亭的醉香桥",
+      "kind": "still",
+      "subject": "Chwihyanggyo, the footbridge to the Hyangwonjeong pavilion in Gyeongbokgung Palace in Seoul, as restored in 2021: a slender, white-painted wooden footbridge rising in one gentle arch over a lotus pond, with a low white wooden railing. Nobody is on it.",
+      "arc": "the top line of the white arched bridge and its railing, seen from the side across the water",
+      "below": "the white wooden bridge and, under it, the dark still water of the pond",
+      "above": "the soft, out-of-focus green of trees on the far bank",
+      "light": "Quiet overcast morning.",
+      "avoid": [
+        "a vermilion Japanese drum bridge",
+        "a stone arch bridge or a zigzag bridge",
+        "a flat bridge on stone piers",
+        "red paint or many-coloured painted eaves on the bridge",
+        "carp, swan boats or fountains",
+        "visitors on the bridge"
+      ]
+    },
+    {
+      "id": "19-chamoe",
+      "name_ko": "참외",
+      "name_en": "chamoe, Korean yellow melon",
+      "name_zh": "韩国甜瓜",
+      "kind": "still",
+      "subject": "A chamoe, the Korean yellow melon: an oval, smooth-skinned fruit about 15 cm long, deep yellow, with evenly spaced white grooves running lengthwise from the stem end to the blossom end; no netting on the skin. It lies on its side on a wooden table.",
+      "arc": "the upper outline of the melon lying on its side, in a macro side view, with the white grooves following the curve",
+      "below": "the yellow skin with its white grooves",
+      "above": "a plain, dark blue-grey background",
+      "light": "Soft daylight from a window at one side.",
+      "avoid": [
+        "a netted melon or a green melon",
+        "a round ball without grooves",
+        "green stripes like a watermelon",
+        "deep ribs like a pumpkin",
+        "stickers, labels or printed boxes",
+        "a cut fruit with orange flesh"
+      ]
+    },
+    {
+      "id": "20-anbandegi",
+      "name_ko": "강릉 안반데기",
+      "name_en": "Anbandegi highland cabbage field",
+      "name_zh": "江陵安盘德高冷地白菜田",
+      "kind": "still",
+      "subject": "Anbandegi in Gangneung, a highland vegetable field about 1,100 m above the sea: a steep, rounded hilltop entirely covered with long parallel rows of deep-green napa cabbages in dark soil, in late August. No machines, no people.",
+      "arc": "the crest of the cabbage-covered hill against the sky, seen from below",
+      "below": "the rows of cabbages running over the hill",
+      "above": "a wide summer sky with a few high clouds",
+      "light": "Early morning light with a little mist.",
+      "avoid": [
+        "tea bushes or terraces",
+        "wheat or lavender fields",
+        "round white cabbages or plain grass",
+        "flat land",
+        "tractors or irrigation machines",
+        "rows that form concentric circles",
+        "wind turbines on the crest"
+      ]
+    },
+    {
+      "id": "21-cheongbori",
+      "name_ko": "고창 청보리밭",
+      "name_en": "green barley field, Gochang",
+      "name_zh": "高敞青麦田",
+      "kind": "video",
+      "subject": "The green barley fields of Gochang in late April: a gently rounded hill covered from edge to edge with dense, knee-high green barley, rippling in the wind. No paths, no buildings.",
+      "arc": "the crest of the barley-covered hill against the sky, seen from low down among the stalks",
+      "below": "the green barley",
+      "above": "a clear spring sky",
+      "light": "Bright late-morning sun.",
+      "avoid": [
+        "golden ripe grain",
+        "flooded rice paddies or terraces",
+        "cypress trees or patchwork hills",
+        "windmills or red-roofed farmhouses",
+        "festival flags or banners"
+      ],
+      "moves": "waves of wind running across the barley"
+    },
+    {
+      "id": "22-sobaeksan",
+      "name_ko": "소백산 능선",
+      "name_en": "grassy ridge of Sobaeksan",
+      "name_zh": "小白山的草甸棱线",
+      "kind": "still",
+      "subject": "The main ridge of Sobaeksan in early June: a smooth, treeless, grass-covered summit at about 1,400 m, fresh green, with low clumps of royal azalea in pale pink bloom scattered on the slope below the crest; far away and lower, layer after layer of blue mountains.",
+      "arc": "the rounded grassy summit against the sky, seen from a neighbouring high point",
+      "below": "the green grass slope with its pale pink azalea clumps",
+      "above": "a clear sky with thin haze",
+      "light": "Soft morning light.",
+      "avoid": [
+        "bright red or purple azaleas, or a whole slope painted with flowers",
+        "alpine rock peaks or snow",
+        "trees on the crest",
+        "sheep",
+        "an observatory dome",
+        "boardwalks or stairs on the crest"
+      ]
+    },
+    {
+      "id": "23-jeju-choga",
+      "name_ko": "제주 초가",
+      "name_en": "rope-tied thatched roof, Jeju",
+      "name_zh": "济州草屋（绳网压顶）",
+      "kind": "still",
+      "subject": "The roof of a traditional thatched house on Jeju Island: a low, gently sloping hipped roof thatched with wild grass and tied down against the wind by thick straw ropes laid crosswise like a chequerboard; below the eaves, a wall of rough, dark grey, porous basalt stones.",
+      "arc": "the low rounded top of the thatched roof, seen from the front at eye level",
+      "below": "the weathered thatch under its square grid of ropes",
+      "above": "a windy grey-blue sky",
+      "light": "Overcast, windy day.",
+      "avoid": [
+        "thick, bulging golden rice-straw thatch",
+        "a diagonal net, a fishing net or wire mesh",
+        "a tall steep thatch",
+        "roof tiles or upturned corners",
+        "neat cut-stone or brick walls",
+        "statues, tangerine trees and other souvenirs crowded in",
+        "name boards"
+      ]
+    },
+    {
+      "id": "24-dolmen",
+      "name_ko": "고창 고인돌",
+      "name_en": "dolmen at Gochang",
+      "name_zh": "高敞支石墓",
+      "kind": "still",
+      "subject": "A Bronze Age dolmen at Gochang: a huge, thick, rounded natural boulder used as a capstone, several metres across, resting low on a few small stones so that it sits only a few tens of centimetres above the ground; rough, uncarved, weathered rock. Grass around it, low hills behind.",
+      "arc": "the rounded top of the capstone against the sky, seen from very low down, close to the ground",
+      "below": "the rough grey rock of the capstone",
+      "above": "a pale sky",
+      "light": "Low evening sun raking over the rock.",
+      "avoid": [
+        "a table-shaped dolmen with a thin slab on two tall uprights",
+        "a ring of standing stones",
+        "a polished egg or a perfect hemisphere",
+        "carvings, ropes or offerings",
+        "fences, signs or visitors",
+        "anyone on the stone"
+      ]
+    },
+    {
+      "id": "25-dangsan-tree",
+      "name_ko": "당산나무 (느티나무)",
+      "name_en": "village guardian zelkova",
+      "name_zh": "村口的老榉树",
+      "kind": "still",
+      "subject": "A dangsan namu, the old guardian tree at the entrance of a Korean village: one very old, broad zelkova in full summer leaf, its dense crown wider than the tree is tall. Nothing is tied to it and nothing is placed under it.",
+      "arc": "the outline of the top of the leafy crown against the sky",
+      "below": "the dense dark-green foliage of the crown",
+      "above": "a bright, hazy summer sky",
+      "light": "Still light of a summer noon.",
+      "avoid": [
+        "a pine, a ginkgo, a cherry tree or a banyan",
+        "a crown clipped into a perfect ball",
+        "shrine gates, stone lanterns or incense burners under the tree",
+        "red ribbons, lanterns or wishing plaques",
+        "worshippers"
+      ]
+    },
+    {
+      "id": "26-potters-wheel",
+      "name_ko": "물레 성형",
+      "name_en": "clay on the potter's wheel",
+      "name_zh": "拉坯：陶轮上的湿泥",
+      "kind": "video",
+      "subject": "Throwing porcelain clay on a potter's wheel in a Korean ceramics workshop: a wet, glistening lump of pale clay being centred into a smooth dome in the middle of the spinning wheel head, with fine concentric finger lines on its surface; two clay-covered hands close in from the left and the right, only the fingers in view.",
+      "arc": "the rounded top of the wet clay dome, in a level side view",
+      "below": "the wet pale clay and, at the sides, the potter's muddy fingers",
+      "above": "the dark, blurred workshop",
+      "light": "Daylight from a side window.",
+      "avoid": [
+        "a machine with a crank or a belt",
+        "four hands",
+        "shelves of blue-and-white porcelain, tea bowls or teapots behind",
+        "dry, cracked clay like dough",
+        "a wrong number of fingers"
+      ],
+      "people": "Hands only; no face and no body in view.",
+      "moves": "the wheel turning, the clay rising slightly under the hands"
+    },
+    {
+      "id": "27-jeju-dolphins",
+      "name_ko": "제주 남방큰돌고래",
+      "name_en": "Jeju bottlenose dolphins",
+      "name_zh": "济州的印太瓶鼻海豚",
+      "kind": "video",
+      "subject": "An Indo-Pacific bottlenose dolphin of the small resident population off the coast of Jeju Island, surfacing to breathe: the dark grey back rolling out of the water in one curve, with the dorsal fin on top of it; a second back just behind. Open sea, no boats.",
+      "arc": "the back of the nearest dolphin as it rolls out of the water, seen from the side, close to the surface",
+      "below": "the wet dark-grey back and the blue-grey water around it",
+      "above": "a pale sky over the sea",
+      "light": "Overcast morning, soft light on the water.",
+      "avoid": [
+        "an orca or a finless porpoise",
+        "a leap, a trick or a ball",
+        "a shark's fin",
+        "numbers or marks on the fin",
+        "tropical turquoise water",
+        "nets or lines on the animal",
+        "boats or swimmers"
+      ],
+      "moves": "the back rolling forward and sinking, water running off it"
+    },
+    {
+      "id": "28-suncheonman-reeds",
+      "name_ko": "순천만 원형 갈대 군락",
+      "name_en": "round reed beds, Suncheon Bay",
+      "name_zh": "顺天湾的圆形芦苇丛",
+      "kind": "still",
+      "subject": "The round reed beds of Suncheon Bay, seen from a hill above the tidal flat: a dense, almost circular island of reeds standing alone on the bare grey mud, its edge slightly ragged, golden-brown in autumn; shallow water and other round reed beds far off.",
+      "arc": "the far edge of one round reed bed, seen from high up at a slant, so that the circle flattens into a broad arc",
+      "below": "the golden-brown reeds",
+      "above": "smooth grey mudflat and a band of still water reflecting the evening sky",
+      "light": "Low evening light.",
+      "avoid": [
+        "crop circles or round irrigated fields",
+        "a perfect circle as if drawn with compasses",
+        "floating round leaves",
+        "a sand beach or a blue sea",
+        "boardwalks and visitors",
+        "a red beach"
+      ]
+    },
+    {
+      "id": "29-banghwa-bridge",
+      "name_ko": "방화대교",
+      "name_en": "Banghwa Bridge, Han River",
+      "name_zh": "汉江傍花大桥",
+      "kind": "still",
+      "subject": "Banghwa Bridge over the Han River in Seoul: the long red steel arch truss at the middle of a low, very long road bridge, the arch rising above the deck as a lattice of steel chords and diagonals; the wide, calm river below.",
+      "arc": "the top chord of the steel arch, seen from the side from the river bank",
+      "below": "the steel lattice of the arch and the deck passing through it",
+      "above": "a calm sky just after sunset",
+      "light": "Dusk.",
+      "avoid": [
+        "a grey arch with stone towers at its ends",
+        "a suspension or cable-stayed bridge with towers and cables",
+        "a stone arch or a solid concrete arch",
+        "an arch as tall as a rainbow",
+        "signs, number plates or lettering",
+        "skyscrapers along both banks"
+      ]
+    },
+    {
+      "id": "30-deogyusan-snow",
+      "name_ko": "덕유산 향적봉 능선의 눈꽃",
+      "name_en": "rime ice on Deogyusan",
+      "name_zh": "德裕山棱线的雾凇",
+      "kind": "still",
+      "subject": "The summit ridge of Deogyusan in midwinter: a broad, rounded, snow-covered crest at about 1,600 m, its low shrubs and small yews coated in white rime ice, frost crystals grown on every twig rather than heaps of snow.",
+      "arc": "the rounded snow-covered crest against the sky",
+      "below": "the snow slope with its rime-coated shrubs",
+      "above": "a deep, clear blue winter sky",
+      "light": "Sharp morning sun.",
+      "avoid": [
+        "whole trees swallowed into snow monsters",
+        "rocky alpine peaks or spruce forest",
+        "neat Christmas-tree cones",
+        "icicles",
+        "skiers, lifts or pistes",
+        "temples or pavilions on the summit"
+      ]
+    },
+    {
+      "id": "31-yut",
+      "name_ko": "윷",
+      "name_en": "yut sticks",
+      "name_zh": "掷柶游戏的木棍",
+      "kind": "still",
+      "subject": "Yut sticks, the four half-round wooden sticks thrown in the Korean game yutnori: short sticks of pale hardwood, thicker in the middle and slightly tapered towards the ends, round on the back and flat on the belly, their edges worn smooth. One lies in front, flat side down, on a mat; the other three lie behind it, out of focus.",
+      "arc": "the rounded back of the nearest stick, in a macro side view along its length",
+      "below": "the pale wood of the stick",
+      "above": "the blurred sticks and the dim room behind",
+      "light": "Warm lamp light from one side.",
+      "avoid": [
+        "round chopsticks or bamboo slips",
+        "dice, tiles or cards",
+        "more or fewer than four sticks",
+        "any letters, characters or numbers on the wood",
+        "red or gold lacquer",
+        "a go board"
+      ]
+    }
+  ]
+}

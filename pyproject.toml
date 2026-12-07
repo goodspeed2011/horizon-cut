@@ -1,0 +1,13 @@
+[project]
+name = "korea-film"
+version = "0.0.0"
+description = "Tools for a short film cut on a shared arc line: measuring, prompts, locking, rendering, cost logging."
+requires-python = ">=3.11"
+dependencies = ["numpy>=2", "pillow>=11"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tools"]

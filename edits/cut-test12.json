@@ -1,0 +1,95 @@
+{
+ "fps": 25,
+ "size": [
+  1920,
+  1080
+ ],
+ "line": 0.5,
+ "centre": 0.5,
+ "background": "#0B1020",
+ "shots": [
+  {
+   "file": "01-full-moon.png",
+   "frames": 30,
+   "push": 0.03
+  },
+  {
+   "file": "02-dalhangari.png",
+   "frames": 25,
+   "push": 0.03
+  },
+  {
+   "file": "05-seoul-moon.png",
+   "frames": 20,
+   "push": 0.03
+  },
+  {
+   "file": "04-daereungwon.png",
+   "frames": 12
+  },
+  {
+   "file": "03-wafer.png",
+   "frames": 12
+  },
+  {
+   "file": "06-celadon-cranes-b.png",
+   "frames": 12
+  },
+  {
+   "file": "07-propeller.png",
+   "frames": 12
+  },
+  {
+   "file": "08-najeon.png",
+   "frames": 12
+  },
+  {
+   "file": "09-ramyeon.png",
+   "frames": 12
+  },
+  {
+   "file": "10-minhwa-tiger.png",
+   "frames": 12
+  },
+  {
+   "file": "11-dalgona.png",
+   "frames": 12
+  },
+  {
+   "file": "12-gat.png",
+   "frames": 12
+  }
+ ],
+ "caption": {
+  "words": [
+   "어디에나",
+   "달이",
+   "뜬다"
+  ],
+  "starts": [
+   0,
+   30,
+   55
+  ],
+  "until": 75,
+  "y": 0.2,
+  "height": 0.055,
+  "colour": "#F2EBDD"
+ },
+ "end": {
+  "disc": "45-moon-disc.png",
+  "frames": 100,
+  "hold": 12,
+  "move": [
+   12,
+   50
+  ],
+  "draw": [
+   40,
+   72
+  ],
+  "start_radius": 0.34,
+  "unit": 0.42,
+  "colour": "#F2EBDD"
+ }
+}

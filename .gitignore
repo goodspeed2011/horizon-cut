@@ -1,0 +1,30 @@
+# secrets
+.env
+*.env
+# generated media and renders stay out of git; only pictures under docs/ are kept
+media/
+renders/
+PostLumina Output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+!docs/**/*.png
+!docs/**/*.jpg
+# python, node, OS
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+
+# local python environment
+.venv/
+.pytest_cache/
+
+# caches written by editor and agent tools
+.impeccable/
+.claude/

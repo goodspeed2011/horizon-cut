@@ -1,0 +1,62 @@
+{
+ "02-dalhangari.png": {
+  "extend_top": true,
+  "top": [
+   0.4814,
+   0.3805
+  ]
+ },
+ "03-wafer.png": {
+  "extend_top": true
+ },
+ "06-celadon-cranes-b.png": {
+  "extend_top": true
+ },
+ "08-najeon.png": {
+  "extend_top": true,
+  "top": [
+   0.498,
+   0.3691
+  ]
+ },
+ "11-dalgona.png": {
+  "extend_top": true
+ },
+ "12-gat.png": {
+  "extend_top": true
+ },
+ "15-gimbap.png": {
+  "extend_top": true
+ },
+ "16-jogakbo.png": {
+  "extend_top": true
+ },
+ "17-archery-target.png": {
+  "extend_top": true
+ },
+ "18-buk.png": {
+  "extend_top": true
+ },
+ "19-hahoe-mask-b.png": {
+  "extend_top": true
+ },
+ "20-fan-b.png": {
+  "extend_top": true
+ },
+ "22-bingsu-b.png": {
+  "extend_top": true
+ },
+ "23-kimchi-b.png": {
+  "extend_top": true
+ },
+ "24-bibimbap.png": {
+  "extend_top": true
+ },
+ "31-dolhareubang-c.png": {
+  "extend_top": true
+ },
+ "42-cushion-b.png": {
+  "extend_top": true,
+  "zoom": 1.35
+ }
+}

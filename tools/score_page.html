@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Candidates</title>
+<style>
+  :root { --bg: #151515; --panel: #1e1e1e; --line: #333; --text: #e9e6df; --dim: #9a968c; --mark: #e2a63b; --bad: #e0614f; }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--bg); color: var(--text); font: 15px/1.4 -apple-system, "Pretendard", "Apple SD Gothic Neo", "PingFang SC", "Noto Sans KR", sans-serif;
+         display: grid; grid-template-rows: auto 1fr auto; }
+  header, footer { background: var(--panel); padding: 10px 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+  header { border-bottom: 1px solid var(--line); }
+  footer { border-top: 1px solid var(--line); }
+  #name { font-size: 18px; font-weight: 600; }
+  #sub, #progress, #file, #keys { color: var(--dim); }
+  #kind { border: 1px solid var(--line); border-radius: 4px; padding: 1px 8px; color: var(--dim); font-size: 13px; }
+  #progress { margin-left: auto; font-variant-numeric: tabular-nums; }
+  #stage { position: relative; min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  #pic { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+  #guide { position: absolute; pointer-events: none; display: none; }
+  #guide.on { display: block; }
+  #guide i { position: absolute; background: rgba(255, 255, 255, .75); mix-blend-mode: difference; }
+  #guide .h { left: 0; right: 0; top: 50%; height: 1px; }
+  #guide .v { top: calc(50% - 14px); height: 28px; left: 50%; width: 1px; }
+  #empty { color: var(--dim); font-size: 17px; padding: 40px; text-align: center; }
+  .scores { display: flex; gap: 6px; }
+  button { font: inherit; color: var(--text); background: #2a2a2a; border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+  button:hover { border-color: #666; }
+  button:focus-visible, input:focus-visible { outline: 2px solid var(--mark); outline-offset: 1px; }
+  .scores button { min-width: 74px; }
+  .scores button b { font-size: 17px; margin-right: 6px; }
+  .scores button.on { background: var(--mark); border-color: var(--mark); color: #1b1300; }
+  #wrong.on { background: var(--bad); border-color: var(--bad); color: #fff; }
+  #note { flex: 1 1 260px; min-width: 200px; font: inherit; color: var(--text); background: #111; border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; }
+  #state { min-width: 5em; color: var(--dim); font-size: 13px; }
+  #state.bad { color: var(--bad); }
+  #keys { flex-basis: 100%; font-size: 12.5px; }
+  #grid { display: none; overflow: auto; padding: 16px; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); align-content: start; }
+  body.overview #grid { display: grid; }
+  body.overview #stage { display: none; }
+  body.overview .scores, body.overview #wrong, body.overview #note, body.overview #prev, body.overview #next,
+  body.overview #name, body.overview #sub, body.overview #kind, body.overview #file { visibility: hidden; }
+  #grid figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; cursor: pointer; }
+  #grid img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; }
+  #grid figcaption { padding: 6px 8px; display: flex; justify-content: space-between; gap: 8px; font-size: 13px; }
+  #grid .n { font-weight: 700; color: var(--mark); }
+  #grid .w { color: var(--bad); }
+</style>
+</head>
+<body>
+<header>
+  <span id="name"></span><span id="sub"></span><span id="kind"></span><span id="file"></span>
+  <span id="progress"></span>
+</header>
+<main id="stage">
+  <img id="pic" alt="" hidden>
+  <div id="guide"><i class="h"></i><i class="v"></i></div>
+  <div id="empty" hidden></div>
+</main>
+<section id="grid"></section>
+<footer>
+  <div class="scores" id="scores"></div>
+  <button id="wrong" type="button"></button>
+  <input id="note" type="text" autocomplete="off">
+  <button id="prev" type="button">←</button><button id="next" type="button">→</button>
+  <button id="over" type="button"></button>
+  <span id="state"></span>
+  <div id="keys"></div>
+</footer>
+<script>
+const LANG = "__LANG__";
+const T = {
+  zh: { labels: ["不用", "勉强", "可以", "好", "一定要"], wrong: "画错了 (X)", note: "备注：哪里不对，想怎么改",
+        progress: (i, n, d) => `第 ${i} / ${n} 张 · 已打分 ${d}`, still: "静帧", video: "视频的首帧", code: "代码",
+        empty: "这个文件夹里还没有图片。把图放进去之后刷新这一页。", saved: "已保存", failed: "没存上：看一下启动打分页的那个终端窗口",
+        unknown: "清单里没有这个文件", overview: "总览 (G)", back: "回到单张 (G)", done: "全部打完了",
+        keys: "1–5 打分 · 空格 下一张没打分的 · ← → 前后翻 · X 画错了 · N 写备注（回车结束） · 0 清除 · L 参考线 · G 总览 · F 显示文件名" },
+  en: { labels: ["no", "weak", "fine", "good", "must have"], wrong: "drawn wrong (X)", note: "Note: what is wrong, what to change",
+        progress: (i, n, d) => `${i} / ${n} · scored ${d}`, still: "still", video: "first frame of a video", code: "code",
+        empty: "No pictures in this folder yet. Put them in and reload this page.", saved: "saved", failed: "not saved: look at the terminal that runs this page",
+        unknown: "this file is not in the list", overview: "overview (G)", back: "back to one picture (G)", done: "all scored",
+        keys: "1–5 score · space: next unscored · ← → back and forth · X drawn wrong · N note (Enter to finish) · 0 clear · L guide lines · G overview · F file name" }
+}[LANG] || {};
+const $ = id => document.getElementById(id);
+let items = [], scores = {}, at = 0, showFile = false;
+
+function entry(file) { return scores[file] || { score: 0, wrong: false, note: "" }; }
+
+function placeGuide() {
+  const pic = $("pic"), box = pic.getBoundingClientRect(), stage = $("stage").getBoundingClientRect(), g = $("guide");
+  g.style.left = (box.left - stage.left) + "px"; g.style.top = (box.top - stage.top) + "px";
+  g.style.width = box.width + "px"; g.style.height = box.height + "px";
+}
+
+function show() {
+  const n = items.length;
+  $("empty").hidden = n > 0; $("pic").hidden = n === 0;
+  if (!n) { $("empty").textContent = T.empty; $("progress").textContent = ""; return; }
+  const c = items[at], e = entry(c.file);
+  $("pic").src = "/img/" + encodeURIComponent(c.file);
+  $("name").textContent = c.id ? c.name_ko : T.unknown;
+  $("sub").textContent = c.id ? (LANG === "zh" && c.name_zh ? c.name_zh : c.name_en) : "";
+  $("kind").textContent = c.id ? (T[c.kind] || c.kind) : ""; $("kind").hidden = !c.id;
+  $("file").textContent = showFile ? c.file : "";
+  $("progress").textContent = T.progress(at + 1, n, items.filter(x => entry(x.file).score > 0).length);
+  [...$("scores").children].forEach((b, i) => b.classList.toggle("on", e.score === i + 1));
+  $("wrong").classList.toggle("on", e.wrong);
+  if (document.activeElement !== $("note")) $("note").value = e.note;
+}
+
+async function save(file, change) {
+  const e = Object.assign({}, entry(file), change);
+  scores[file] = e; show();
+  try {
+    const r = await fetch("/api/score", { method: "POST", headers: { "Content-Type": "application/json" },
+                                          body: JSON.stringify({ file, score: e.score, wrong: e.wrong, note: e.note }) });
+    if (!r.ok) throw new Error(r.status);
+    $("state").textContent = T.saved; $("state").className = "";
+  } catch (err) { $("state").textContent = T.failed; $("state").className = "bad"; }
+}
+
+function go(i) { if (items.length) { at = (i + items.length) % items.length; show(); } }
+
+function setScore(s) { if (items.length) save(items[at].file, { score: s }); }
+
+function nextOpen() {                     // the next picture that has no score yet
+  for (let k = 1; k <= items.length; k++) {
+    const j = (at + k) % items.length;
+    if (entry(items[j].file).score === 0) return go(j);
+  }
+  $("state").textContent = T.done; $("state").className = "";
+}
+
+function overview() {
+  const on = document.body.classList.toggle("overview");
+  $("over").textContent = on ? T.back : T.overview;
+  if (!on) return show();
+  const order = items.map((c, i) => [c, i]).sort((a, b) => entry(b[0].file).score - entry(a[0].file).score);
+  $("grid").replaceChildren(...order.map(([c, i]) => {
+    const f = document.createElement("figure"), e = entry(c.file);
+    const img = document.createElement("img"); img.src = "/img/" + encodeURIComponent(c.file); img.loading = "lazy"; img.alt = "";
+    const cap = document.createElement("figcaption");
+    const a = document.createElement("span"); a.textContent = c.id ? c.name_ko : c.file;
+    const b = document.createElement("span"); b.className = e.wrong ? "w" : "n"; b.textContent = (e.score || "–") + (e.wrong ? " ✕" : "");
+    cap.append(a, b); f.append(img, cap);
+    f.onclick = () => { overview(); go(i); };
+    return f;
+  }));
+}
+
+T.labels.forEach((label, i) => {
+  const b = document.createElement("button"); b.type = "button";
+  const k = document.createElement("b"); k.textContent = i + 1;
+  b.append(k, label); b.onclick = () => setScore(i + 1); $("scores").append(b);
+});
+$("wrong").textContent = T.wrong; $("note").placeholder = T.note; $("keys").textContent = T.keys; $("over").textContent = T.overview;
+$("wrong").onclick = () => items.length && save(items[at].file, { wrong: !entry(items[at].file).wrong });
+$("note").onchange = () => items.length && save(items[at].file, { note: $("note").value });
+$("prev").onclick = () => go(at - 1); $("next").onclick = () => go(at + 1); $("over").onclick = overview;
+$("pic").onload = placeGuide; window.onresize = placeGuide;
+
+document.addEventListener("keydown", ev => {
+  if (ev.target === $("note")) { if (ev.key === "Enter" || ev.key === "Escape") $("note").blur(); return; }
+  if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+  const k = ev.key.toLowerCase();
+  if (document.body.classList.contains("overview")) { if (k === "g" || k === "escape") { overview(); ev.preventDefault(); } return; }
+  if (k >= "1" && k <= "5") setScore(+k);
+  else if (k === "0") setScore(0);
+  else if (k === "x") $("wrong").click();
+  else if (k === "arrowleft") go(at - 1);
+  else if (k === "arrowright") go(at + 1);
+  else if (k === " " || k === "enter") nextOpen();
+  else if (k === "n") { ev.preventDefault(); $("note").focus(); }
+  else if (k === "l") { $("guide").classList.toggle("on"); placeGuide(); }
+  else if (k === "g") overview();
+  else if (k === "f") { showFile = !showFile; show(); }
+  else return;
+  ev.preventDefault();
+});
+
+fetch("/api/candidates").then(r => r.json()).then(d => {
+  items = d.candidates; scores = d.scores || {};
+  const first = items.findIndex(c => entry(c.file).score === 0);
+  at = first < 0 ? 0 : first; show();
+});
+</script>
+</body>
+</html>

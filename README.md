@@ -1,0 +1,96 @@
+# Korea: a moon rises everywhere
+
+**어디에나 달이 뜬다**
+
+A film of about twenty seconds. In every shot a round thing from Korea rises from the bottom of the frame like
+a moon: a white porcelain jar, a royal tomb in Gyeongju, a silicon wafer, a pot of ramyeon, a horsehair hat, the
+smoke under a rocket. The cuts are hard, the curve never moves, and only the thing changes.
+Old and new take turns. At the end the moon pulls back and becomes the circle of ㅎ in the word 한국.
+
+Languages: English (this file) · [한국어](README.ko.md) · [中文](README.zh.md)
+
+![The shots of version 2, in order](docs/contact-sheet-v2.jpg)
+
+## Where the idea comes from
+
+The way the film is cut follows Anthropic's launch film for Claude Opus 5.5: hard cuts only, and in every shot
+one arc whose top sits on the same line of the frame. We measured that film and took the numbers of its cut
+from it (`docs/rules.md`). None of its pictures, sound or words are used here, and this project has no
+connection with Anthropic.
+
+What is ours: the subject, the moon, the pictures, the words, the wordmark, and all the code in this repository.
+We also changed the shape of the arc. In the reference it is a horizon that crosses the whole frame; our first
+pictures were framed that way and nobody could tell what they showed. Here the arc is the upper half of a round
+thing standing in the middle of the frame, so that the thing can be recognised.
+
+## How it is made
+
+| Step | What happens | With what |
+|---|---|---|
+| 1. Measure the reference | Where the cuts are, where the arc sits, how long each shot is | PostLumina (`scenes` analysis, QC), `tools/cuts.py`, `tools/arc.py`, `tools/measure_film.py` |
+| 2. Choose the subjects | A list of Korean things that are round by nature, each checked against what the real thing looks like | `prompts/candidates-v3.json` |
+| 3. Write the prompts | One wording for the framing, the look and the no-lettering rule; the list only says what the thing is | `tools/prompt_sheet.py` → `prompts/candidates-v3.md` |
+| 4. Make the pictures | One still per subject | OpenAI's image model, through the image tool built into Codex |
+| 5. Lock the arc | Find the arc in each still and work out the crop that puts its top at the centre of the frame, at half height. Scale and shift only; where the arc sits high against a flat backdrop, the backdrop is continued upward | `tools/arc.py`, `tools/lock.py`, `tools/lock_recipe.py`, `tools/backdrop.py` |
+| 6. Cut | An edit list of shots and their lengths in frames | `edits/cut-v*.json` |
+| 7. Assemble | Crop the stills, turn them into clips of exact length, join with hard cuts | PostLumina |
+| 8. Code shots | The shots with lettering and the closing wordmark are drawn by code | `tools/render_cut.py`, `tools/wordmark.py` |
+| 9. Check | Cuts on the right frames, arc on the line, no flashing, no dropped or repeated frames; one picture with a frame of every shot | `tools/measure_film.py`, PostLumina QC, `tools/contact_sheet.py` |
+
+`docs/REPLICATE.md` has the commands. `docs/worklog.md` is the diary: every step, what it cost, which
+PostLumina jobs ran and what was found, including what went wrong.
+
+## What is in this repository
+
+```
+tools/     the gauges, the lock, the prompt composer, the renderer, the cost guard
+tests/     tests for all of the above (pytest)
+prompts/   the subject lists and the prompts made from them, every version
+edits/     edit lists, lock recipes and hand-set lock points
+docs/      the rules of the cut, how to replicate, the work log, a contact sheet of the film
+costs/     every paid generation call, one line each
+```
+
+Pictures, clips and renders are not in the repository (see `.gitignore`); they are made from the files above.
+
+## Requirements
+
+- Python 3.11 or later with `numpy` and `pillow` (`pyproject.toml`); `pytest` for the tests.
+- `ffmpeg` and `ffprobe` on the path.
+- PostLumina, for the media jobs: copying files in, cropping, clips, joining, QC. Without it,
+  `tools/render_cut.py` can render the whole film from the stills and the lock recipe on its own.
+- An image model for the pictures. Any model can be used with the prompts in `prompts/`.
+- A Korean font for the three words at the start (we used Nanum Myeongjo). The wordmark at the end needs no
+  font: it is drawn from lines and a circle.
+
+```
+python -m venv .venv && .venv/bin/pip install numpy pillow pytest
+.venv/bin/python -m pytest -q
+```
+
+## Models and money
+
+| What | Model | Cost |
+|---|---|---|
+| Pictures in the film | OpenAI's image model, through the image tool built into Codex. The tool does not report the model's version | included in a subscription |
+| Twelve comparison pictures from the first list (not in the film) | Seedream 5.5 on fal | $0.36 |
+| Subject research, prompts, code, edit | Claude (Claude Code) | not counted |
+
+Every paid call goes through `tools/fal_client.py`, which looks up the price first, refuses to pass a cap per
+batch, and writes a line to `costs/cost_log.jsonl`.
+
+All pictures in the film are generated by AI. None shows a real person, and none contains generated lettering:
+every letter on screen is drawn by code.
+
+## Status
+
+Version 2 is assembled: 35 shots and the closing wordmark, 494 frames, 19.8 seconds
+(`edits/cut-v2.json`). It is made of stills and has no sound.
+
+Still open:
+
+- Movement. Steam, fire and smoke stand still in version 2 (rule 6 in `docs/rules.md`).
+- Sound.
+- The moon. The full moon of the first shot and the whole moon of the closing sequence are generated
+  pictures, so their surface is not the real Moon's. They are to be replaced by photographs.
+- Nine subjects were made and left out; `docs/worklog.md` says which and why.
