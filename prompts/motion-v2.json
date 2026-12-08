@@ -1,0 +1,43 @@
+{
+ "version": 2,
+ "note": "Second motion list, for the shots whose first clip hardly moved (the picture changed by less than 3 levels of 255 from one frame to the next, measured over the frames in use). The first list asked for small movements round an arc that holds still, and got clips that read as stills. This one asks for one large movement that fills the picture and never stops: where the arc is a round thing it turns about its own axis, so its surface travels and its outline stays; elsewhere something pours, streams or sweeps across it. Two shots were added after the maker said the eyes of the painted tiger were the most interesting thing in the film: in the tiger painting and on the inlaid celadon the picture itself moves, while the object holds still.",
+ "common": "The camera is locked off on a tripod: no camera movement, no zoom, no tilt, no shake. The top edge of the large curved shape that crosses the middle of the picture stays exactly where it is for the whole clip. The movement described is strong and plain to see at a glance; it starts in the very first frame and goes on without a pause to the last. One continuous shot with no cuts, at natural real-time speed. Keep the look of the first frame: the same colours, light and focus. The picture is clean, like a modern digital cinema camera: no scratches, no dust specks, no flicker, no film damage. No object or person that is not described comes into the picture. No face of any person comes into view. No text, letters or logos appear.",
+ "shots": [
+  {
+   "id": "h01-daereungwon-dawn",
+   "motion": "The sun rises behind the grass mound: its rim breaks over the very top of the mound, and a bright flare of golden light spreads along the whole curved ridge and grows steadily stronger. Thick dawn mist pours across the mound from left to right like a slow river and crosses the whole picture during the clip. The tips of the grass along the ridge shake in the wind."
+  },
+  {
+   "id": "h02-dalhangari",
+   "motion": "The large white porcelain jar in the foreground turns steadily about its own upright axis, like a pot on a slow potter's wheel, a quarter of a turn during the clip: the marks in its glaze, its faint blush and its small flaws travel across its face from right to left and new ones come round its edge, while its round outline does not move at all. The shaft of window light stays where it is and the turning glaze passes through it. Dust floats in the light. The jars on the shelf behind stay still."
+  },
+  {
+   "id": "h03-wafer",
+   "motion": "The wafer is held perfectly still. The light moves fast: broad bands of rainbow colour race across the grid of dies from left to right, one after another, each crossing the whole wafer in about a second, and the bright reflections of the ceiling lights slide along its surface with them."
+  },
+  {
+   "id": "h08-propeller",
+   "motion": "The grinder throws a long unbroken shower of bright sparks across the picture from left to right; they bounce and scatter off the bronze. Along the broad polished blade in the foreground the bright reflections of the overhead lights travel steadily from left to right over its brushed surface, as if the blade were slowly turning, while its curved edge stays exactly where it is."
+  },
+  {
+   "id": "h13-tea-field",
+   "motion": "A strong wind blows across the tea hill. Thick morning mist streams over the ridge from left to right and tumbles down the near slope, crossing the whole picture during the clip. Waves run through the rows of tea bushes as the gusts pass, and shafts of sunlight sweep across the rows. The picker with the basket walks steadily along a row."
+  },
+  {
+   "id": "h21-gat",
+   "motion": "The wide round brim of the horsehair hat turns steadily about its centre like a slowly spinning disc, a quarter of a turn during the clip: its fine woven mesh travels along the curved edge from left to right, and the light from the paper window ripples through the weave in moving patterns. The string of amber beads above swings gently. The shadows of the window lattice on the wall stay still."
+  },
+  {
+   "id": "h25-bingsu",
+   "motion": "A thick stream of white condensed milk pours down onto the top of the mound of shaved ice without stopping and runs quickly down its slope towards the camera in several widening streams. Flakes of ice slide and tumble down the slope with it, and a few red beans roll down. Fine ice dust falls through the air."
+  },
+  {
+   "id": "h14-hojakdo",
+   "motion": "The old folk painting comes to life while it stays a flat painting in ink and colour on aged paper. The tiger's big round yellow eyes roll slowly from one side to the other and blink once; its whiskers twitch, and the stripes along its back rise and fall as it breathes. The magpie on the pine branch flaps its wings and turns its head. The brush lines, the grain of the paper and the style of the painting stay exactly as they are."
+  },
+  {
+   "id": "h05-celadon",
+   "motion": "The inlaid decoration of the celadon comes to life while the vessel itself stays perfectly still: the white cranes beat their wings and glide slowly across the green glaze from left to right, passing through the round frames, and the small inlaid clouds drift along with them. The glaze keeps its fine crackle and its soft shine. The small vase behind stays still."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "version": 7,
+ "note": "Version 7 of the score, for version 10 of the film: a voice first, the beat after the tiger. The piece was made by a music model from our own prompt (prompts/sound-v5.json, piece-voice-el): a woman sings old Korean exclamations of delight in the manner of pansori, a man answers with shouts of encouragement, and a modern hip-hop beat comes in late. tools/pulse.py read its beat (94.1 a minute); the stroke of the drum before its break (15.44 s) and the first beat of its groove (20.51 s) were read with the stroke finder of tools/beat.py and are the two places the piece is hung on. It is laid almost as it was played, in four stretches, tuned by seven cents so that its beat is 16 frames long. Film beats 0-7: the singer alone over the three slow opening shots. 7: the man's shout, one beat before the cuts go to one a beat. 8-16: her chant without any drum, each cut riding on a syllable, and two shouts over the four half-beat shots. 16, the tiger: the one stroke of the drum, left to die away. 17: a swell. 18-32: the beat, fourteen beats of it, its last kick on the title. 32: her last word in a long room. The piece's own four beats of silence after the drum stroke are left out, and the first statement of the chant; both joins lie in silence. The two stretches before the beat are 4 dB up, so that the voice alone, which opens the film, is 7 dB under the beat and not 11 as in the piece. A rush of noise of our own rises into the title.",
+ "room": {
+  "seconds": 4.5,
+  "wet": 0.35
+ },
+ "peak_db": -1.0,
+ "fade_out": 0.6,
+ "layers": [
+  {
+   "kind": "span",
+   "source": "piece-voice-el.mp3",
+   "tune": -0.0732,
+   "start": 0.08,
+   "length": 4.4731,
+   "beats": [
+    0.0
+   ],
+   "gain": 1.6,
+   "fade": [
+    0.004,
+    0.06
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-voice-el.mp3",
+   "tune": -0.0732,
+   "start": 9.6913,
+   "length": 6.7754,
+   "beats": [
+    6.98745
+   ],
+   "gain": 1.6,
+   "fade": [
+    0.006,
+    0.4
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-voice-el.mp3",
+   "tune": -0.0732,
+   "start": 19.8677,
+   "length": 9.5795,
+   "beats": [
+    16.98745
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.2,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-voice-el.mp3",
+   "tune": -0.0732,
+   "start": 29.4272,
+   "length": 1.677,
+   "beats": [
+    31.98745
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.1
+   ]
+  },
+  {
+   "kind": "rush",
+   "to_frame": 512,
+   "length": 1.2,
+   "band": [
+    600,
+    9000
+   ],
+   "gain": 0.12
+  }
+ ]
+}

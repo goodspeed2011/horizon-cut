@@ -1,0 +1,101 @@
+{
+ "version": 6,
+ "note": "Version 6, candidate a: dark and strong. The piece was played by a music model from our own prompt (prompts/sound-v3.json, piece-dark-l35); tools/pulse.py read its beat (92.0 a minute, first beat at 0.08 s) and this score lays whole stretches of it on the beats of the film, tuned by the few cents that make its beat 16 frames long. Stretches join on beats with a fade of 12 ms. Film beats 0-8: the piece's own opening, the low zither alone (3 dB up). 8-16: its first eight beats with the beat. 16-18, the tiger: the piece's own half bar where the beat falls away. 18-30: the twelve beats after it. 30-32: the last two beats of the piece. 32: its closing accent on the title (1 dB up), left to ring in a long room. A rush of noise of our own rises into the title.",
+ "room": {
+  "seconds": 4.5,
+  "wet": 0.35
+ },
+ "peak_db": -1.0,
+ "fade_out": 0.6,
+ "layers": [
+  {
+   "kind": "span",
+   "source": "piece-dark-l35.mp3",
+   "tune": 0.3243,
+   "start": 0.08,
+   "length": 5.2288,
+   "beats": [
+    0.0
+   ],
+   "gain": 1.41,
+   "fade": [
+    0.002,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-l35.mp3",
+   "tune": 0.3243,
+   "start": 5.2888,
+   "length": 5.2368,
+   "beats": [
+    7.98773
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-l35.mp3",
+   "tune": 0.3243,
+   "start": 11.8098,
+   "length": 9.1494,
+   "beats": [
+    15.98773
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-l35.mp3",
+   "tune": 0.3243,
+   "start": 50.9358,
+   "length": 1.3242,
+   "beats": [
+    29.98773
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-l35.mp3",
+   "tune": 0.3243,
+   "start": 52.24,
+   "length": 4.2586,
+   "beats": [
+    31.98773
+   ],
+   "gain": 1.12,
+   "fade": [
+    0.006,
+    0.012
+   ]
+  },
+  {
+   "kind": "rush",
+   "to_frame": 512,
+   "length": 1.2,
+   "band": [
+    600,
+    9000
+   ],
+   "gain": 0.15
+  }
+ ]
+}

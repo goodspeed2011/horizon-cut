@@ -1,0 +1,117 @@
+{
+ "version": 6,
+ "note": "Version 6, candidate c: dark and strong, another model. The piece was played by a music model from our own prompt (prompts/sound-v3.json, piece-dark-el); tools/pulse.py read its beat (94.0 a minute, first beat at 0.03 s) and this score lays whole stretches of it on the beats of the film, tuned by the few cents that make its beat 16 frames long. Stretches join on beats with a fade of 12 ms. Film beats 0-8: the second statement of the zither's riff and the bar that builds into the beat (5 dB up). 8-16: the first eight beats with the beat. 16-18, the tiger: the piece's closing accent alone, dying away within the two beats. 18-30: its last twelve beats with the beat; the beat where the low drum falls away is the cut to the tea field. 30-32: the last half bar once more. 32: the closing accent on the title (3 dB up), left to ring in a long room. A rush of noise of our own rises into the title.",
+ "room": {
+  "seconds": 6.0,
+  "wet": 0.45
+ },
+ "peak_db": -1.0,
+ "fade_out": 0.6,
+ "layers": [
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 5.1326,
+   "length": 5.1176,
+   "beats": [
+    0.0
+   ],
+   "gain": 1.78,
+   "fade": [
+    0.004,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 10.2302,
+   "length": 5.1256,
+   "beats": [
+    7.98746
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 25.547,
+   "length": 1.2964,
+   "beats": [
+    15.98746
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.9
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 17.8886,
+   "length": 7.6784,
+   "beats": [
+    17.98746
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 24.2706,
+   "length": 1.2964,
+   "beats": [
+    29.98746
+   ],
+   "gain": 1.0,
+   "fade": [
+    0.006,
+    0.012
+   ],
+   "dry": true
+  },
+  {
+   "kind": "span",
+   "source": "piece-dark-el.mp3",
+   "tune": -0.0488,
+   "start": 25.547,
+   "length": 2.3813,
+   "beats": [
+    31.98746
+   ],
+   "gain": 1.41,
+   "fade": [
+    0.006,
+    0.012
+   ]
+  },
+  {
+   "kind": "rush",
+   "to_frame": 512,
+   "length": 1.2,
+   "band": [
+    600,
+    9000
+   ],
+   "gain": 0.15
+  }
+ ]
+}

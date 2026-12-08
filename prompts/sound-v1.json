@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "note": "Raw sounds for the film. Single strokes and notes are cut out of these recordings and placed on the cuts by tools/sound.py; none is used as a finished piece.",
+ "stems": [
+  {"id": "janggu", "use": "single drum strokes for the cuts",
+   "prompt": "Solo janggu, the Korean hourglass drum, recorded dry and close in a quiet wooden room. A player demonstrates the basic strokes one at a time, very slowly, each stroke left to ring out fully and followed by two seconds of silence: the deep left-hand stroke (kung), the sharp right-hand stick stroke (deok), both together (deong), and light grace strokes (gideok). No other instruments, no melody, no voice, no reverb, no rhythm pattern. Instrumental."},
+  {"id": "gayageum", "use": "single plucked notes for the cuts",
+   "prompt": "Solo gayageum, the Korean twelve-string silk zither, recorded dry and close in a quiet wooden room. Very slow single plucked notes, one at a time, climbing step by step through a pentatonic scale from low to high and back, each note left to ring and bend with gentle vibrato (nonghyeon) and followed by a second of silence. No chords, no fast passages, no other instruments, no percussion, no voice. Instrumental."},
+  {"id": "jing", "use": "the stroke on the title",
+   "prompt": "A single soft-mallet strike on a jing, the large Korean bronze gong, recorded close in a quiet hall, left to ring for a very long time with its slow rising and falling shimmer until it fades to silence. Then silence, then one more single strike, ringing out fully. Nothing else: no other instruments, no melody, no rhythm, no voice. Instrumental."},
+  {"id": "bed", "use": "the breath under the opening and the title",
+   "prompt": "A very quiet, slow, spacious Korean traditional soundscape: one long breathy note of the daegeum bamboo flute with its buzzing membrane, held over a soft low drone, with wide silences. Meditative, dawn, mist, a wooden hall. No drums, no rhythm, no plucked strings, no voice. Instrumental."}
+ ]
+}

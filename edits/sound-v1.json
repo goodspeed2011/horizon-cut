@@ -1,0 +1,136 @@
+{
+ "version": 1,
+ "note": "One zither note on every cut, climbing through E major pentatonic in three waves; a deep drum stroke where each word enters; a gong and the drum on the title; a breath of flute and drone underneath. Stroke numbers are the ones `tools/sound.py --strokes` prints for each recording.",
+ "rate": 48000,
+ "peak_db": -1.0,
+ "fade_out": 1.4,
+ "room": {
+  "seconds": 1.8,
+  "wet": 0.16
+ },
+ "layers": [
+  {
+   "kind": "span",
+   "source": "bed.mp3",
+   "tune": 2,
+   "start": 0.0,
+   "length": 26.0,
+   "frames": [
+    0
+   ],
+   "gain": [
+    0.08
+   ],
+   "fade": [
+    1.2,
+    2.0
+   ]
+  },
+  {
+   "kind": "cuts",
+   "source": "gayageum.mp3",
+   "shots": [
+    0,
+    36
+   ],
+   "max_len": 1.4,
+   "gain": [
+    0.35,
+    1.0
+   ],
+   "pan": 0.18,
+   "notes": [
+    0,
+    28,
+    35,
+    7,
+    2,
+    16,
+    1,
+    27,
+    24,
+    15,
+    12,
+    26,
+    21,
+    22,
+    23,
+    12,
+    3,
+    22,
+    6,
+    12,
+    10,
+    4,
+    11,
+    9,
+    32,
+    29,
+    3,
+    4,
+    5,
+    6,
+    9,
+    5,
+    29,
+    5,
+    10,
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "span",
+   "source": "janggu.mp3",
+   "tune": -0.55,
+   "start": 14.625,
+   "length": 1.9,
+   "frames": [
+    218,
+    267,
+    312,
+    399
+   ],
+   "gain": [
+    0.3,
+    0.4,
+    0.5,
+    0.85
+   ],
+   "fade": [
+    0.002,
+    0.4
+   ]
+  },
+  {
+   "kind": "span",
+   "source": "jing.mp3",
+   "start": 21.9,
+   "length": 8.4,
+   "frames": [
+    399
+   ],
+   "gain": [
+    0.5
+   ],
+   "fade": [
+    0.002,
+    1.5
+   ]
+  },
+  {
+   "kind": "at",
+   "source": "gayageum.mp3",
+   "frames": [
+    440
+   ],
+   "notes": [
+    35
+   ],
+   "gain": [
+    0.45
+   ],
+   "max_len": 5.0
+  }
+ ]
+}

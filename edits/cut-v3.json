@@ -1,0 +1,377 @@
+{
+ "version": 3,
+ "fps": 25,
+ "size": [
+  1920,
+  1080
+ ],
+ "line": 0.5,
+ "centre": 0.5,
+ "note": "Shot lengths are the ones measured on the reference film. Each shot is a window of its clip in media/video-raw; `from` is the first clip frame used (the clips run at 24 fps and are played frame for frame at 25).",
+ "shots": [
+  {
+   "id": "h01-daereungwon-dawn",
+   "frames": 31,
+   "clip": "h01-daereungwon-dawn-veo-lite.mp4",
+   "from": 36
+  },
+  {
+   "id": "h02-dalhangari",
+   "frames": 26,
+   "clip": "h02-dalhangari-veo-lite.mp4",
+   "from": 48
+  },
+  {
+   "id": "h03-wafer",
+   "frames": 26,
+   "clip": "h03-wafer-veo-lite-b.mp4",
+   "from": 66,
+   "crop": {
+    "w": 1872,
+    "h": 1052,
+    "x": 24,
+    "y": 1
+   }
+  },
+  {
+   "id": "h04-janggu",
+   "frames": 11,
+   "clip": "h04-janggu-veo-lite.mp4",
+   "from": 28
+  },
+  {
+   "id": "h12-car-body",
+   "frames": 6,
+   "clip": "h12-car-body-veo-lite.mp4",
+   "from": 28,
+   "crop": {
+    "w": 1632,
+    "h": 918,
+    "x": 144,
+    "y": 0
+   }
+  },
+  {
+   "id": "h18-samgyeopsal",
+   "frames": 6,
+   "clip": "h18-samgyeopsal-veo-lite.mp4",
+   "from": 27
+  },
+  {
+   "id": "h10-ramyeon",
+   "frames": 13,
+   "clip": "h10-ramyeon-veo-lite.mp4",
+   "from": 83
+  },
+  {
+   "id": "h08-propeller",
+   "frames": 15,
+   "clip": "h08-propeller-veo-lite.mp4",
+   "from": 24
+  },
+  {
+   "id": "h25-bingsu",
+   "frames": 13,
+   "clip": "h25-bingsu-veo-lite.mp4",
+   "from": 12
+  },
+  {
+   "id": "h34-archery-b",
+   "frames": 14,
+   "clip": "h34-archery-b-veo-lite.mp4",
+   "from": 18,
+   "crop": {
+    "w": 1884,
+    "h": 1060,
+    "x": 18,
+    "y": 0
+   }
+  },
+  {
+   "id": "h07-kimjang",
+   "frames": 15,
+   "clip": "h07-kimjang-veo-lite.mp4",
+   "from": 59,
+   "crop": {
+    "w": 1884,
+    "h": 1060,
+    "x": 18,
+    "y": 20
+   }
+  },
+  {
+   "id": "h28-gamasot-b",
+   "frames": 13,
+   "clip": "h28-gamasot-b-veo-lite.mp4",
+   "from": 27
+  },
+  {
+   "id": "h39-dol-hareubang",
+   "frames": 14,
+   "clip": "h39-dol-hareubang-veo-lite.mp4",
+   "from": 12
+  },
+  {
+   "id": "h35-makgeolli",
+   "frames": 15,
+   "clip": "h35-makgeolli-veo-lite.mp4",
+   "from": 56
+  },
+  {
+   "id": "h05-celadon",
+   "frames": 8,
+   "clip": "h05-celadon-veo-lite.mp4",
+   "from": 20,
+   "crop": {
+    "w": 1898,
+    "h": 1068,
+    "x": 11,
+    "y": 0
+   }
+  },
+  {
+   "id": "h30-gochu",
+   "frames": 10,
+   "clip": "h30-gochu-veo-lite.mp4",
+   "from": 70
+  },
+  {
+   "id": "h15-najeon",
+   "frames": 8,
+   "clip": "h15-najeon-veo-lite.mp4",
+   "from": 63
+  },
+  {
+   "id": "h13-tea-field",
+   "frames": 11,
+   "clip": "h13-tea-field-veo-lite.mp4",
+   "from": 56
+  },
+  {
+   "id": "h22-rain-umbrella",
+   "frames": 12,
+   "clip": "h22-rain-umbrella-veo-lite.mp4",
+   "from": 55
+  },
+  {
+   "id": "h17-onggi-rain",
+   "frames": 8,
+   "clip": "h17-onggi-rain-veo-lite.mp4",
+   "from": 64,
+   "crop": {
+    "w": 1826,
+    "h": 1028,
+    "x": 47,
+    "y": 0
+   }
+  },
+  {
+   "id": "h06-oled-wave",
+   "frames": 10,
+   "clip": "h06-oled-wave-veo-lite.mp4",
+   "from": 34,
+   "crop": {
+    "w": 1886,
+    "h": 1060,
+    "x": 17,
+    "y": 0
+   }
+  },
+  {
+   "id": "h21-gat",
+   "frames": 8,
+   "clip": "h21-gat-veo-lite.mp4",
+   "from": 82
+  },
+  {
+   "id": "h36-tteokbokki",
+   "frames": 8,
+   "clip": "h36-tteokbokki-veo-lite.mp4",
+   "from": 64,
+   "crop": {
+    "w": 1880,
+    "h": 1058,
+    "x": 20,
+    "y": 0
+   }
+  },
+  {
+   "id": "h38-mugunghwa",
+   "frames": 11,
+   "clip": "h38-mugunghwa-veo-lite.mp4",
+   "from": 77
+  },
+  {
+   "id": "h09-buchaechum",
+   "frames": 7,
+   "clip": "h09-buchaechum-veo-lite.mp4",
+   "from": 4
+  },
+  {
+   "id": "h14-hojakdo",
+   "frames": 6,
+   "clip": "h14-hojakdo-veo-lite.mp4",
+   "from": 21
+  },
+  {
+   "id": "h33-rocket",
+   "frames": 8,
+   "clip": "h33-rocket-veo-lite.mp4",
+   "from": 36,
+   "crop": {
+    "w": 1898,
+    "h": 1068,
+    "x": 11,
+    "y": 12
+   }
+  },
+  {
+   "id": "h29-choga-snow",
+   "frames": 8,
+   "clip": "h29-choga-snow-veo-lite.mp4",
+   "from": 74
+  },
+  {
+   "id": "h41-irworobongdo-c",
+   "frames": 7,
+   "clip": "h41-irworobongdo-c-veo-lite.mp4",
+   "from": 72
+  },
+  {
+   "id": "h27-hapjukseon",
+   "frames": 8,
+   "clip": "h27-hapjukseon-veo-lite.mp4",
+   "from": 48
+  },
+  {
+   "id": "h26-bangjja-b",
+   "frames": 6,
+   "clip": "h26-bangjja-b-veo-lite.mp4",
+   "from": 34
+  },
+  {
+   "id": "h37-salt-farm",
+   "frames": 7,
+   "clip": "h37-salt-farm-veo-lite.mp4",
+   "from": 60
+  },
+  {
+   "id": "h23-oreum-b",
+   "frames": 7,
+   "clip": "h23-oreum-b-veo-lite.mp4",
+   "from": 68
+  },
+  {
+   "id": "h20-ddp-b",
+   "frames": 7,
+   "clip": "h20-ddp-b-veo-lite.mp4",
+   "from": 76
+  },
+  {
+   "id": "h40-han-bridge",
+   "frames": 6,
+   "clip": "h40-han-bridge-veo-lite.mp4",
+   "from": 4
+  },
+  {
+   "id": "h16-lightstick",
+   "frames": 5,
+   "clip": "h16-lightstick-veo-lite.mp4",
+   "from": 89
+  },
+  {
+   "id": "h32-jwibulnori",
+   "frames": 5,
+   "clip": "h32-jwibulnori-veo-lite.mp4",
+   "from": 2,
+   "crop": {
+    "w": 1878,
+    "h": 1056,
+    "x": 21,
+    "y": 24
+   }
+  },
+  {
+   "id": "h44-daereungwon-night",
+   "frames": 103,
+   "clip": "h44-daereungwon-night-veo-lite-b.mp4",
+   "from": 8
+  }
+ ],
+ "lettering": {
+  "font": "MaruBuri-SemiBold.otf",
+  "gap": 0.022,
+  "light": "#F6F1E7",
+  "dark": "#15110D",
+  "soften": 0.0007,
+  "halo": 0.5,
+  "words": [
+   {
+    "text": "모든 것에는",
+    "from": 218,
+    "to": 266,
+    "height": [
+     0.056,
+     0.074
+    ]
+   },
+   {
+    "text": "저마다의",
+    "from": 267,
+    "to": 311,
+    "height": [
+     0.078,
+     0.104
+    ]
+   },
+   {
+    "text": "결",
+    "from": 312,
+    "to": 398,
+    "height": [
+     0.12,
+     0.22
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "text": "한국의 결",
+    "from": 404,
+    "to": 437,
+    "height": 0.078,
+    "centre_y": 0.36,
+    "fade": [
+     9,
+     8
+    ]
+   },
+   {
+    "text": "Korea",
+    "from": 442,
+    "to": 484,
+    "height": 0.07,
+    "centre_y": [
+     0.36,
+     0.3
+    ],
+    "move": [
+     458,
+     484
+    ],
+    "fade": [
+     8,
+     14
+    ]
+   }
+  ],
+  "dark_shots": [
+   21,
+   25,
+   27
+  ]
+ },
+ "loop": {
+  "frames": 30
+ }
+}

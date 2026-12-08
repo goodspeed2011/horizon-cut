@@ -1,0 +1,16 @@
+{
+ "version": 2,
+ "note": "Two more raw recordings. The first score made its deep drum by tuning a janggu stroke down six semitones, and had nothing bright in it: almost no energy above 2 kHz. These are the two instruments of the samul nori quartet that were missing, the barrel drum and the small gong. As before, single strokes are cut out and placed by tools/sound.py; neither recording is used as a finished piece. The first wording of the drum prompt (strokes that boom and die away, cracks of the stick on the rim, a cowhide head) was turned down by the model's content checker; both prompts were then written in plainer words.",
+ "stems": [
+  {
+   "id": "buk",
+   "use": "the deep strokes on the strong beats and on the title",
+   "prompt": "Solo buk, the Korean barrel drum, recorded dry and close in a quiet wooden room. A player demonstrates single drum notes one at a time, very slowly, each note left to ring out fully and followed by two seconds of silence: deep, round, full notes from the centre of the drum, some soft and some loud, and a few light taps on the wooden rim. No other instruments, no rhythm pattern, no melody, no voice, no reverb. Instrumental."
+  },
+  {
+   "id": "kkwaenggwari",
+   "use": "bright strokes on the off-beats and in the run into the title",
+   "prompt": "Solo kkwaenggwari, the small hand-held Korean brass gong, recorded dry and close in a quiet wooden room. A player demonstrates single notes one at a time, very slowly, each followed by two seconds of silence: open notes left to ring and shimmer until they fade, and short muted notes held quiet by the hand. Bright, brassy and clear. No other instruments, no rhythm pattern, no melody, no voice, no reverb. Instrumental."
+  }
+ ]
+}

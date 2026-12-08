@@ -1,0 +1,182 @@
+{
+ "version": 3,
+ "note": "Whole pieces this time, not raw strokes. The maker preferred the most modern of the three scores heard so far and asked for the sound of Korean pop with the tradition in it: the old instrument first, alone, then the same phrase on a modern beat. A score laid note by note cannot give the drums, the bass and the mix of a pop record, so a music model plays the piece and the film takes whole bars of it: tools/pulse.py reads where its beats and bars fall, and tools/sound.py lays the bars on the beats of the film. Two moods (dark and strong; bright and festive), three models. The wording is ours; no artist and no existing song is named. The tempo asked for is the film's own, 16 frames to the beat at 25 a second (93.75 a minute), rounded to 94.",
+ "stems": [
+  {
+   "id": "piece-dark-l35",
+   "use": "candidate piece, dark and strong",
+   "endpoint": "google/lyria-3.5",
+   "prompt": "A 30-second instrumental K-pop teaser track that fuses Korean traditional instruments with modern hip-hop production. Tempo exactly 94 BPM, 4/4, perfectly steady from the first note to the last, no tempo changes. Key of C-sharp minor.\n[0:00-0:05] Intro: a solo geomungo, the Korean low zither plucked with a bamboo stick, plays a dark, catchy two-bar riff, dry and close, with nothing else but a faint low drone. No drums yet.\n[0:05-0:15] Drop: the same geomungo riff carries on as the hook over a punchy modern K-pop hip-hop beat: deep 808 bass, tight kick, crisp snare on the backbeat, fast rolling hi-hats, and bright accents of the kkwaenggwari, the small brass gong.\n[0:15-0:18] Break: the beat stops; one jing gong rings and the geomungo plays alone.\n[0:18-0:26] Second drop: the full beat returns bigger; a taepyeongso, the Korean shawm, doubles the hook as a piercing lead, with janggu drum fills between the phrases.\n[0:26-0:30] Ending: a snare roll rises into one final big accent with the jing gong, which rings out.\nPolished, powerful, confident, radio-ready mix. Instrumental only: no vocals, no singing, no lyrics, no spoken words."
+  },
+  {
+   "id": "piece-bright-l35",
+   "use": "candidate piece, bright and festive",
+   "endpoint": "google/lyria-3.5",
+   "prompt": "A 30-second instrumental K-pop teaser track that blends Korean traditional instruments with bright modern dance-pop and hip-hop production. Tempo exactly 94 BPM, 4/4, perfectly steady from the first note to the last, no tempo changes. Key of E major, pentatonic melody.\n[0:00-0:05] Intro: a solo gayageum, the Korean plucked silk zither, plays a bright, catchy, singable two-bar pentatonic hook with graceful bent notes, dry and close, over one soft breathy note of the daegeum bamboo flute. No drums yet.\n[0:05-0:15] Drop: the same gayageum hook rides on a bouncy, punchy K-pop beat: warm 808 bass, tight kick, clap on the backbeat, shuffling hi-hats, layered with janggu and buk drums.\n[0:15-0:18] Break: the beat stops; the gayageum alone, and one jing gong rings.\n[0:18-0:26] Second drop: the full beat returns bigger, with a taepyeongso shawm and brass fanfare answering the hook, festive and proud, like a modern take on a Korean street parade.\n[0:26-0:30] Ending: a drum roll rises into one final big accent with the jing gong, which rings out.\nPolished, joyful, confident, radio-ready mix. Instrumental only: no vocals, no singing, no lyrics, no spoken words."
+  },
+  {
+   "id": "piece-dark-l3",
+   "use": "candidate piece, dark and strong",
+   "prompt": "A 30-second instrumental K-pop teaser track that fuses Korean traditional instruments with modern hip-hop production. Tempo exactly 94 BPM, 4/4, perfectly steady from the first note to the last, no tempo changes. Key of C-sharp minor.\n[0:00-0:05] Intro: a solo geomungo, the Korean low zither plucked with a bamboo stick, plays a dark, catchy two-bar riff, dry and close, with nothing else but a faint low drone. No drums yet.\n[0:05-0:15] Drop: the same geomungo riff carries on as the hook over a punchy modern K-pop hip-hop beat: deep 808 bass, tight kick, crisp snare on the backbeat, fast rolling hi-hats, and bright accents of the kkwaenggwari, the small brass gong.\n[0:15-0:18] Break: the beat stops; one jing gong rings and the geomungo plays alone.\n[0:18-0:26] Second drop: the full beat returns bigger; a taepyeongso, the Korean shawm, doubles the hook as a piercing lead, with janggu drum fills between the phrases.\n[0:26-0:30] Ending: a snare roll rises into one final big accent with the jing gong, which rings out.\nPolished, powerful, confident, radio-ready mix. Instrumental only: no vocals, no singing, no lyrics, no spoken words."
+  },
+  {
+   "id": "piece-bright-l3",
+   "use": "candidate piece, bright and festive",
+   "prompt": "A 30-second instrumental K-pop teaser track that blends Korean traditional instruments with bright modern dance-pop and hip-hop production. Tempo exactly 94 BPM, 4/4, perfectly steady from the first note to the last, no tempo changes. Key of E major, pentatonic melody.\n[0:00-0:05] Intro: a solo gayageum, the Korean plucked silk zither, plays a bright, catchy, singable two-bar pentatonic hook with graceful bent notes, dry and close, over one soft breathy note of the daegeum bamboo flute. No drums yet.\n[0:05-0:15] Drop: the same gayageum hook rides on a bouncy, punchy K-pop beat: warm 808 bass, tight kick, clap on the backbeat, shuffling hi-hats, layered with janggu and buk drums.\n[0:15-0:18] Break: the beat stops; the gayageum alone, and one jing gong rings.\n[0:18-0:26] Second drop: the full beat returns bigger, with a taepyeongso shawm and brass fanfare answering the hook, festive and proud, like a modern take on a Korean street parade.\n[0:26-0:30] Ending: a drum roll rises into one final big accent with the jing gong, which rings out.\nPolished, joyful, confident, radio-ready mix. Instrumental only: no vocals, no singing, no lyrics, no spoken words."
+  },
+  {
+   "id": "piece-dark-el",
+   "use": "candidate piece, dark and strong, its sections given their lengths (27.92 s in all)",
+   "endpoint": "elevenlabs/music/v2.5",
+   "units": 0.4653,
+   "request": {
+    "composition_plan": {
+     "chunks": [
+      {
+       "text": "[Intro]",
+       "duration_ms": 5120,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "solo geomungo, the Korean low zither, plays a dark catchy two-bar riff",
+        "dry and close",
+        "faint low drone"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words",
+        "drums",
+        "bass",
+        "hi-hats"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Drop]",
+       "duration_ms": 5120,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "the same geomungo riff as the hook",
+        "deep 808 bass",
+        "tight kick",
+        "crisp snare on the backbeat",
+        "fast rolling hi-hats",
+        "bright kkwaenggwari brass gong accents"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Break]",
+       "duration_ms": 3000,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "the beat stops",
+        "one jing gong rings",
+        "solo geomungo"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words",
+        "drums",
+        "hi-hats"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Drop 2]",
+       "duration_ms": 7680,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "the full beat returns bigger",
+        "taepyeongso, the Korean shawm, doubles the hook as a piercing lead",
+        "janggu drum fills",
+        "deep 808 bass",
+        "fast rolling hi-hats"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Build]",
+       "duration_ms": 3000,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "rising snare roll",
+        "tension building toward a final accent"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Outro]",
+       "duration_ms": 4000,
+       "positive_styles": [
+        "K-pop",
+        "modern hip-hop production",
+        "Korean traditional fusion",
+        "94 BPM",
+        "C-sharp minor",
+        "instrumental",
+        "polished radio-ready mix",
+        "one final big accent with the jing gong",
+        "the gong rings out",
+        "no beat after the accent"
+       ],
+       "negative_styles": [
+        "vocals",
+        "singing",
+        "spoken words"
+       ],
+       "context_adherence": "high"
+      }
+     ]
+    },
+    "output_format": "mp3_48000_192"
+   }
+  }
+ ]
+}

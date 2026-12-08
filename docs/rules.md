@@ -58,55 +58,58 @@ Shot lengths, in frames:
 
 Format: 1920 x 1080, 25 frames a second. Shot lengths are whole frames.
 
-Rules 1, 3, 5, 6 and 8 are taken from the reference. Rules 4, 7, 9 and 10 are where this film goes its own way:
-its arc is a moon, not a horizon.
+These are the rules of version 3. Rules 1 to 5, 7, 8 and 12 are taken from the reference. Versions 1 and 2
+went another way on rule 4 (their arc was a moon, the upper half of a round thing on a flat colour) and were
+made of stills; what came of that is in `docs/worklog.md`.
 
-1. **Hard cuts only.** One frame the old picture, the next frame the new one.
+1. **Hard cuts only.** One frame the old picture, the next frame the new one. The one exception is the end:
+   the last 30 frames dissolve into the frames that come just before the first frame of the film, so that the
+   film runs into its beginning.
 2. **One convex arc in every shot**, the top outline of the subject itself. We pick subjects that have that
    shape by nature and do not ask the image model to bend anything.
-3. **The line.** The top of the arc is at 50.0 % of the frame height and 50 % of the width.
-   Tolerance after locking, measured on the finished shot: 0.5 % of the height (5 pixels) for a clean outline,
-   1 % for a ragged one. A moving shot must hold this on its first, middle and last frame.
-4. **Size: a moon, not a horizon.** The arc is the upper part of a round thing standing in the middle of the
-   frame, like a moon rising from the bottom edge; where the bottom edge cuts it, it is about two thirds of the
-   frame wide. Radius between 0.3 and 1.5 times the frame width. The reference keeps its arcs between 0.9 and
-   3.6 widths. Our first list of pictures was framed like that, and most subjects could no longer be told
-   apart from any hill or stone (see `docs/worklog.md`), so the thing now shows its upper half.
-5. **Locking uses scale and shift only.** The source picture is cropped; it is never rotated, stretched or
-   warped, and the crop is enlarged by at most 1.5 times. `tools/lock.py` works out the crop, PostLumina does
-   the cropping. Where something stands on the top of the outline (the rim of a jar, a bird), the lock point is
-   set by hand in `edits/lock-hints-*.json`. Where the arc sits too high in a picture for the 1.5 limit and the
-   backdrop is one flat colour or an empty sky, the backdrop is continued upward by code (`tools/backdrop.py`),
-   by at most a fifth of the picture height. Nothing of the subject is changed by this.
-6. **Stills are short.** A shot longer than 15 frames (0.6 s) must move. Fire, smoke, steam, water and animals
-   always move. Version 2 meets the first half only: it is made of stills, the three opening shots and the last
-   shot move by a slow push towards the top of the arc, and steam, fire and smoke stand still.
-7. **Words.** Three words over the three opening shots, each appearing on a cut: 어디에나 / 달이 / 뜬다
-   ("everywhere / a moon / rises"). At the end the moon of the last shot pulls back and becomes the circle of ㅎ
-   in the word 한국, which is drawn from lines and one circle (`tools/wordmark.py`). All lettering is drawn by
-   code; no picture is generated with writing in it.
+3. **The line.** The top of the arc is at 50.0 % of the frame height and 50 % of the width. Tolerance on the
+   finished shot: 0.6 % of the height (6 pixels) for a clean outline, 1 % for a ragged one. A moving shot must
+   hold this through all of its frames.
+4. **Size: a horizon.** The arc crosses the whole frame and leaves it at the sides, as in the reference.
+   What tells the viewer what the thing is, is what stands on the horizon and behind it: the clasp and the
+   cords of a drum, the welding arms over a car roof, the jars behind a jar.
+5. **Locking uses scale and shift only.** The picture is cropped; it is never rotated, stretched or warped,
+   and the crop is enlarged by at most 1.5 times. `tools/lock.py` works out the crop, PostLumina does the
+   cropping. Where the trace follows the wrong edge, the range of heights to search is set by hand in
+   `edits/lock-hints-*.json`. A clip is locked a second time on the frames that go into the film
+   (`tools/clip_window.py --relock`), because the video model does not always leave the arc where the still
+   had it.
+6. **Every shot moves, and the camera never does.** Each shot is a run of frames from a clip that an
+   image-to-video model made from the locked still. The prompt for a clip says what moves (steam, rain,
+   sparks, a hand, light) and that the camera, the framing and the arc stay where they are. A run is taken
+   only where the arc stays on the line.
+7. **Words.** Three words, one at a time, each appearing on a cut and standing just above the line while the
+   pictures change under it: 모든 것에는 / 저마다의 / 결 ("in everything / its own / grain"). They enter on
+   film frames 218, 267 and 312, where the reference has its three words, and each grows a little while it
+   stands; the last grows most. The film ends on 한국의 결 and then Korea. All lettering is drawn by code
+   (`tools/titles.py`); no picture or clip is generated with writing in it.
 8. **Brightness** may jump freely across a cut, as long as PostLumina's QC reports no flashing risk on the
    finished film.
 9. **Old and new take turns.** Things that are centuries old and things of today's Korea follow one another,
-   so that a cut is also a step in time: never more than two old things or two new things in a row.
-10. **One thing, one backdrop.** An object is shown close, in its real material, against a single flat colour:
-    deep red, cobalt or indigo blue, ochre yellow, green, black, white or the cream of hanji paper. Places are
-    shown as they are. Neighbouring shots do not share a flat backdrop colour.
+   so that a cut is also a step in time.
+10. **A thing in its place.** Every picture is a scene, lit and framed like a frame of a film: the wafer in the
+    yellow light of the clean room, the jar in the rain with the other jars behind it. No object on a flat
+    colour.
+11. **People.** Hands, backs and silhouettes may appear. No face does, and nobody who could be recognised.
+12. **Shot lengths** are the reference's, shot for shot (see the table above), with a last shot of 103 frames.
 
-## Structure of version 2
+## Structure of version 3
 
-`edits/cut-v2.json`: 35 shots and the closing sequence, 494 frames, 19.8 s.
+`edits/cut-v3.json`: 38 shots, 502 frames, 20.08 s.
 
 | Part | Shots | Frames each | Together |
 |---|---|---|---|
-| Opening: the moon, the moon jar, the moon balloon over Seoul. One word appears with each shot | 3 | 30, 25, 20, each with a slow push | 3.0 s |
-| Middle: objects and places, old and new by turns | 14 | 12 | 6.7 s |
-| Fast run: food, houses, faces, fire | 17 | 8 | 5.4 s |
-| Last shot: a rocket leaves, slow push | 1 | 15 | 0.6 s |
-| Closing: a whole moon pulls back and becomes the circle of ㅎ while 한국 is drawn | 1 | 100 | 4.0 s |
-
-Version 1 had the same structure; what was corrected is in `docs/worklog.md`, and so are the subjects that
-were made but left out, and why.
+| Opening: a royal tomb in Gyeongju at dawn, a moon jar, a silicon wafer | 3 | 31, 26, 26 | 3.3 s |
+| Middle: old and new by turns, no words | 11 | 6 to 15 | 5.4 s |
+| 모든 것에는 | 5 | 8, 10, 8, 11, 12 | 2.0 s |
+| 저마다의 | 5 | 8, 10, 8, 8, 11 | 1.8 s |
+| 결 | 13 | 7, 6, 8, 8, 7, 8, 6, 7, 7, 7, 6, 5, 5 | 3.5 s |
+| End: the tomb at night; 한국의 결, then Korea; the last 30 frames dissolve into the dawn of the opening | 1 | 103 | 4.1 s |
 
 ## How a version is checked
 

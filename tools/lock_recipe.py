@@ -22,6 +22,7 @@ from arc import find_arc
 from lock import lock_crop
 
 RADIUS = (0.3, 1.5)      # allowed radius of the arc, in widths of the locked frame: a moon, not a ball, not a horizon
+HORIZON = (0.85, 3.7)    # the same for a film whose arc is a horizon (measured in the reference: 0.89 to 3.56)
 MAX_ZOOM = 1.5           # enlarging a crop by more than this looks soft
 MAX_EXTEND = 0.2         # a flat backdrop may be continued upward by at most this share of the picture height
 SAME_ARC = 0.08          # a hand lock point further than this from the traced top belongs to another outline
@@ -29,7 +30,7 @@ BAND = 0.7               # the grain of the new rows comes from this share of th
 
 
 def recipe_row(img, name, out_w=1920, out_h=1080, line=0.5, centre=0.5, zoom=None, top=None, extend_top=False,
-               **hint):
+               radius=RADIUS, **hint):
     """One row of the recipe. `top` (x, y as shares of the picture) sets the lock point by hand, for a picture
     whose outline has something standing on its top (a rim, a knob) that misleads the trace.
 
@@ -49,12 +50,15 @@ def recipe_row(img, name, out_w=1920, out_h=1080, line=0.5, centre=0.5, zoom=Non
         roomy = lock_crop(top_x, top_y + h, w, 2 * h, out_w, out_h, line, centre, zoom)   # as if there were sky to spare
         pad = min(max(0, h - roomy.y), round(MAX_EXTEND * h))
     crop = lock_crop(top_x, top_y + pad, w, h + pad, out_w, out_h, line, centre, zoom)
+    allowed, horizon = radius, radius[0] >= HORIZON[0]
     radius, enlarged = (arc.r / crop.w if arc is not None else None), crop.zoom(out_w)
     problems = []
-    if radius is not None and radius < RADIUS[0]:
-        problems.append(f"arc too tight: radius {radius:.2f} frame widths, the subject is a small ball in the frame")
-    elif radius is not None and radius > RADIUS[1]:
-        problems.append(f"arc too flat: radius {radius:.2f} frame widths, it reads as a horizon, not as a moon")
+    if radius is not None and radius < allowed[0]:
+        problems.append(f"arc too tight: radius {radius:.2f} frame widths, the subject is a "
+                        + ("dome in the middle of the frame, not a horizon" if horizon else "small ball in the frame"))
+    elif radius is not None and radius > allowed[1]:
+        problems.append(f"arc too flat: radius {radius:.2f} frame widths, it reads as a "
+                        + ("straight line" if horizon else "horizon, not as a moon"))
     if enlarged > MAX_ZOOM:
         problems.append(f"enlarged {enlarged:.2f} times: the top of the arc is far from the middle, "
                         f"or the picture is small")
@@ -77,6 +81,8 @@ def main():
     ap.add_argument("--line", type=float, default=0.5)
     ap.add_argument("--size", default="1920x1080")
     ap.add_argument("--hints")
+    ap.add_argument("--arc", choices=("moon", "horizon"), default="moon",
+                    help="which radius range the pictures are held to")
     args = ap.parse_args()
     out = pathlib.Path(args.out)
     if out.exists():
@@ -90,7 +96,8 @@ def main():
         img = np.asarray(Image.open(p).convert("RGB"))
         rows.append(recipe_row(img, p.name, out_w, out_h, args.line, zoom=hints.get(p.name, {}).get("zoom"),
                                top=hints.get(p.name, {}).get("top"),
-                               extend_top=bool(hints.get(p.name, {}).get("extend_top")), **hint))
+                               extend_top=bool(hints.get(p.name, {}).get("extend_top")),
+                               radius=HORIZON if args.arc == "horizon" else RADIUS, **hint))
         r = rows[-1]
         print(f"{p.name}: " + ("no arc found" if r["arc"] is None else
                                f"arc top at {r['arc']['y']:.4f} of the height, crop {r['crop']}, zoom {r['zoom']:.3f}"

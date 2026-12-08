@@ -108,3 +108,53 @@ def test_a_v3_list_without_the_recognisable_features_of_a_subject_is_refused():
     e = entry(); del e["recognise"]
     with pytest.raises(ValueError, match="recognise"):
         check({"version": 3, "subjects": [e]})
+
+
+def test_list_v4_frames_the_subject_as_a_horizon_across_the_whole_frame():
+    p = compose(entry(), version=4)
+    assert "becomes the horizon of the picture" in p
+    assert "crosses the whole width of the frame" in p
+    assert "at the horizontal centre, at about half the picture height" in p
+    assert "runs out of the picture through the left and right edges" in p
+    assert "moon rising" not in p
+    assert "Below the arc, filling the lower part of the picture: the white body of the jar." in p
+    assert "Above the arc: a dark grey wall." in p
+    assert "the short mouth rim on top of the jar and the jar standing on a wooden floor" in p
+
+
+def test_list_v4_asks_for_a_film_still_and_refuses_the_studio_look():
+    p = compose(entry(), version=4)
+    assert "35 mm" in p and "film grain" in p and "shallow depth of field" in p
+    assert "no studio backdrop" in p and "accurate to Korea" in p
+    assert "high-end editorial photograph" not in p
+
+
+def test_a_v4_entry_can_name_its_own_look_such_as_a_painting():
+    p = compose(entry(look="A folk painting in mineral pigment on old paper, reproduced flat."), version=4)
+    assert "A folk painting in mineral pigment on old paper, reproduced flat." in p
+    assert "35 mm" not in p
+    assert "accurate to Korea" in p
+
+
+def test_a_v4_entry_says_what_is_happening_in_the_picture():
+    p = compose(entry(moment="Steam rises from the jar."), version=4)
+    assert "Steam rises from the jar." in p
+    assert p.index("Steam rises from the jar.") > p.index("Above the arc")
+
+
+def test_list_v4_never_shows_a_face_even_where_hands_are_allowed():
+    assert "No face of any person" in compose(entry(), version=4)
+    p = compose(entry(people="Only two hands in red rubber gloves."), version=4)
+    assert "Only two hands in red rubber gloves." in p and "No people." not in p
+    assert "No face of any person" in p
+    assert "No face of any person" not in compose(entry(), version=3)
+
+
+def test_list_v3_prompts_stay_as_they_were_written():
+    p = compose(entry(moment="Steam rises.", look="A painting."), version=3)
+    assert "like a huge moon rising from the bottom edge" in p and "high-end" in p
+    assert "Steam rises." not in p and "A painting." not in p
+
+
+def test_the_latest_wording_is_list_v4():
+    assert compose(entry()) == compose(entry(), version=4)

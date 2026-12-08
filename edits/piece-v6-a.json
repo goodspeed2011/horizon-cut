@@ -1,0 +1,55 @@
+{
+ "version": 6,
+ "source": "piece-dark-l35.mp3",
+ "period": 0.6521,
+ "first": 0.08,
+ "note": "Version 6, candidate a: dark and strong. The piece was played by a music model from our own prompt (prompts/sound-v3.json, piece-dark-l35); tools/pulse.py read its beat (92.0 a minute, first beat at 0.08 s) and this score lays whole stretches of it on the beats of the film, tuned by the few cents that make its beat 16 frames long. Stretches join on beats with a fade of 12 ms. Film beats 0-8: the piece's own opening, the low zither alone (3 dB up). 8-16: its first eight beats with the beat. 16-18, the tiger: the piece's own half bar where the beat falls away. 18-30: the twelve beats after it. 30-32: the last two beats of the piece. 32: its closing accent on the title (1 dB up), left to ring in a long room. A rush of noise of our own rises into the title.",
+ "spans": [
+  {
+   "film": 0,
+   "piece": 0,
+   "beats": 8,
+   "gain": 1.41,
+   "fade_in": 0.002
+  },
+  {
+   "film": 8,
+   "piece": 8,
+   "beats": 8
+  },
+  {
+   "film": 16,
+   "piece": 18,
+   "beats": 14
+  },
+  {
+   "film": 30,
+   "piece": 78,
+   "beats": 2
+  },
+  {
+   "film": 32,
+   "piece": 80,
+   "beats": 6.5,
+   "gain": 1.12,
+   "wet": true
+  }
+ ],
+ "extra": [
+  {
+   "kind": "rush",
+   "to_frame": 512,
+   "length": 1.2,
+   "band": [
+    600,
+    9000
+   ],
+   "gain": 0.15
+  }
+ ],
+ "room": {
+  "seconds": 4.5,
+  "wet": 0.35
+ },
+ "fade_out": 0.6
+}

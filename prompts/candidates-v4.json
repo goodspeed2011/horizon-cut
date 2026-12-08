@@ -1,0 +1,881 @@
+{
+ "version": 4,
+ "note": "List v4: the arc is a horizon again. Each picture is close on the real material; what makes the thing recognisable stands behind or above the arc, and something is happening in the frame.",
+ "subjects": [
+  {
+   "id": "h01-daereungwon-dawn",
+   "name_ko": "대릉원의 새벽",
+   "name_en": "royal tomb mound at dawn",
+   "kind": "still",
+   "subject": "One of the great grass-covered royal burial mounds of Silla at Daereungwon in Gyeongju, just before sunrise, seen from its foot with a long lens so that the mound fills the lower half of the picture.",
+   "arc": "the top line of the mound",
+   "below": "the mound itself, a huge smooth slope of short mown grass, dark green and wet with dew, the blades along the ridge each catching a thin rim of light",
+   "above": "a clear dawn sky, deep blue at the top and a band of warm orange light just above the mound, with a few strands of mist; far to the right, small and soft, the dark round shape of a second mound and bare trees",
+   "recognise": "the even, man-made roundness of the grass mound, and the second mound behind it",
+   "light": "The sun is still hidden right behind the top of the mound: the grass along the arc glows as a thin bright rim.",
+   "moment": "Mist drifts over the mound and the grass along the ridge stirs in a light wind.",
+   "avoid": [
+    "stones, fences, paths or signs",
+    "people",
+    "a pointed or lumpy natural hill",
+    "a visible sun disc or lens flare"
+   ],
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h02-dalhangari",
+   "name_ko": "달항아리",
+   "name_en": "white porcelain moon jar",
+   "kind": "still",
+   "subject": "A Joseon white porcelain moon jar (dalhangari) in a potter's quiet room, seen from low down and so close that its swelling body fills the lower half of the picture and hides its own mouth.",
+   "arc": "the upper outline of the jar's swelling body",
+   "below": "the glazed surface of the jar: not pure white but warm and milky, with a faint bluish and peach cast, tiny pinholes, a barely visible horizontal seam where the two thrown halves were joined, and a soft sheen",
+   "above": "a dim room of earth walls and dark wood; behind the jar, out of focus, two more complete moon jars stand on a low wooden shelf, round, white and slightly lopsided, each with a short straight mouth rim",
+   "recognise": "the two complete moon jars in the background, and the warm, uneven white glaze of the one in front",
+   "light": "Soft daylight through a paper window from the left; the right side of the jar falls into grey shadow.",
+   "moment": "Dust floats in the shaft of window light.",
+   "avoid": [
+    "painted decoration",
+    "a lid or handles",
+    "flat pure white",
+    "a perfectly symmetric machine-made shape",
+    "flowers in the jar"
+   ]
+  },
+  {
+   "id": "h03-wafer",
+   "name_ko": "반도체 웨이퍼",
+   "name_en": "silicon wafer",
+   "kind": "still",
+   "subject": "A 300 mm silicon wafer covered with finished chips, held up by its edge inside a semiconductor cleanroom, seen face-on and so close that only the upper part of the disc is in the picture.",
+   "arc": "the upper edge of the wafer",
+   "below": "the mirror surface of the wafer with its fine regular grid of small rectangular chips, breaking the light into bands of rainbow colour that sweep across it; at the lower right edge, two fingertips in a white cleanroom glove hold the wafer by its rim",
+   "above": "the cleanroom, out of focus: amber-yellow lithography light, perforated ceiling panels, the soft shapes of stainless steel equipment",
+   "recognise": "the grid of chips on the mirror disc, the rainbow sheen, the gloved fingertips, the yellow cleanroom light",
+   "light": "Amber room light, and one white lamp whose reflection spreads into a rainbow on the wafer.",
+   "moment": "",
+   "avoid": [
+    "logos or lettering on chips or machines",
+    "a green printed circuit board with traces",
+    "a blue science-fiction glow",
+    "a square panel"
+   ],
+   "people": "Only two gloved fingertips at the edge of the wafer. No body."
+  },
+  {
+   "id": "h04-janggu",
+   "name_ko": "장구",
+   "name_en": "hourglass drum",
+   "kind": "still",
+   "subject": "A janggu, the Korean hourglass drum, lying on its side on a wooden floor and seen facing one of its two drumheads, so close that only the upper part of the round head is in the picture, at the instant a thin bamboo stick strikes the skin.",
+   "arc": "the upper rim of the round drumhead",
+   "below": "the taut, pale, slightly translucent hide of the drumhead with its fine pores, scuffs and a darker worn patch, and, to the right of the centre, the thin bamboo stick striking the skin with a faint puff of dust",
+   "above": "the iron hooks spaced along the rim, holding the red and white tension cords that run back to the other head; behind, out of focus, a dim practice room with a wooden floor, where a second janggu lies showing its whole hourglass body of red lacquered wood with a round head at each end",
+   "recognise": "the hooks and red cords on the rim, the thin bamboo stick, and the second janggu in the background showing the hourglass shape",
+   "light": "Low warm light from a window on the left, raking across the hide.",
+   "moment": "",
+   "avoid": [
+    "a Western snare drum or drum kit",
+    "a Japanese taiko with rows of nailed studs",
+    "a painted symbol on the drumhead",
+    "metal lugs and screws"
+   ],
+   "people": "Only the hand that holds the stick, entering from the right edge. No body."
+  },
+  {
+   "id": "h05-celadon",
+   "name_ko": "청자 상감운학문 매병",
+   "name_en": "inlaid celadon vase with cranes",
+   "kind": "still",
+   "subject": "A Goryeo celadon vase (maebyeong) of the 12th century, inlaid with cranes and clouds, standing in a dark museum gallery and seen from low down and so close that its broad swelling shoulder fills the lower half of the picture and hides its small mouth.",
+   "arc": "the upper outline of the vase's broad shoulder",
+   "below": "the grey-green, jade-coloured celadon glaze, thick and glassy with a fine net of crackle, and under it the inlaid decoration: white cranes with thin black beaks and legs flying among small white clouds, some of them inside double rings drawn in black and white",
+   "above": "the darkness of the gallery; behind the vase, small and out of focus, a second complete maebyeong on a plinth shows the whole shape: small mouth, broad round shoulder, body narrowing to the foot",
+   "recognise": "the jade-green crackled glaze, the white inlaid cranes and clouds, and the complete vase in the background",
+   "light": "One soft museum spotlight from above left; a long highlight slides along the shoulder.",
+   "moment": "",
+   "avoid": [
+    "blue-and-white painting",
+    "bright emerald or turquoise green",
+    "gold",
+    "dragons",
+    "a handle or lid",
+    "reflections of people in glass"
+   ]
+  },
+  {
+   "id": "h06-oled-wave",
+   "name_ko": "OLED 디스플레이",
+   "name_en": "wave of OLED screens",
+   "kind": "still",
+   "subject": "A huge display installation at a technology show: paper-thin OLED screens joined into one smooth wave that rises like a hill in a dark hall, showing perfect black and streams of liquid colour; seen from the floor in front of it, so close that the wave fills the lower half of the picture.",
+   "arc": "the top edge of the wave of screens",
+   "below": "the lit screens: perfect black, across which broad streams of saturated colour flow, magenta, cyan and gold, pixel-sharp; hairline seams between the thin panels; at the lower corners, two or three visitors in dark silhouette seen from behind, and the colours mirrored in the glossy black floor",
+   "above": "the dark hall, with ceiling trusses faintly visible and a soft glow thrown up by the screens",
+   "recognise": "that it is a wall of thin screens: the hairline seams, the pixel-sharp glow against perfect black, the mirrored floor, the small visitors in silhouette",
+   "light": "The screens are the only light.",
+   "moment": "",
+   "avoid": [
+    "logos or any text on the screens",
+    "a flat television on a wall",
+    "a concert stage",
+    "a planetarium dome",
+    "recognisable pictures on the screens"
+   ],
+   "people": "Two or three small visitors in dark silhouette, seen from behind, near the lower corners."
+  },
+  {
+   "id": "h07-kimjang",
+   "name_ko": "김장",
+   "name_en": "making kimchi for winter",
+   "kind": "still",
+   "subject": "Kimjang, the making of kimchi for the winter, in a yard in late autumn: a finished, wrapped head of cabbage kimchi lies in front, seen from low and so close that its rounded back fills the lower half of the picture, while behind it two hands in red rubber gloves work seasoning into the next cabbage.",
+   "arc": "the rounded top of the nearest wrapped cabbage",
+   "below": "the wrapped salted cabbage, its pale green and yellow-white leaves thickly coated in wet red seasoning of chilli flakes with slivers of radish, green onion and specks of garlic, glossy and dripping",
+   "above": "behind it, slightly out of focus, to the left and right of the centre, two hands in red rubber gloves spread red seasoning between the leaves of another salted cabbage half over a big red rubber basin heaped with seasoning; further back, stacks of pale salted cabbage halves",
+   "recognise": "the red rubber gloves, the red seasoning between pale cabbage leaves, the big red basin, the stacked salted cabbages",
+   "light": "Cool overcast daylight.",
+   "moment": "",
+   "avoid": [
+    "a plated restaurant dish",
+    "chopped kimchi in a small bowl",
+    "chopsticks",
+    "glass jars with labels"
+   ],
+   "people": "Only two gloved hands and forearms in flower-patterned sleeve covers. No body above the elbows."
+  },
+  {
+   "id": "h08-propeller",
+   "name_ko": "선박 프로펠러",
+   "name_en": "ship propeller in a shipyard",
+   "kind": "still",
+   "subject": "A giant bronze ship propeller, freshly cast, in the finishing hall of a Korean shipyard, seen from low and so close that one blade fills the lower half of the picture, while a worker grinds another blade.",
+   "arc": "the upper edge of the nearest blade",
+   "below": "the golden bronze surface of the blade, polished in overlapping circular swirls of the grinding wheel that catch the light, with a few darker unpolished cast patches",
+   "above": "the dim, high hall with overhead cranes and shafts of daylight; to the left, small against the metal, a worker in helmet, face shield and work clothes, seen from behind, holds a grinder against another blade and throws a fan of orange sparks; behind, the hub and the other blades of the propeller",
+   "recognise": "the golden swirl-polished bronze, the hub and other blades behind, and the small worker with sparks who shows the size",
+   "light": "Daylight from high windows; the sparks light the worker's side.",
+   "moment": "",
+   "avoid": [
+    "an aircraft propeller or wind-turbine blade",
+    "painted steel",
+    "lettering or numbers on the blade",
+    "a ship in the water"
+   ],
+   "people": "One small worker seen from behind, the face hidden by helmet and shield."
+  },
+  {
+   "id": "h09-buchaechum",
+   "name_ko": "부채춤",
+   "name_en": "fan dance",
+   "kind": "still",
+   "subject": "Buchaechum, the Korean fan dance, on a dark stage: a row of dancers hold their large peony fans edge to edge so that the fans join into one great rounded wave, seen from the front and so close that the wave of fans fills the lower half of the picture.",
+   "arc": "the upper edge of the joined fans, which together make one continuous rounded crest",
+   "below": "the open fans overlapping like petals: paper painted with large pink and red peony blossoms and green leaves on a pale ground, slender bamboo ribs showing through, the outer edges trimmed with fluffy pink and white feathers; here and there, between the fans, the wide sleeves of hanbok in bright silk",
+   "above": "the dark stage with a soft wash of deep blue light and a little haze",
+   "recognise": "the peony-painted fans with their feather edges joined into one wave, and the bright hanbok sleeves between them",
+   "light": "Warm stage light from the front on the fans; cool blue behind.",
+   "moment": "The fans tremble; the feathers along the crest are slightly blurred by movement.",
+   "avoid": [
+    "Japanese fans with a red sun or gold leaf",
+    "Chinese ribbon fans",
+    "plain single-colour fans",
+    "heads rising above the fans"
+   ],
+   "people": "The dancers are completely hidden behind and below their fans: only hands and silk sleeves show."
+  },
+  {
+   "id": "h10-ramyeon",
+   "name_ko": "양은냄비 라면",
+   "name_en": "ramyeon in a nickel-silver pot",
+   "kind": "still",
+   "subject": "Ramyeon just cooked in a small, dented, gold-coloured nickel-silver pot, late at night, seen from low and very close across the pot, while chopsticks lift a tangle of curly noodles out of it.",
+   "arc": "the far rim of the round pot",
+   "below": "inside the pot: red-orange spicy broth, curly yellow noodles, a half-set egg and chopped green onion; the thin gold-coloured metal of the pot, dented and dulled by years of use, with a small handle at each side",
+   "above": "steam rising in thick curls and catching the light; to the left of the centre, wooden chopsticks held by a hand that enters from the upper left hold up a tangle of curly noodles, dripping; behind, out of focus, a small dish of kimchi and the pot's lid on a low table",
+   "recognise": "the dented gold-coloured pot with two small handles, the curly noodles on chopsticks, the red broth, the kimchi",
+   "light": "One warm lamp from the right in a dark room; the steam lights up.",
+   "moment": "",
+   "avoid": [
+    "any packaging or brand",
+    "a ceramic ramen bowl",
+    "straight noodles, sliced pork, a sheet of seaweed or fish-cake swirl (it is not Japanese ramen)",
+    "a soup spoon standing in the pot"
+   ],
+   "people": "Only one hand with chopsticks. No body."
+  },
+  {
+   "id": "h11-dolsot",
+   "name_ko": "돌솥비빔밥",
+   "name_en": "bibimbap in a hot stone pot",
+   "kind": "still",
+   "subject": "Dolsot bibimbap, rice with vegetables in a sizzling hot stone pot, just served in a restaurant, seen from low and very close across the pot.",
+   "arc": "the far rim of the thick, round, dark stone pot",
+   "below": "inside the pot: neat sections of seasoned vegetables laid on rice, orange carrot, dark green spinach, pale bean sprouts, brown fernbrake, sliced shiitake and courgette, with a raw egg yolk in the middle beside a spoonful of deep red gochujang and a scatter of sesame seeds; the rice crackling where it touches the hot stone",
+   "above": "thin steam and heat haze; to the right of the centre, a long-handled metal spoon held by a hand comes in to mix; behind, out of focus, small white dishes of kimchi and side dishes on a wooden table",
+   "recognise": "the coloured sections of vegetables around the egg yolk, the red gochujang, the black stone pot on its wooden base, the long metal spoon",
+   "light": "Daylight from a window at the left.",
+   "moment": "",
+   "avoid": [
+    "a Japanese rice bowl with raw fish",
+    "chopsticks standing upright in the rice",
+    "a thin ceramic bowl",
+    "any lettering on dishes"
+   ],
+   "people": "Only one hand with the spoon. No body."
+  },
+  {
+   "id": "h12-car-body",
+   "name_ko": "자동차 차체 용접",
+   "name_en": "car body on the welding line",
+   "kind": "still",
+   "subject": "The bare steel body of a car on the welding line of a Korean car factory, seen from the side and so close that the long curve of its roof fills the lower half of the picture, while robot arms weld it.",
+   "arc": "the roof line of the unpainted car body",
+   "below": "the bare grey steel of the body shell: the roof panel, pillars and empty door openings, with rows of small round spot-weld dimples along the seams",
+   "above": "orange industrial robot arms reaching in from the left and the right of the centre, their welding tongs at the roof rails throwing bursts of white-orange sparks that arc and fall; behind them the factory hall with rows of lights, out of focus",
+   "recognise": "the unpainted car body with empty door openings, the orange robot arms, the showers of sparks",
+   "light": "Cool overhead factory light; the sparks are warm.",
+   "moment": "Sparks burst from two weld points at once.",
+   "avoid": [
+    "badges, logos or emblems",
+    "a finished painted car",
+    "people",
+    "lettering on the robots",
+    "licence plates"
+   ]
+  },
+  {
+   "id": "h13-tea-field",
+   "name_ko": "보성 녹차밭",
+   "name_en": "green tea field",
+   "kind": "still",
+   "subject": "The green tea fields of Boseong on an early summer morning: a rounded hill whose whole slope is combed into long parallel rows of tea bushes, seen from the neighbouring slope with a long lens so that the hill fills the lower half of the picture.",
+   "arc": "the crest of the tea hill",
+   "below": "the hill, covered from side to side with dense, clipped, rounded rows of tea bushes that follow its curve like the lines of a fingerprint, fresh bright green on top and dark between the rows, wet with dew; on the left, small, one tea picker in a wide-brimmed straw hat seen from behind, with a basket",
+   "above": "pale morning mist glowing with low sun, and far behind, soft and dark, a row of tall cedar trees",
+   "recognise": "the parallel curved rows of clipped tea bushes, the cedars in the mist, the small picker in a straw hat",
+   "light": "Low sun from behind on the right; the mist glows.",
+   "moment": "Mist drifts across the rows.",
+   "avoid": [
+    "flooded rice terraces",
+    "a snow-capped volcano in the background",
+    "a conical hat",
+    "poles with fans"
+   ],
+   "people": "One small tea picker, far away, seen from behind.",
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h14-hojakdo",
+   "name_ko": "민화 호작도",
+   "name_en": "folk painting of tiger and magpie",
+   "kind": "still",
+   "subject": "A late Joseon folk painting (minhwa) of the tiger-and-magpie kind (hojakdo), reproduced so close that the tiger's arched back fills the lower half of the picture.",
+   "arc": "the top line of the tiger's arched back, drawn as one bold ink line",
+   "below": "the tiger's body painted in the naive folk manner: yellow-ochre fur with bold wavy black stripes and a few round leopard spots mixed in, fine white hairs drawn stroke by stroke; at the lower left the tiger's round head turned upward with huge round yellow-green eyes and a comic grin; at the far right its tail curling up",
+   "above": "the bare paper sky of the painting; from the upper left corner a gnarled pine branch with dark green needle clusters, on which a black-and-white magpie sits looking down at the tiger",
+   "recognise": "the comic folk tiger with huge eyes, its mix of stripes and spots, the magpie on the pine branch",
+   "light": "",
+   "moment": "",
+   "avoid": [
+    "a realistic photograph of a tiger",
+    "red seals, signatures or calligraphy",
+    "a modern cartoon mascot",
+    "a frame or mount"
+   ],
+   "look": "A real Joseon painting in ink and mineral pigments on old, yellowed paper or silk, reproduced flat like a museum photograph: visible brush strokes, uneven washes of pigment, the weave and fibres of the ground, slight stains and creases, fine film grain. Not a photograph of a real scene, not a digital illustration, not a cartoon."
+  },
+  {
+   "id": "h15-najeon",
+   "name_ko": "나전칠기",
+   "name_en": "mother-of-pearl lacquerware",
+   "kind": "still",
+   "subject": "A round Korean lacquer box inlaid with mother-of-pearl (najeonchilgi) on a craftsman's table, seen from low down and so close that its gently domed lid fills the lower half of the picture.",
+   "arc": "the upper outline of the domed lid",
+   "below": "deep black lacquer polished like a mirror, inlaid with mother-of-pearl: chrysanthemum blossoms and scrolling vines cut from abalone shell, each petal a separate sliver flashing pink, green and blue, with fine twisted wire for the stems",
+   "above": "the dim workroom out of focus: loose slivers of abalone shell and a small fret saw on the wooden table, and at the left a hand with fine tweezers holding one small piece of shell",
+   "recognise": "the iridescent shell flowers and vines set into black lacquer, the loose shell pieces, the tweezers",
+   "light": "A single desk lamp from the right; the shell flashes where the light hits it.",
+   "moment": "",
+   "avoid": [
+    "gold-powder painting",
+    "red carved lacquer",
+    "jewels or glitter",
+    "a plastic sheen",
+    "a rectangular chest"
+   ],
+   "people": "Only one hand with tweezers, at the left. No body."
+  },
+  {
+   "id": "h16-lightstick",
+   "name_ko": "응원봉",
+   "name_en": "concert lightstick",
+   "kind": "still",
+   "subject": "A K-pop concert in a dark arena: a raised hand holds a glowing lightstick, seen from just behind it and so close that its clear round globe fills the lower half of the picture.",
+   "arc": "the upper outline of the lightstick's clear round globe",
+   "below": "the globe of clear, slightly scratched plastic glowing from inside with soft light that shades from pink to blue, tiny reflections moving in it, and under it the fingers of the hand that holds the handle",
+   "above": "the whole arena beyond, out of focus: an ocean of thousands of the same small lights in the stands, curving away into the dark, and far off, beams of stage light in haze",
+   "recognise": "the glowing globe on its handle held up by a hand, and the sea of identical lights filling the arena",
+   "light": "The lights are the only light.",
+   "moment": "",
+   "avoid": [
+    "a logo, symbol or letters in or on the globe",
+    "the design of any particular fan club",
+    "a smartphone screen",
+    "candles or glow sticks"
+   ],
+   "people": "Only the one hand that holds the lightstick; the crowd is nothing but points of light. No performers."
+  },
+  {
+   "id": "h17-onggi-rain",
+   "name_ko": "장독대의 비",
+   "name_en": "fermentation jars in the rain",
+   "kind": "still",
+   "subject": "Onggi, the dark brown earthenware jars in which soy sauce, soybean paste and kimchi ferment, on the jar terrace (jangdokdae) of a Korean house in summer rain; seen from low and so close that the swelling body of the nearest big jar fills the lower half of the picture and hides its own lid.",
+   "arc": "the upper outline of the nearest jar's swelling body",
+   "below": "the dark red-brown glaze of the jar, slightly rough, with the potter's quick wavy lines drawn through it with the fingers, streaked by running rain and beaded with drops",
+   "above": "rain falling in fine lines; behind, out of focus, rows of the same jars, large and small, each with its lid, on a terrace of flat stones before a low wall of stone and clay topped with roof tiles, and wet green leaves",
+   "recognise": "the rows of lidded brown jars on the stone terrace, and the finger-drawn wavy lines in the glaze",
+   "light": "Soft grey rain light; the wet jar gleams.",
+   "moment": "Raindrops burst on the jar and run down it.",
+   "avoid": [
+    "blue-and-white porcelain jars",
+    "terracotta flowerpots",
+    "wooden barrels",
+    "plastic containers",
+    "labels"
+   ]
+  },
+  {
+   "id": "h18-samgyeopsal",
+   "name_ko": "삼겹살",
+   "name_en": "pork belly on the table grill",
+   "kind": "still",
+   "subject": "Samgyeopsal, thick slices of pork belly, grilling on a round cast-iron pan set into a restaurant table, seen from low and very close across the pan, while scissors cut the meat.",
+   "arc": "the far rim of the round grill pan",
+   "below": "the black pan: long thick slices of pork belly browning and glistening, whole cloves of garlic, and a row of kimchi grilling in the fat, which bubbles",
+   "above": "smoke and steam; to the left of the centre, a hand with metal tongs lifts the end of a slice while kitchen scissors in another hand cut it; behind, out of focus, a basket of green lettuce and perilla leaves, small side dishes, a plain green glass bottle with no label, and the round steel exhaust duct that hangs over the table",
+   "recognise": "pork belly cut with scissors and tongs on a round table grill, kimchi and garlic on the grill, lettuce and side dishes, the exhaust duct",
+   "light": "Warm restaurant light from above.",
+   "moment": "",
+   "avoid": [
+    "a grate with sausages or steak",
+    "labels or logos on bottles",
+    "a knife and fork",
+    "any lettering"
+   ],
+   "people": "Only two hands, one with tongs and one with scissors. No body."
+  },
+  {
+   "id": "h19-jjigae",
+   "name_ko": "순두부찌개",
+   "name_en": "soft tofu stew boiling",
+   "kind": "still",
+   "subject": "Sundubu-jjigae, spicy soft tofu stew, boiling fiercely in a small black earthenware pot just set on the table, seen from low and very close across the pot.",
+   "arc": "the far rim of the round black pot",
+   "below": "the stew at a rolling boil: bright red broth under a film of chilli oil, soft white curds of tofu, a raw egg just cracked into the middle, chopped green onion, a few small clams, bubbles bursting; the rough black earthenware of the pot on its saucer",
+   "above": "steam rising thickly; behind, out of focus, a steel bowl of rice with its lid, small dishes of kimchi and side dishes, a long metal spoon and flat metal chopsticks on the table",
+   "recognise": "the rough black pot on its saucer, the red boiling broth with white tofu and an egg, the steel rice bowl and metal chopsticks",
+   "light": "Daylight from a window behind on the left; the steam glows.",
+   "moment": "The stew boils over at one side.",
+   "avoid": [
+    "Japanese miso soup",
+    "a divided hot pot",
+    "noodles",
+    "a white Western soup bowl"
+   ]
+  },
+  {
+   "id": "h20-ddp",
+   "name_ko": "동대문디자인플라자",
+   "name_en": "Dongdaemun Design Plaza",
+   "kind": "still",
+   "subject": "Dongdaemun Design Plaza in Seoul at blue hour: the building's huge seamless curved skin of aluminium panels, seen from close below so that one great swelling curve fills the lower half of the picture.",
+   "arc": "the upper outline of the curved building against the sky",
+   "below": "the skin of the building: thousands of silver aluminium panels, each a slightly different shape, fitted in a flowing pattern, many of them perforated with small holes, gleaming with the reflected colours of the city",
+   "above": "a deep blue evening sky; at the far left and right, out of focus, city towers with lit windows",
+   "recognise": "the smooth futuristic curve covered in fitted, perforated aluminium panels, and the night city behind",
+   "light": "The last blue daylight, with soft warm light washing the panels from below.",
+   "moment": "",
+   "avoid": [
+    "signs or lettering",
+    "sharp corners",
+    "a glass curtain wall",
+    "a sports stadium"
+   ]
+  },
+  {
+   "id": "h21-gat",
+   "name_ko": "갓",
+   "name_en": "horsehair hat",
+   "kind": "still",
+   "subject": "A gat, the black hat of a Joseon gentleman, lying on the pale paper-covered floor of a hanok room, seen from directly above and so close that only the upper part of its wide round brim is in the picture.",
+   "arc": "the outer edge of the brim",
+   "below": "the brim: a translucent black mesh woven of hair-fine bamboo threads in a radiating pattern, through which the floor shows; at the bottom of the picture, the foot of the tall cylindrical crown of horsehair",
+   "above": "the floor of oiled yellow paper, on which the sun through a lattice window lays a grid of soft shadows and the brim casts its own fine net of shadow; at the upper left the hat's two strings of amber and bamboo beads curl on the floor",
+   "recognise": "the translucent black mesh of the brim, the foot of the crown, the bead strings",
+   "light": "Low sun through a paper window from the upper right.",
+   "moment": "",
+   "avoid": [
+    "a Western top hat",
+    "a straw hat",
+    "a solid opaque brim",
+    "a person wearing the hat"
+   ]
+  },
+  {
+   "id": "h22-rain-umbrella",
+   "name_ko": "비 오는 골목",
+   "name_en": "clear umbrella in a neon alley",
+   "kind": "still",
+   "subject": "A rainy night in a Seoul alley of bars and restaurants: someone under a clear vinyl umbrella, seen from just behind, so close that the transparent dome of the umbrella fills the lower half of the picture.",
+   "arc": "the upper outline of the umbrella's clear dome",
+   "below": "the clear vinyl of the umbrella covered with raindrops and running streaks that sparkle pink, cyan and amber, its thin white ribs, and through it, blurred, the dark hair and shoulders of the person beneath, seen from behind",
+   "above": "the wet alley out of focus: neon tubes and lit shop fronts reduced to soft discs and smears of colour with no legible lettering, steam from a street stall, overhead wires, rain falling through the light",
+   "recognise": "the clear vinyl umbrella with white ribs and raindrops, the person's back beneath it, the neon alley",
+   "light": "Neon light from the alley ahead; the drops on the umbrella glow.",
+   "moment": "Drops run down the vinyl.",
+   "avoid": [
+    "any legible sign or lettering in any script",
+    "paper lanterns with characters",
+    "a coloured or paper umbrella",
+    "science-fiction skyscrapers"
+   ],
+   "people": "One person under the umbrella, seen from behind only."
+  },
+  {
+   "id": "h23-oreum",
+   "name_ko": "제주 오름의 억새",
+   "name_en": "Jeju volcanic cone with silver grass",
+   "kind": "still",
+   "subject": "An oreum, one of the small grass-covered volcanic cones of Jeju Island, in late autumn, seen from the foot of its slope with a long lens so that its smooth rounded crest fills the lower half of the picture.",
+   "arc": "the crest of the oreum",
+   "below": "the slope, covered with silver grass in bloom: thousands of pale feathery plumes all leaning one way in the wind and shining against the low sun, with darker tawny grass between; in the lower corner a low wall of black basalt stones",
+   "above": "a wide sky with low fast clouds lit from below; far to the right, small on the ridge, two Jeju ponies grazing",
+   "recognise": "the smooth treeless volcanic hill, the shining silver grass, the black basalt wall, the ponies",
+   "light": "Low sun from behind on the left.",
+   "moment": "Wind runs through the grass in waves.",
+   "avoid": [
+    "trees on the hill",
+    "a snow-capped mountain",
+    "wind turbines",
+    "a garden with pampas grass"
+   ],
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h24-gimbap",
+   "name_ko": "김밥",
+   "name_en": "gimbap",
+   "kind": "still",
+   "subject": "Gimbap just sliced: one piece stands on its side on a wooden board, seen face-on in extreme close-up so that only the upper part of its round cut face is in the picture.",
+   "arc": "the upper edge of the round slice, the dark seaweed wrapper",
+   "below": "the cut face: glistening white rice grains packed around the fillings, yellow pickled radish, orange carrot, green spinach, yellow egg, brown burdock and pink ham; sesame seeds on the seaweed",
+   "above": "behind, out of focus, the row of other slices, and at the left a hand brushing sesame oil on a whole uncut roll that lies on a bamboo mat",
+   "recognise": "the round cross-section with its coloured fillings in white rice, the dark seaweed, the uncut roll on a bamboo mat",
+   "light": "Soft daylight from the left in a kitchen.",
+   "moment": "",
+   "avoid": [
+    "raw fish, wasabi, pickled ginger or a soy sauce dish (it is not sushi)",
+    "chopsticks",
+    "a plastic tray"
+   ],
+   "people": "Only one hand with a brush, at the left. No body."
+  },
+  {
+   "id": "h25-bingsu",
+   "name_ko": "팥빙수",
+   "name_en": "shaved ice with red beans",
+   "kind": "still",
+   "subject": "Patbingsu, Korean shaved ice, in a brass bowl in a traditional tea house on a summer afternoon: a tall rounded mound of fine milky shaved ice, seen from the side and so close that the mound fills the lower half of the picture.",
+   "arc": "the top of the mound of shaved ice",
+   "below": "the mound of ice, fine and soft as fresh snow, its crystals glittering; sweet red beans spilling down its right side and a few small cubes of rice cake dusted with roasted soybean powder at the lower left; at the bottom corners the rim of the golden brass bowl, beaded with cold",
+   "above": "to the left of the centre a thin stream of condensed milk falls onto the ice from a small pitcher at the top edge; behind, out of focus, a paper window and a reed blind with summer light",
+   "recognise": "the snowy ice with red beans and rice cake cubes, the brass bowl, the stream of milk",
+   "light": "Soft window light from behind on the right.",
+   "moment": "",
+   "avoid": [
+    "ice-cream scoops, wafers, whipped cream or fruit",
+    "a glass sundae cup",
+    "syrup in bright artificial colours"
+   ]
+  },
+  {
+   "id": "h26-bangjja",
+   "name_ko": "방짜유기",
+   "name_en": "hand-forged bronze ware",
+   "kind": "still",
+   "subject": "Bangjja yugi, Korean hand-forged bronze ware, being made in a dark forge: a glowing bronze bowl just out of the fire lies upside down on the anvil, held with long tongs while hammers beat it; seen from low and so close that the rounded back of the bowl fills the lower half of the picture.",
+   "arc": "the upper outline of the upturned glowing bowl",
+   "below": "the rounded back of the bowl, glowing orange-red, covered with the overlapping dents of hammer blows, dark scale flaking off it; at the lower left the tips of the long iron tongs that grip its rim",
+   "above": "the darkness of the forge with the glow of a charcoal fire at one side; to the left and right of the centre, two heavy long-handled hammers held by gloved forearms, one raised and one coming down; sparks and flakes fly",
+   "recognise": "the glowing hammered bowl, the long tongs, the hammers of craftsmen striking in turn",
+   "light": "The glowing metal and the fire are the only light.",
+   "moment": "",
+   "avoid": [
+    "a sword or horseshoe",
+    "molten metal being poured",
+    "modern machines",
+    "a finished shiny bowl"
+   ],
+   "people": "Only gloved hands and forearms with hammers and tongs. No bodies."
+  },
+  {
+   "id": "h27-hapjukseon",
+   "name_ko": "합죽선",
+   "name_en": "folding fan of bamboo and paper",
+   "kind": "still",
+   "subject": "A hapjukseon, the Korean folding fan of bamboo and mulberry paper, held fully open against the light of a paper window, seen face-on and so close that only its upper part is in the picture.",
+   "arc": "the upper edge of the open fan",
+   "below": "the leaf of the fan: pale handmade paper, translucent in the back light, pleated in fine regular folds, with the dark slender bamboo ribs fanning up from below like rays, and a few orchid leaves painted across it in ink",
+   "above": "the lattice of a hanok window covered with white paper, softly out of focus and glowing with daylight",
+   "recognise": "the pleated paper, the many thin bamboo ribs converging downward, the ink orchid",
+   "light": "Daylight through the paper window behind the fan.",
+   "moment": "The fan trembles slightly in the hand.",
+   "avoid": [
+    "a red sun, gold leaf or cherry blossoms on the fan",
+    "a round silk fan",
+    "calligraphy, characters or seals",
+    "feathers"
+   ]
+  },
+  {
+   "id": "h28-gamasot",
+   "name_ko": "가마솥밥",
+   "name_en": "rice in an iron cauldron",
+   "kind": "still",
+   "subject": "A gamasot, the big black cast-iron cauldron built into the clay stove of a Korean farmhouse kitchen, at the moment its heavy lid is lifted off freshly cooked rice; seen from low and very close across the cauldron.",
+   "arc": "the far rim of the round cauldron",
+   "below": "the cauldron full of just-cooked white rice, every grain glossy, with a wooden rice paddle resting in it at the right; the thick black iron rim, worn and greasy, set into the pale clay of the stove",
+   "above": "a great cloud of steam billowing up and catching the light; to the left of the centre, a hand with a cloth lifts the iron lid by its knob, tilted and dripping; behind, the smoke-blackened clay wall of the kitchen",
+   "recognise": "the black iron cauldron set in a clay stove, its lid with a knob, the white rice and wooden paddle, the steam",
+   "light": "Morning light from a small window on the right, cutting through the steam.",
+   "moment": "",
+   "avoid": [
+    "an electric rice cooker",
+    "a wok",
+    "a stainless steel pot",
+    "fried rice"
+   ],
+   "people": "Only one hand with a cloth, lifting the lid. No body."
+  },
+  {
+   "id": "h29-choga-snow",
+   "name_ko": "눈 내린 초가",
+   "name_en": "thatched roof under snow",
+   "kind": "still",
+   "subject": "A thatched farmhouse (choga) in a Korean folk village on a winter morning, seen with a long lens so close that its rounded straw roof under fresh snow fills the lower half of the picture.",
+   "arc": "the top line of the snow-covered thatched roof",
+   "below": "the thick rounded roof of rice straw under a smooth cap of snow, the net of straw rope that holds the thatch showing through as a criss-cross of soft ridges, icicles along the eaves, and at the bottom a strip of clay wall and wooden posts",
+   "above": "snow falling softly against a grey-white sky; at the left, the bare branches of a persimmon tree with a few orange persimmons left on it and a magpie; at the right, a thin thread of smoke from the chimney",
+   "recognise": "the rounded straw thatch with its rope net, the icicles on the eaves, the persimmons left on the bare tree",
+   "light": "Soft, even snow light.",
+   "moment": "Snow falls and the smoke drifts.",
+   "avoid": [
+    "a steep Japanese farmhouse roof",
+    "a tiled roof",
+    "an English cottage",
+    "Christmas decorations",
+    "people"
+   ],
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h30-gochu",
+   "name_ko": "고추 말리기",
+   "name_en": "red chillies drying",
+   "kind": "still",
+   "subject": "Red chilli peppers drying in the autumn sun on a big round wicker tray in a Korean farmyard, seen from low and very close across the tray.",
+   "arc": "the far rim of the big round wicker tray",
+   "below": "the tray heaped with whole dried red chillies, deep glossy red, wrinkled, with their curled green-brown stems, a few split open showing pale seeds; the woven wicker rim worn smooth",
+   "above": "the farmyard out of focus: a row of brown fermentation jars, a clay wall with roof tiles, sunlight; at the left a hand in a cotton work glove turns the chillies over",
+   "recognise": "the heap of whole dried red chillies on a woven tray, the jars and the tiled clay wall behind",
+   "light": "Strong low autumn sun from the right.",
+   "moment": "",
+   "avoid": [
+    "fresh green chillies",
+    "chilli powder in bowls",
+    "strings of chillies as decoration",
+    "a market stall with price signs"
+   ],
+   "people": "Only one gloved hand at the left. No body."
+  },
+  {
+   "id": "h31-dalgona",
+   "name_ko": "달고나",
+   "name_en": "honeycomb sugar candy",
+   "kind": "still",
+   "subject": "Dalgona, Korean honeycomb sugar candy, being made at a street stall: melted sugar in a small steel ladle over a flame swells into a foaming dome the moment baking soda is stirred in; seen from the side and so close that the dome fills the lower half of the picture.",
+   "arc": "the top of the swelling caramel foam",
+   "below": "the puffing foam, golden brown and glossy, full of tiny bubbles, rising above the rim of the small blackened steel ladle; at the right the tip of a wooden chopstick that stirs it; at the bottom edge the blue flame of a small burner",
+   "above": "the dim stall behind, out of focus: on a steel tray, finished flat round candies, each stamped with a simple shape, a star, a heart, a circle, an umbrella; and a round steel press",
+   "recognise": "the small ladle over a flame, the foaming caramel, the flat round candies stamped with simple shapes",
+   "light": "The warm light of one bare bulb from the left.",
+   "moment": "",
+   "avoid": [
+    "letters or numbers stamped in the candies",
+    "tracksuits or masks",
+    "packaged sweets",
+    "whipped coffee"
+   ],
+   "people": "Only the hand that holds the chopstick, at the right edge. No body."
+  },
+  {
+   "id": "h32-jwibulnori",
+   "name_ko": "쥐불놀이",
+   "name_en": "fire swinging on the first full moon",
+   "kind": "still",
+   "subject": "Jwibulnori, the fire-swinging game of the first full moon of the lunar year: at night in a harvested rice field someone swings a can of burning embers on a wire in great circles, photographed with a long exposure so that the fire draws one glowing ring; seen so close that only the upper part of the ring is in the picture.",
+   "arc": "the upper part of the ring of fire",
+   "below": "the ring itself, a band of orange-gold streaks; inside it, the black silhouette of the person who swings the can, seen from behind, standing on rice stubble",
+   "above": "sparks thrown outward from the ring, flying up and falling as short curved streaks; a deep blue-black sky with a small full moon at the upper left, and the dark line of low hills",
+   "recognise": "the ring of fire with flying sparks, the dark figure in a stubble field, the full moon",
+   "light": "",
+   "moment": "",
+   "avoid": [
+    "fireworks",
+    "burning steel wool in a city",
+    "fire dancers on a beach",
+    "a lit face"
+   ],
+   "people": "One person as a black silhouette, seen from behind.",
+   "look": "A long-exposure night photograph on 35 mm film: moving fire drawn as continuous streaks, the dark parts deep and clean, fine film grain. No computer-rendered sheen."
+  },
+  {
+   "id": "h33-rocket",
+   "name_ko": "발사",
+   "name_en": "rocket launch",
+   "kind": "still",
+   "subject": "A Korean space rocket lifting off from its pad at the space centre on the south coast, seen from far away with a long lens: the exhaust, blown sideways out of the flame trench, piles up into one huge rounded cloud that fills the lower half of the picture.",
+   "arc": "the top of the great exhaust cloud",
+   "below": "the cloud of exhaust and steam, white and cream, billowing, lit orange from within at its left side",
+   "above": "at the left third of the picture, the slim white rocket with no markings rising on a long bright flame beside the green steel launch tower; behind, a pale morning sky, wooded hills and a strip of sea",
+   "recognise": "the white rocket on its flame, the green launch tower, the huge exhaust cloud, the hills and sea",
+   "light": "Clear morning light; the flame lights the cloud from the left.",
+   "moment": "The cloud is still swelling.",
+   "avoid": [
+    "flags, logos or lettering on the rocket or tower",
+    "a space shuttle with boosters",
+    "a desert launch site",
+    "an explosion"
+   ]
+  },
+  {
+   "id": "h34-archery",
+   "name_ko": "양궁 과녁",
+   "name_en": "archery target",
+   "kind": "still",
+   "subject": "A target on a Korean archery range, seen face-on with a long lens and so close that only its upper part is in the picture, the instant an arrow strikes.",
+   "arc": "the upper edge of the round target",
+   "below": "the target face with its coloured rings, gold in the middle, then red, blue, black and white, printed on paper over tightly coiled straw and pitted with old arrow holes; at the bottom of the picture, three arrows with bright fletching stuck close together in the gold, and a fourth that has just struck, its shaft blurred and still quivering",
+   "above": "the green of the range, out of focus, in evening light",
+   "recognise": "the coloured rings, the gold centre crowded with arrows, the straw of the butt",
+   "light": "Low evening sun from the left.",
+   "moment": "",
+   "avoid": [
+    "numbers or logos on the target",
+    "a dartboard",
+    "a person",
+    "a bullseye pattern of only red and white"
+   ]
+  },
+  {
+   "id": "h35-makgeolli",
+   "name_ko": "막걸리",
+   "name_en": "rice wine poured from a kettle",
+   "kind": "still",
+   "subject": "Makgeolli, cloudy rice wine, being poured from a dented gold-coloured nickel-silver kettle into a wide shallow bowl of the same metal on the wooden table of a market tavern; seen from low and very close across the bowl.",
+   "arc": "the far rim of the bowl",
+   "below": "the bowl filling with milky white makgeolli, its surface ringed with ripples and small bubbles where the stream lands at the left of the centre; the gold-coloured metal dented and worn",
+   "above": "the stream falling from the spout of the kettle, which enters at the upper left; behind, out of focus, a plate with a green onion pancake and a small dish of kimchi",
+   "recognise": "the gold-coloured kettle and bowl, the milky drink, the green onion pancake",
+   "light": "Warm light from a bare bulb above on the right.",
+   "moment": "Ripples spread from the falling stream.",
+   "avoid": [
+    "a ceramic sake set",
+    "glass bottles with labels",
+    "beer",
+    "a wine glass"
+   ]
+  },
+  {
+   "id": "h36-tteokbokki",
+   "name_ko": "떡볶이",
+   "name_en": "rice cakes in red sauce at a street stall",
+   "kind": "still",
+   "subject": "Tteokbokki simmering in a wide shallow steel pan at a street stall on a winter evening, seen from low and very close across the pan.",
+   "arc": "the far rim of the wide pan",
+   "below": "the pan full of finger-thick white rice cakes, glossy in thick bright red chilli sauce, with triangles of fish cake, a boiled egg and green onion, the sauce bubbling",
+   "above": "steam; to the right of the centre a steel ladle held by a hand stirs; behind, out of focus, skewers of fish cake standing in a steaming tank of broth, and the orange tarpaulin of the stall glowing in lamp light",
+   "recognise": "the cylinder-shaped rice cakes in red sauce, the fish-cake skewers in broth, the orange tent of the stall",
+   "light": "A bare bulb above; cold blue dusk outside the tent.",
+   "moment": "",
+   "avoid": [
+    "pasta",
+    "price boards or any lettering",
+    "paper cups with logos",
+    "chopsticks standing upright"
+   ],
+   "people": "Only one hand with a ladle. No body."
+  },
+  {
+   "id": "h37-salt-farm",
+   "name_ko": "염전",
+   "name_en": "sea salt farm",
+   "kind": "still",
+   "subject": "A salt farm on the tidal flats of Sinan on the south-west coast at the end of a summer day: a fresh heap of sea salt raked together on the dark floor of an evaporation pond, seen from low and so close that the heap fills the lower half of the picture.",
+   "arc": "the top of the salt heap",
+   "below": "the heap of coarse, wet, grey-white sea salt, its big cubic crystals glittering",
+   "above": "the flat shallow ponds mirroring an orange and violet sky, divided by low earth banks; far off, a row of low wooden salt storehouses with dark roofs; at the left, small, a salt worker seen from behind pushes a long wooden rake through the water",
+   "recognise": "the heap of coarse sea salt, the mirror-like ponds, the wooden storehouses, the worker with a rake",
+   "light": "The sun has just set behind the heap; the sky lights the water.",
+   "moment": "",
+   "avoid": [
+    "snow",
+    "a salt shaker",
+    "trucks and conveyor belts",
+    "pink salt lakes"
+   ],
+   "people": "One small worker, far away, seen from behind.",
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h38-mugunghwa",
+   "name_ko": "무궁화",
+   "name_en": "rose of Sharon",
+   "kind": "still",
+   "subject": "A mugunghwa, the rose of Sharon, wet with morning dew, seen from the side in extreme close-up so that one curved petal fills the lower half of the picture.",
+   "arc": "the upper edge of the nearest petal",
+   "below": "the petal: pale pink, thin as paper, with fine darker veins running up it and a deep crimson flare at its base, beaded with dew",
+   "above": "behind, out of focus, the centre of the flower with its pale yellow column of stamens, a second whole blossom, and dark green leaves in early light",
+   "recognise": "the pale pink petals with a crimson centre and a pale yellow column of stamens, and the whole blossom behind",
+   "light": "Early sun from behind on the left, shining through the petal.",
+   "moment": "",
+   "avoid": [
+    "a red tropical hibiscus with a long stamen",
+    "cherry blossom",
+    "a rose",
+    "a vase"
+   ]
+  },
+  {
+   "id": "h39-dol-hareubang",
+   "name_ko": "돌하르방",
+   "name_en": "stone guardian of Jeju",
+   "kind": "still",
+   "subject": "A dol hareubang, one of the old guardian figures of Jeju Island carved from black basalt, seen from behind and so close that the round cap on its head fills the lower half of the picture.",
+   "arc": "the upper outline of the figure's round cap",
+   "below": "the cap: grey-black basalt full of holes and pores, patched with pale lichen and a little moss",
+   "above": "a field of yellow canola flowers out of focus, a low wall of black basalt stones, and at the right, small and soft, a second dol hareubang facing the camera, with round eyes, a broad nose and both hands on its belly; a strip of blue sea and sky",
+   "recognise": "the porous black basalt, the second figure in the background showing the whole shape, the canola field and stone wall",
+   "light": "Bright spring sun from the left.",
+   "moment": "",
+   "avoid": [
+    "an Easter Island head",
+    "a smooth grey concrete statue",
+    "a souvenir shop",
+    "lettering on a plinth"
+   ]
+  },
+  {
+   "id": "h40-han-bridge",
+   "name_ko": "한강의 아치교",
+   "name_en": "arch bridge over the Han River",
+   "kind": "still",
+   "subject": "A steel arch bridge over the Han River in Seoul at blue hour, seen from the riverside with a long lens so that one great arch fills the lower half of the picture.",
+   "arc": "the top of the steel arch",
+   "below": "the arch: red-orange painted steel ribs, and the row of hangers running down from it to the deck, where the lights of cars draw white and red streaks; under the deck the dark river with long reflections",
+   "above": "an evening sky shading from orange to deep blue; behind, out of focus, long rows of tall apartment blocks with lit windows on the far bank, and low hills",
+   "recognise": "the red-orange steel arch with its hangers, the streaks of car lights, the rows of apartment blocks along the river",
+   "light": "The last light of dusk; the bridge lamps are on.",
+   "moment": "",
+   "avoid": [
+    "suspension bridge towers with draped cables",
+    "a stone bridge",
+    "signs or lettering",
+    "boats with logos"
+   ],
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  },
+  {
+   "id": "h41-irworobongdo",
+   "name_ko": "일월오봉도",
+   "name_en": "sun, moon and five peaks",
+   "kind": "still",
+   "subject": "A Joseon court screen painting of the sun, moon and five peaks (Irworobongdo), the picture that stood behind the king's throne, reproduced so close that the broad rounded top of the central peak fills the lower half of the picture.",
+   "arc": "the upper outline of the central peak",
+   "below": "the peak, painted in dense malachite green and azurite blue with firm dark contour lines and rows of short texture strokes; at the lower corners the flanks of the neighbouring peaks and the tops of two pine trees with red-brown trunks",
+   "above": "the flat deep blue sky of the painting, with a small red sun disc at the upper right and a small white moon disc at the upper left",
+   "recognise": "the blue-green stylised peak with dark outlines, the red sun on one side and the white moon on the other, the pines",
+   "light": "",
+   "moment": "",
+   "avoid": [
+    "a realistic landscape photograph",
+    "a single large red sun in the middle",
+    "calligraphy or seals",
+    "a frame, or the throne itself"
+   ],
+   "look": "A real Joseon painting in ink and mineral pigments on old, yellowed paper or silk, reproduced flat like a museum photograph: visible brush strokes, uneven washes of pigment, the weave and fibres of the ground, slight stains and creases, fine film grain. Not a photograph of a real scene, not a digital illustration, not a cartoon."
+  },
+  {
+   "id": "h42-gyeranjjim",
+   "name_ko": "계란찜",
+   "name_en": "steamed egg",
+   "kind": "still",
+   "subject": "Gyeran-jjim, Korean steamed egg, in a small black earthenware pot: the egg has puffed up into a tall quivering yellow dome far above the rim of the pot, just brought to the table; seen from the side and so close that the dome fills the lower half of the picture.",
+   "arc": "the top of the puffed dome of egg",
+   "below": "the dome of steamed egg, pale yellow, soft and porous, sprinkled with chopped green onion and sesame seeds, spilling a little over the rough black rim of the pot at the bottom corners",
+   "above": "steam; behind, out of focus, a table grill with meat, small side dishes and flat metal chopsticks",
+   "recognise": "the puffed yellow egg rising out of a rough black earthenware pot, the side dishes and metal chopsticks",
+   "light": "Warm restaurant light from the left.",
+   "moment": "The dome quivers and steams.",
+   "avoid": [
+    "a folded omelette",
+    "a baked soufflé in a white ramekin",
+    "a custard tart",
+    "ketchup"
+   ]
+  },
+  {
+   "id": "h43-songpyeon",
+   "name_ko": "송편",
+   "name_en": "half-moon rice cakes",
+   "kind": "still",
+   "subject": "Songpyeon, the half-moon rice cakes of the Chuseok harvest festival, being made at a kitchen table; seen from low and so close that the rounded back of the nearest rice cake fills the lower half of the picture.",
+   "arc": "the rounded top of the nearest rice cake",
+   "below": "the rice cake: smooth, matt white, a plump half-moon with the mark of fingers along its pinched edge, lying on fresh green pine needles",
+   "above": "behind, out of focus, a round bamboo steamer lined with pine needles and filled with rows of songpyeon in white, pale green and pink, steaming; at the left, two hands pinch shut the edge of a new one",
+   "recognise": "the half-moon rice cakes in three colours on pine needles, the steamer, the hands shaping one",
+   "light": "Soft daylight from a window on the right.",
+   "moment": "",
+   "avoid": [
+    "Chinese dumplings with pleats in soy sauce",
+    "Japanese mochi on a plate",
+    "moon cakes with stamped patterns",
+    "chopsticks"
+   ],
+   "people": "Only two hands, at the left. No body."
+  },
+  {
+   "id": "h44-daereungwon-night",
+   "name_ko": "대릉원의 밤",
+   "name_en": "royal tomb mound at night",
+   "kind": "still",
+   "subject": "One of the great grass-covered royal burial mounds of Silla at Daereungwon in Gyeongju on a clear night, seen from its foot with a long lens so that the mound fills the lower half of the picture.",
+   "arc": "the top line of the mound",
+   "below": "the mound as a huge smooth slope of short grass, almost black, with the faintest cool sheen of moonlight on the blades along the ridge",
+   "above": "a clear night sky, deep blue-black, with many small sharp stars and a band of slightly lighter sky just above the mound; far to the right, small, the dark round shape of a second mound and bare trees",
+   "recognise": "the even, man-made roundness of the grass mound, and the second mound behind it",
+   "light": "Faint moonlight from behind the camera.",
+   "moment": "",
+   "avoid": [
+    "the moon in the picture",
+    "a bright Milky Way or aurora",
+    "city lights",
+    "people",
+    "stones, fences or signs"
+   ],
+   "look": "A frame from a feature film shot on 35 mm film with a long lens: the arc in sharp focus, the distance soft in haze; real low sunlight with long soft shadows; deep, rich colour; fine film grain. Not a postcard, not HDR, not oversaturated, no drone-video sharpness, no computer-rendered sheen."
+  }
+ ]
+}

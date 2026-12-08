@@ -1,6 +1,8 @@
 # secrets
 .env
 *.env
+# addresses of generation requests on the maker's account
+costs/requests.local.jsonl
 # generated media and renders stay out of git; only pictures under docs/ are kept
 media/
 renders/

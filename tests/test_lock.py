@@ -186,3 +186,18 @@ def test_a_hand_lock_point_on_the_traced_arc_keeps_its_radius():
     img = disc(w=1920, h=1080, x0=960, y0=540, r=900)
     row = recipe_row(img, name="rim.png", top=(0.49, 0.495))
     assert row["radius"] == pytest.approx(900 / row["crop"]["w"], rel=0.05)
+
+
+def test_a_horizon_film_accepts_wide_arcs_and_reports_a_dome_in_the_middle_of_the_frame():
+    from lock_recipe import HORIZON, recipe_row
+    wide = recipe_row(disc(w=1920, h=1080, x0=960, y0=540, r=3800), name="horizon.png", radius=HORIZON)
+    assert wide["problems"] == [] and wide["radius"] > 1.5
+    dome = recipe_row(disc(w=1920, h=1080, x0=960, y0=540, r=700), name="dome.png", radius=HORIZON)
+    assert any("tight" in p and "dome" in p for p in dome["problems"])
+    assert HORIZON[0] < 0.9 and HORIZON[1] > 3.5          # the measured range 0.89 to 3.56, with a little room
+
+
+def test_without_being_asked_the_recipe_keeps_the_moon_range():
+    from lock_recipe import RADIUS, recipe_row
+    row = recipe_row(disc(w=1920, h=1080, x0=960, y0=540, r=3800), name="horizon.png")
+    assert any("too flat" in p for p in row["problems"]) and RADIUS == (0.3, 1.5)

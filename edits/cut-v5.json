@@ -1,0 +1,641 @@
+{
+ "version": 5,
+ "fps": 25,
+ "size": [
+  1920,
+  1080
+ ],
+ "line": 0.5,
+ "centre": 0.5,
+ "beat": {
+  "frames": 16,
+  "first": 0
+ },
+ "note": "Version 5. The film has a beat, 16 frames long (93.75 a minute at 25 frames a second), and is 39 beats long. Every cut is on a beat, a half beat or a quarter. The pace changes: the opening shots are held for four and two beats, the middle goes a beat a shot with one run at twice that speed, two shots are held for two beats (the tiger painting, with a push toward its eyes, and the tea field), and the film runs into the title at a half beat and then a quarter beat a shot. Version 4 went at one pace throughout, and the maker found every shot flashing by. Six shots have new clips with one large movement (prompts/motion-v2.json). Within the places of one length the order was chosen for large jumps of colour and lightness (tools/cut_contrast.py).",
+ "shots": [
+  {
+   "id": "h01-daereungwon-dawn",
+   "frames": 64,
+   "clip": "h01-daereungwon-dawn-veo-lite-b.mp4",
+   "from": 30,
+   "kind": "land",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.3
+   },
+   "push": {
+    "per_second": 0.03
+   }
+  },
+  {
+   "id": "h02-dalhangari",
+   "frames": 32,
+   "clip": "h02-dalhangari-veo-lite.mp4",
+   "from": 45,
+   "kind": "craft",
+   "grade": {
+    "lift": 1.22,
+    "colour": 1.0,
+    "edges": 0.45
+   },
+   "push": {
+    "per_second": 0.05
+   }
+  },
+  {
+   "id": "h03-wafer",
+   "frames": 32,
+   "clip": "h03-wafer-veo-lite-c.mp4",
+   "from": 28,
+   "kind": "tech",
+   "grade": {
+    "lift": 1.05,
+    "colour": 1.0,
+    "edges": 0.45
+   },
+   "push": {
+    "per_second": 0.04,
+    "x": 0.456
+   }
+  },
+  {
+   "id": "h04-janggu",
+   "frames": 16,
+   "clip": "h04-janggu-veo-lite.mp4",
+   "from": 25,
+   "kind": "music",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.6
+   }
+  },
+  {
+   "id": "h25-bingsu",
+   "frames": 16,
+   "clip": "h25-bingsu-veo-lite-b.mp4",
+   "from": 22,
+   "kind": "food",
+   "grade": {
+    "lift": 1.35,
+    "colour": 1.06,
+    "edges": 0.35
+   }
+  },
+  {
+   "id": "h06-oled-wave",
+   "frames": 16,
+   "clip": "h06-oled-wave-veo-lite.mp4",
+   "from": 31,
+   "crop": {
+    "w": 1886,
+    "h": 1060,
+    "x": 17,
+    "y": 0
+   },
+   "kind": [
+    "tech",
+    "stage"
+   ],
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.25
+   }
+  },
+  {
+   "id": "h38-mugunghwa",
+   "frames": 16,
+   "clip": "h38-mugunghwa-veo-lite.mp4",
+   "from": 74,
+   "kind": "flower",
+   "grade": {
+    "lift": 1.28,
+    "colour": 1.05,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h05-celadon",
+   "frames": 16,
+   "clip": "h05-celadon-veo-lite-b.mp4",
+   "from": 12,
+   "kind": "craft",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.3
+   },
+   "push": {
+    "per_second": 0.06
+   }
+  },
+  {
+   "id": "h07-kimjang",
+   "frames": 16,
+   "clip": "h07-kimjang-veo-lite.mp4",
+   "from": 58,
+   "crop": {
+    "w": 1884,
+    "h": 1060,
+    "x": 18,
+    "y": 20
+   },
+   "kind": "food",
+   "grade": {
+    "lift": 1.12,
+    "colour": 1.0,
+    "edges": 0.4
+   }
+  },
+  {
+   "id": "h20-ddp-b",
+   "frames": 8,
+   "clip": "h20-ddp-b-veo-lite.mp4",
+   "from": 75,
+   "kind": "city",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h10-ramyeon",
+   "frames": 8,
+   "clip": "h10-ramyeon-veo-lite.mp4",
+   "from": 85,
+   "kind": "food",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.6
+   }
+  },
+  {
+   "id": "h39-dol-hareubang",
+   "frames": 8,
+   "clip": "h39-dol-hareubang-veo-lite.mp4",
+   "from": 14,
+   "kind": "land",
+   "grade": {
+    "lift": 1.3,
+    "colour": 1.06,
+    "edges": 0.15
+   }
+  },
+  {
+   "id": "h30-gochu",
+   "frames": 8,
+   "clip": "h30-gochu-veo-lite.mp4",
+   "from": 71,
+   "kind": [
+    "food",
+    "jars"
+   ],
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.55
+   }
+  },
+  {
+   "id": "h14-hojakdo",
+   "frames": 32,
+   "clip": "h14-hojakdo-veo-lite-b.mp4",
+   "from": 12,
+   "kind": "painting",
+   "grade": {
+    "lift": 1.2,
+    "colour": 1.04,
+    "edges": 0.12
+   },
+   "push": {
+    "per_second": 0.08,
+    "x": 0.25
+   }
+  },
+  {
+   "id": "h34-archery-b",
+   "frames": 16,
+   "clip": "h34-archery-b-veo-lite.mp4",
+   "from": 16,
+   "crop": {
+    "w": 1884,
+    "h": 1060,
+    "x": 18,
+    "y": 0
+   },
+   "kind": "sport",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.45
+   }
+  },
+  {
+   "id": "h21-gat",
+   "frames": 16,
+   "clip": "h21-gat-veo-lite-b.mp4",
+   "from": 0,
+   "kind": "craft",
+   "grade": {
+    "lift": 1.3,
+    "colour": 1.06,
+    "edges": 0.2
+   }
+  },
+  {
+   "id": "h22-rain-umbrella",
+   "frames": 16,
+   "clip": "h22-rain-umbrella-veo-lite.mp4",
+   "from": 53,
+   "kind": "city",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.45
+   }
+  },
+  {
+   "id": "h13-tea-field",
+   "frames": 32,
+   "clip": "h13-tea-field-veo-lite-b.mp4",
+   "from": 22,
+   "kind": "land",
+   "grade": {
+    "lift": 1.35,
+    "colour": 1.08,
+    "edges": 0.2
+   }
+  },
+  {
+   "id": "h35-makgeolli",
+   "frames": 16,
+   "clip": "h35-makgeolli-veo-lite.mp4",
+   "from": 55,
+   "kind": "food",
+   "grade": {
+    "lift": 1.05,
+    "colour": 1.0,
+    "edges": 0.6
+   }
+  },
+  {
+   "id": "h09-buchaechum",
+   "frames": 16,
+   "clip": "h09-buchaechum-veo-lite.mp4",
+   "from": 0,
+   "kind": "fan",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.25
+   }
+  },
+  {
+   "id": "h08-propeller",
+   "frames": 16,
+   "clip": "h08-propeller-veo-lite-b.mp4",
+   "from": 8,
+   "kind": "industry",
+   "grade": {
+    "lift": 1.05,
+    "colour": 1.0,
+    "edges": 0.5
+   }
+  },
+  {
+   "id": "h40-han-bridge",
+   "frames": 8,
+   "clip": "h40-han-bridge-veo-lite.mp4",
+   "from": 3,
+   "kind": "city",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h28-gamasot-b",
+   "frames": 8,
+   "clip": "h28-gamasot-b-veo-lite.mp4",
+   "from": 29,
+   "kind": "food",
+   "grade": {
+    "lift": 1.3,
+    "colour": 1.05,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h26-bangjja-b",
+   "frames": 8,
+   "clip": "h26-bangjja-b-veo-lite.mp4",
+   "from": 33,
+   "kind": "craft",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.4
+   }
+  },
+  {
+   "id": "h33-rocket",
+   "frames": 8,
+   "clip": "h33-rocket-veo-lite.mp4",
+   "from": 35,
+   "crop": {
+    "w": 1898,
+    "h": 1068,
+    "x": 11,
+    "y": 12
+   },
+   "kind": "tech",
+   "grade": {
+    "lift": 1.3,
+    "colour": 1.06,
+    "edges": 0.15
+   }
+  },
+  {
+   "id": "h17-onggi-rain",
+   "frames": 8,
+   "clip": "h17-onggi-rain-veo-lite.mp4",
+   "from": 64,
+   "crop": {
+    "w": 1826,
+    "h": 1028,
+    "x": 47,
+    "y": 0
+   },
+   "kind": [
+    "craft",
+    "jars"
+   ],
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.5
+   }
+  },
+  {
+   "id": "h37-salt-farm",
+   "frames": 8,
+   "clip": "h37-salt-farm-veo-lite.mp4",
+   "from": 59,
+   "kind": "land",
+   "grade": {
+    "lift": 1.32,
+    "colour": 1.06,
+    "edges": 0.2
+   }
+  },
+  {
+   "id": "h15-najeon",
+   "frames": 8,
+   "clip": "h15-najeon-veo-lite.mp4",
+   "from": 63,
+   "kind": "craft",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.45
+   }
+  },
+  {
+   "id": "h29-choga-snow",
+   "frames": 8,
+   "clip": "h29-choga-snow-veo-lite.mp4",
+   "from": 74,
+   "kind": "house",
+   "grade": {
+    "lift": 1.3,
+    "colour": 1.0,
+    "edges": 0.15
+   }
+  },
+  {
+   "id": "h36-tteokbokki",
+   "frames": 4,
+   "clip": "h36-tteokbokki-veo-lite.mp4",
+   "from": 66,
+   "crop": {
+    "w": 1880,
+    "h": 1058,
+    "x": 20,
+    "y": 0
+   },
+   "kind": "food",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.55
+   }
+  },
+  {
+   "id": "h12-car-body",
+   "frames": 4,
+   "clip": "h12-car-body-veo-lite.mp4",
+   "from": 28,
+   "crop": {
+    "w": 1632,
+    "h": 918,
+    "x": 144,
+    "y": 0
+   },
+   "kind": "industry",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.5
+   }
+  },
+  {
+   "id": "h27-hapjukseon",
+   "frames": 4,
+   "clip": "h27-hapjukseon-veo-lite.mp4",
+   "from": 50,
+   "kind": [
+    "fan",
+    "craft"
+   ],
+   "grade": {
+    "lift": 1.15,
+    "colour": 1.03,
+    "edges": 0.12
+   }
+  },
+  {
+   "id": "h18-samgyeopsal",
+   "frames": 4,
+   "clip": "h18-samgyeopsal-veo-lite.mp4",
+   "from": 28,
+   "kind": "food",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.6
+   }
+  },
+  {
+   "id": "h16-lightstick",
+   "frames": 4,
+   "clip": "h16-lightstick-veo-lite.mp4",
+   "from": 89,
+   "kind": "stage",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h23-oreum-b",
+   "frames": 4,
+   "clip": "h23-oreum-b-veo-lite.mp4",
+   "from": 69,
+   "kind": "land",
+   "grade": {
+    "lift": 1.18,
+    "colour": 1.04,
+    "edges": 0.25
+   }
+  },
+  {
+   "id": "h41-irworobongdo-c",
+   "frames": 4,
+   "clip": "h41-irworobongdo-c-veo-lite.mp4",
+   "from": 73,
+   "kind": "painting",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.25
+   }
+  },
+  {
+   "id": "h32-jwibulnori",
+   "frames": 4,
+   "clip": "h32-jwibulnori-veo-lite.mp4",
+   "from": 2,
+   "crop": {
+    "w": 1878,
+    "h": 1056,
+    "x": 21,
+    "y": 24
+   },
+   "kind": "fire",
+   "grade": {
+    "lift": 0.95,
+    "colour": 1.0,
+    "edges": 0.3
+   }
+  },
+  {
+   "id": "h44-daereungwon-night",
+   "frames": 112,
+   "clip": "h44-daereungwon-night-veo-lite-b.mp4",
+   "from": 8,
+   "kind": "land",
+   "grade": {
+    "lift": 1.0,
+    "colour": 1.0,
+    "edges": 0.25
+   },
+   "push": {
+    "per_second": 0.02,
+    "x": 0.496
+   }
+  }
+ ],
+ "lettering": {
+  "font": "MaruBuri-SemiBold.otf",
+  "gap": 0.022,
+  "light": "#F6F1E7",
+  "dark": "#15110D",
+  "soften": 0.0007,
+  "halo": 0.5,
+  "words": [
+   {
+    "text": "모든 것에는",
+    "from": 288,
+    "to": 367,
+    "height": [
+     0.056,
+     0.074
+    ]
+   },
+   {
+    "text": "저마다의",
+    "from": 368,
+    "to": 415,
+    "height": [
+     0.078,
+     0.104
+    ]
+   },
+   {
+    "text": "결",
+    "from": 416,
+    "to": 511,
+    "height": [
+     0.12,
+     0.22
+    ]
+   }
+  ],
+  "titles": [
+   {
+    "text": "한국의 결",
+    "from": 517,
+    "to": 556,
+    "height": 0.078,
+    "centre_y": 0.36,
+    "fade": [
+     9,
+     8
+    ]
+   },
+   {
+    "text": "the grain of Korea",
+    "from": 517,
+    "to": 556,
+    "height": 0.028,
+    "centre_y": 0.447,
+    "fade": [
+     9,
+     8
+    ]
+   },
+   {
+    "text": "Korea",
+    "from": 560,
+    "to": 606,
+    "height": 0.07,
+    "centre_y": [
+     0.36,
+     0.3
+    ],
+    "move": [
+     576,
+     606
+    ],
+    "fade": [
+     8,
+     14
+    ]
+   }
+  ],
+  "dark_shots": [
+   15,
+   17,
+   28
+  ]
+ },
+ "loop": {
+  "frames": 30
+ }
+}

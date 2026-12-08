@@ -1,0 +1,204 @@
+{
+ "version": 5,
+ "note": "Whole pieces with a voice. A listening model was given eight pieces of music without being told what they were: two published pieces that join Korean tradition with pop (measured for this only; nothing of them is in the film), the scores of versions 6 and 9, and a piece of the round before this one. Asked where each came from, it named Korea for one only, the one with a singer in the Korean narrative style singing Korean words; plucked zithers over a modern beat were heard as Chinese, Indian or Middle Eastern, even where the instrument was a real Korean one. So these prompts put the voice first: a woman singing in the manner of pansori over a modern hip-hop beat, with no melodic traditional instrument. The words are old exclamations of delight. Four were checked in the Standard Korean Language Dictionary: 얼씨구절씨구 (a cry made in time when one is merry), 얼쑤 (short for 얼씨구), 지화자 (a song sung when the country is at peace and its people at ease), 좋다 (it is good). 얼쑤, 좋다 and 잘한다 (well done) are also the shouts of encouragement a drummer and an audience give a singer, as the encyclopedia article on those shouts lists them. The wording is ours; no artist and no existing song is named.",
+ "stems": [
+  {
+   "id": "piece-voice-el",
+   "use": "candidate piece with a voice, its sections given their lengths (32 s in all)",
+   "endpoint": "elevenlabs/music/v2.5",
+   "units": 0.5333,
+   "request": {
+    "composition_plan": {
+     "chunks": [
+      {
+       "text": "[Intro]\n{a cappella, slow and free, in a large hall; one deep drum stroke}\n얼씨구\n지화자 좋다",
+       "duration_ms": 5120,
+       "positive_styles": [
+        "Korean fusion pop: traditional Korean pansori singing over a modern hip-hop beat",
+        "94 BPM, 4/4, perfectly steady",
+        "lead voice: a Korean woman pansori singer, husky powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud",
+        "sung in Korean",
+        "polished modern K-pop production, radio-ready mix",
+        "solo unaccompanied voice, slow free rhythm, long held notes with wide vibrato",
+        "large hall reverb",
+        "one deep stroke of the buk, the Korean barrel drum",
+        "no beat yet"
+       ],
+       "negative_styles": [
+        "zither",
+        "guzheng",
+        "koto",
+        "shamisen",
+        "sitar",
+        "oud",
+        "erhu",
+        "bamboo flute",
+        "gongs and cymbals",
+        "synth lead melody",
+        "EDM supersaw",
+        "trot",
+        "karaoke backing",
+        "English words",
+        "soft pop ballad voice",
+        "choir",
+        "drum beat",
+        "bass",
+        "hi-hats"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Hook]\n{the beat drops}\n얼씨구 절씨구 지화자 좋다\n{a man shouts: 얼쑤!}\n얼씨구 절씨구 지화자 좋다\n{a man shouts: 좋다!}",
+       "duration_ms": 10240,
+       "positive_styles": [
+        "Korean fusion pop: traditional Korean pansori singing over a modern hip-hop beat",
+        "94 BPM, 4/4, perfectly steady",
+        "lead voice: a Korean woman pansori singer, husky powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud",
+        "sung in Korean",
+        "polished modern K-pop production, radio-ready mix",
+        "the beat drops hard",
+        "modern hip-hop beat: deep 808 sub bass, punchy kick, sharp clap on beats two and four, sparse hi-hats",
+        "a short funky bass riff answers the voice",
+        "the singer chants the hook rhythmically, tight on the beat, catchy and singable",
+        "a man answers with short shouts of encouragement",
+        "minimal arrangement with space"
+       ],
+       "negative_styles": [
+        "zither",
+        "guzheng",
+        "koto",
+        "shamisen",
+        "sitar",
+        "oud",
+        "erhu",
+        "bamboo flute",
+        "gongs and cymbals",
+        "synth lead melody",
+        "EDM supersaw",
+        "trot",
+        "karaoke backing",
+        "English words",
+        "soft pop ballad voice",
+        "choir"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Break]\n{the beat stops; a man shouts alone}\n얼쑤!",
+       "duration_ms": 3000,
+       "positive_styles": [
+        "Korean fusion pop: traditional Korean pansori singing over a modern hip-hop beat",
+        "94 BPM, 4/4, perfectly steady",
+        "lead voice: a Korean woman pansori singer, husky powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud",
+        "sung in Korean",
+        "polished modern K-pop production, radio-ready mix",
+        "the beat stops dead",
+        "silence",
+        "one short shout by a man, alone",
+        "one deep stroke of the buk barrel drum"
+       ],
+       "negative_styles": [
+        "zither",
+        "guzheng",
+        "koto",
+        "shamisen",
+        "sitar",
+        "oud",
+        "erhu",
+        "bamboo flute",
+        "gongs and cymbals",
+        "synth lead melody",
+        "EDM supersaw",
+        "trot",
+        "karaoke backing",
+        "English words",
+        "soft pop ballad voice",
+        "choir",
+        "drum beat",
+        "bass",
+        "hi-hats"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Hook 2]\n{the full beat returns, bigger}\n얼씨구 절씨구 지화자 좋다\n{a man shouts: 얼쑤!}\n얼씨구 절씨구 지화자 좋다\n{a man shouts: 잘한다!}",
+       "duration_ms": 10240,
+       "positive_styles": [
+        "Korean fusion pop: traditional Korean pansori singing over a modern hip-hop beat",
+        "94 BPM, 4/4, perfectly steady",
+        "lead voice: a Korean woman pansori singer, husky powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud",
+        "sung in Korean",
+        "polished modern K-pop production, radio-ready mix",
+        "the full beat returns harder and bigger",
+        "deep 808 sub bass, punchy kick, sharp clap on beats two and four, faster hi-hats",
+        "the singer repeats the hook with more force and more ornaments",
+        "rolls of the janggu, the Korean hourglass drum, between the lines",
+        "a man answers with short shouts of encouragement"
+       ],
+       "negative_styles": [
+        "zither",
+        "guzheng",
+        "koto",
+        "shamisen",
+        "sitar",
+        "oud",
+        "erhu",
+        "bamboo flute",
+        "gongs and cymbals",
+        "synth lead melody",
+        "EDM supersaw",
+        "trot",
+        "karaoke backing",
+        "English words",
+        "soft pop ballad voice",
+        "choir"
+       ],
+       "context_adherence": "high"
+      },
+      {
+       "text": "[Outro]\n{one final hit, then only the voice}\n좋다!",
+       "duration_ms": 3400,
+       "positive_styles": [
+        "Korean fusion pop: traditional Korean pansori singing over a modern hip-hop beat",
+        "94 BPM, 4/4, perfectly steady",
+        "lead voice: a Korean woman pansori singer, husky powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud",
+        "sung in Korean",
+        "polished modern K-pop production, radio-ready mix",
+        "one final big hit of drum and bass together",
+        "everything stops",
+        "the singer's last word rings out in the hall"
+       ],
+       "negative_styles": [
+        "zither",
+        "guzheng",
+        "koto",
+        "shamisen",
+        "sitar",
+        "oud",
+        "erhu",
+        "bamboo flute",
+        "gongs and cymbals",
+        "synth lead melody",
+        "EDM supersaw",
+        "trot",
+        "karaoke backing",
+        "English words",
+        "soft pop ballad voice",
+        "choir",
+        "hi-hats"
+       ],
+       "context_adherence": "high"
+      }
+     ]
+    },
+    "output_format": "mp3_48000_192"
+   }
+  },
+  {
+   "id": "piece-voice-l35",
+   "use": "candidate piece with a voice",
+   "endpoint": "google/lyria-3.5",
+   "prompt": "A 32-second Korean fusion pop teaser: traditional Korean pansori singing over a modern hip-hop beat, polished modern K-pop production. Tempo exactly 94 BPM, 4/4, perfectly steady from the first note to the last. The lead voice is a Korean woman pansori singer: husky, powerful chest voice, heavy slow vibrato, sharp glottal attacks, slides between notes, theatrical and proud. All words are sung in Korean, exactly as written.\n[0:00-0:05] Intro: the singer alone, unaccompanied, slow and free in a large hall, long held notes with wide vibrato: \"얼씨구… 지화자 좋다\". One deep stroke of the buk, the Korean barrel drum. No beat yet.\n[0:05-0:15] Hook: the beat drops hard: deep 808 sub bass, punchy kick, sharp clap on beats two and four, sparse hi-hats, a short funky bass riff answering the voice. She chants the hook rhythmically, tight on the beat, catchy and singable, twice: \"얼씨구 절씨구 지화자 좋다\". After each line a man answers with a short shout of encouragement: \"얼쑤!\", then \"좋다!\".\n[0:15-0:18] Break: the beat stops dead. In the silence one man shouts alone: \"얼쑤!\", with one deep stroke of the buk.\n[0:18-0:28] Hook again: the full beat returns harder and bigger, faster hi-hats, rolls of the janggu hourglass drum between the lines. She repeats the hook twice with more force and more ornaments: \"얼씨구 절씨구 지화자 좋다\". The man shouts \"얼쑤!\" and \"잘한다!\".\n[0:28-0:32] Ending: one final big hit of drum and bass together, everything stops, and her last word rings out in the hall: \"좋다!\".\nOnly voice, drums and bass, and the two Korean drums. No zither, no flute, no fiddle, no gongs or cymbals, no synth lead melody, no choir, no English words."
+  }
+ ]
+}

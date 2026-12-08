@@ -1,0 +1,48 @@
+{
+ "version": 6,
+ "source": "piece-bright-l35.mp3",
+ "period": 0.645,
+ "first": 0.097,
+ "note": "Version 6, candidate b: bright and festive. The piece was played by a music model from our own prompt (prompts/sound-v3.json, piece-bright-l35); tools/pulse.py read its beat (93.0 a minute, first beat at 0.10 s) and this score lays whole stretches of it on the beats of the film, tuned by the few cents that make its beat 16 frames long. Stretches join on beats with a fade of 12 ms. Film beats 0-8: the second statement of the zither's two-bar phrase and the bar that leads into the beat. 8-16: the first eight beats with the beat. 16-18, the tiger: the first two beats of the piece's own break. 18-30: twelve beats of its last and fullest part. 30-32: the piece's own last half bar. 32: its closing accent on the title (3 dB up), left to ring in a long room. The parts of this piece lie up to a hundredth of a second off one line, so each stretch is set by the strokes of its own part.",
+ "spans": [
+  {
+   "film": 0,
+   "piece": 12,
+   "beats": 16,
+   "shift": -0.0099,
+   "fade_in": 0.004
+  },
+  {
+   "film": 16,
+   "piece": 52,
+   "beats": 2,
+   "shift": 0.0088
+  },
+  {
+   "film": 18,
+   "piece": 64,
+   "beats": 12,
+   "shift": -0.0016
+  },
+  {
+   "film": 30,
+   "piece": 90,
+   "beats": 2,
+   "shift": -0.0004
+  },
+  {
+   "film": 32,
+   "piece": 92,
+   "beats": 7,
+   "shift": -0.0004,
+   "gain": 1.41,
+   "wet": true
+  }
+ ],
+ "extra": [],
+ "fade_out": 0.6,
+ "room": {
+  "seconds": 6.0,
+  "wet": 0.45
+ }
+}

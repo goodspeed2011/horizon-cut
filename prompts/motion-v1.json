@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "note": "What moves in each shot. The start frame is the locked picture of the shot; the rules in `common` are added to every prompt.",
+ "common": "The large curved shape whose top edge crosses the middle of the picture stays exactly where it is and keeps its outline. The camera is locked off on a tripod: no camera movement, no zoom, no tilt, no shake. The framing and the horizon line of the first frame stay exactly where they are for the whole clip. The movement starts at once, in the first moment of the clip. One continuous shot with no cuts, at natural real-time speed. Keep the look of the first frame: the same colours, light and focus. The picture is clean, like a modern digital cinema camera: no scratches, no dust, no specks, no flicker, no film damage. Nothing new enters the picture. No face of any person comes into view. No text, letters or logos appear.",
+ "shots": [
+  {
+   "id": "h01-daereungwon-dawn",
+   "motion": "Dawn mist drifts slowly from left to right across the grass mound. The rim of light along the top of the mound glows a little brighter as the sun comes up behind it. The tips of the grass tremble in a light breeze."
+  },
+  {
+   "id": "h02-dalhangari",
+   "motion": "A soft shaft of window light moves very slowly across the glaze of the white porcelain jar, so that its faint blush and small flaws show and pass. Dust floats in the light. The jars on the shelf behind stay still."
+  },
+  {
+   "id": "h03-wafer",
+   "motion": "The wafer is held perfectly still. Only the light moves: bands of rainbow colour sweep slowly across its grid of dies, and the reflections of the ceiling lights slide along its surface. A fingertip of the glove shifts very slightly."
+  },
+  {
+   "id": "h04-janggu",
+   "motion": "The hand beats the drum head with the thin bamboo stick in a steady rhythm; the stick springs back after each stroke and the skin quivers. The red cords tremble. Dust rises in the window light."
+  },
+  {
+   "id": "h05-celadon",
+   "motion": "A soft museum light glides slowly across the celadon glaze, and the fine crackle and the inlaid white cranes gleam and fade as it passes. Nothing else moves."
+  },
+  {
+   "id": "h06-oled-wave",
+   "motion": "The colours on the long curved screen flow like liquid from left to right in slow bright waves, and their glow moves over the dark floor. The visitors seen from behind as silhouettes shift their weight slightly."
+  },
+  {
+   "id": "h07-kimjang",
+   "motion": "The hands in red rubber gloves spread red seasoning between the leaves of the cabbage they hold, lifting and turning one leaf after another. The leaves bend and glisten. The big cabbage in the foreground lies still."
+  },
+  {
+   "id": "h08-propeller",
+   "motion": "The worker's grinder throws a steady fan of bright sparks. Glints of light travel slowly across the brushed bronze of the propeller blade. Dust drifts through the beams of light from the high windows."
+  },
+  {
+   "id": "h09-buchaechum",
+   "motion": "The pink feather trim along the fans flutters and shivers as the dancers breathe, and the painted peonies tremble. Stage light moves softly across the fans. The line of fans holds its place."
+  },
+  {
+   "id": "h10-ramyeon",
+   "motion": "Steam keeps rising from the pot in slow thick curls and drifts to the right. The hand lifts the chopsticks a little higher; the noodles stretch, sway and drip broth. The broth in the pot simmers gently and small bubbles break at the surface."
+  },
+  {
+   "id": "h12-car-body",
+   "motion": "The robot arms weld the roof of the car body: bursts of sparks shower over the metal, bounce and die out, and each flash lights the steel blue-white. The arms move a little between welds."
+  },
+  {
+   "id": "h13-tea-field",
+   "motion": "Morning mist rolls slowly through the trees and over the rows of tea. The slanting rays of the sun shift through it. The picker in the straw hat moves slowly along the row."
+  },
+  {
+   "id": "h14-hojakdo",
+   "motion": "The old folk painting comes quietly alive: the tiger's tail sways slowly, the tiger blinks once, the magpie tilts its head and flicks its tail, and the pine needles tremble. Everything stays a flat brush painting on old paper, with the same lines and colours."
+  },
+  {
+   "id": "h15-najeon",
+   "motion": "The hand lowers a sliver of mother-of-pearl with the tweezers and sets it into the black lacquer. As the lamp light shifts, the inlaid chrysanthemums shimmer from pink to green to blue."
+  },
+  {
+   "id": "h16-lightstick",
+   "motion": "The sea of small lights in the crowd sways and pulses in slow waves. The beams of the stage lights sweep across the hall, and their reflections slide over the clear dome in the foreground."
+  },
+  {
+   "id": "h17-onggi-rain",
+   "motion": "Steady rain falls. Drops splash on the lid of the brown jar and run down its glaze in thin streams. The puddles on the stone ripple, and rain drips from the tiled wall behind."
+  },
+  {
+   "id": "h18-samgyeopsal",
+   "motion": "The scissors snip through the strip of pork belly held up by the tongs, and the piece drops onto the grill. The fat sizzles and spits, and thin smoke rises into the hood above."
+  },
+  {
+   "id": "h20-ddp-b",
+   "motion": "Dusk deepens: more windows light up in the towers behind, and the reflections of the sky slide slowly over the curved metal panels. Small lights behind the perforated skin begin to glow."
+  },
+  {
+   "id": "h21-gat",
+   "motion": "The shadow of the window lattice moves slowly across the fine horsehair weave as the sunlight shifts. The string of amber beads swings gently."
+  },
+  {
+   "id": "h22-rain-umbrella",
+   "motion": "Rain falls on the clear umbrella; drops gather and run down it, and the neon colours of the alley shimmer inside each drop. Steam drifts from the food stall, and blurred passers-by move far behind."
+  },
+  {
+   "id": "h23-oreum-b",
+   "motion": "Wind runs through the silver grass in long waves. The clouds drift slowly and the low sun flickers between them. The two horses graze and flick their tails."
+  },
+  {
+   "id": "h25-bingsu",
+   "motion": "Condensed milk pours down in a thin steady stream onto the shaved ice and runs slowly down its side. Flakes of ice glisten and settle, and the red beans shine."
+  },
+  {
+   "id": "h26-bangjja-b",
+   "motion": "The smiths' hammers strike the glowing bronze one after another, and sparks burst at every blow. The red-hot metal pulses brighter and darker. The forge fire flickers behind."
+  },
+  {
+   "id": "h27-hapjukseon",
+   "motion": "The paper fan trembles very slightly, as in a light breeze. Soft daylight flickers through the papered window behind it, and the shadows of leaves move across the paper."
+  },
+  {
+   "id": "h28-gamasot-b",
+   "motion": "Steam billows up from the rice as the hand lifts the heavy lid higher. The wooden paddle turns the rice slowly. Rays of light from the window cut through the steam."
+  },
+  {
+   "id": "h29-choga-snow",
+   "motion": "Snow falls gently and steadily. Smoke curls up from the chimney. The magpie flicks its tail, and a branch of the persimmon tree sways and sheds a little snow."
+  },
+  {
+   "id": "h30-gochu",
+   "motion": "The gloved hand spreads and turns the red chillies on the round basket, and a few of them roll. The autumn light flickers as leaves move overhead."
+  },
+  {
+   "id": "h32-jwibulnori",
+   "motion": "The figure, seen as a dark silhouette from behind, swings the can of fire in full circles; the ring of fire turns and sheds sparks that arc away and fall. Embers drift over the dark field."
+  },
+  {
+   "id": "h33-rocket",
+   "motion": "The rocket rises steadily on its bright flame. The cloud of exhaust churns and rolls within itself, and the light of the flame flickers on it. The top of the cloud holds its place."
+  },
+  {
+   "id": "h34-archery-b",
+   "motion": "An arrow flies in and strikes the target, and its shaft quivers. The arrows already in the target tremble, and the grass behind sways in the wind. The target stands firm."
+  },
+  {
+   "id": "h35-makgeolli",
+   "motion": "Milky rice wine pours from the brass kettle into the bowl in a thick stream. The surface swirls and ripples and small bubbles spin on it."
+  },
+  {
+   "id": "h36-tteokbokki",
+   "motion": "The ladle slowly stirs the simmering rice cakes; the thick red sauce bubbles, and steam rises under the orange tent."
+  },
+  {
+   "id": "h37-salt-farm",
+   "motion": "The salt worker far away pushes the rake slowly across the pan. The reflection of the sunset ripples on the shallow water, and the crystals of the salt heap sparkle as the light shifts."
+  },
+  {
+   "id": "h38-mugunghwa",
+   "motion": "Dew drops slide slowly down the pink petal. The flower behind sways gently in a breeze, and the sunlight flares softly through the leaves."
+  },
+  {
+   "id": "h39-dol-hareubang",
+   "motion": "The yellow rape flowers sway in the sea wind. Clouds drift over the far headland and the waves roll in. Light and shadow pass slowly over the dark basalt."
+  },
+  {
+   "id": "h40-han-bridge",
+   "motion": "Streaks of car lights run across the arch bridge in both directions. The city lights twinkle, and their reflections ripple on the river. The last colour of dusk fades slowly in the sky."
+  },
+  {
+   "id": "h41-irworobongdo-c",
+   "motion": "The old court painting comes quietly alive: thin mist drifts between the green peaks, the red sun and the white moon glow softly brighter, and the pines stir. Everything stays a flat painting in mineral colours on old silk, with the same lines and colours."
+  },
+  {
+   "id": "h44-daereungwon-night",
+   "motion": "Night, very still. Every star stays exactly where it is and keeps its brightness; a few twinkle faintly. A thin low mist drifts slowly to the right far behind the mound, near the bare trees. The frost on the grass glints. The sky stays clear, dark and clean."
+  }
+ ]
+}

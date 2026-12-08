@@ -1,0 +1,56 @@
+{
+ "version": 7,
+ "source": "piece-voice-el.mp3",
+ "period": 0.6373,
+ "first": 0.125,
+ "note": "Version 7 of the score, for version 10 of the film: a voice first, the beat after the tiger. The piece was made by a music model from our own prompt (prompts/sound-v5.json, piece-voice-el): a woman sings old Korean exclamations of delight in the manner of pansori, a man answers with shouts of encouragement, and a modern hip-hop beat comes in late. tools/pulse.py read its beat (94.1 a minute); the stroke of the drum before its break (15.44 s) and the first beat of its groove (20.51 s) were read with the stroke finder of tools/beat.py and are the two places the piece is hung on. It is laid almost as it was played, in four stretches, tuned by seven cents so that its beat is 16 frames long. Film beats 0-7: the singer alone over the three slow opening shots. 7: the man's shout, one beat before the cuts go to one a beat. 8-16: her chant without any drum, each cut riding on a syllable, and two shouts over the four half-beat shots. 16, the tiger: the one stroke of the drum, left to die away. 17: a swell. 18-32: the beat, fourteen beats of it, its last kick on the title. 32: her last word in a long room. The piece's own four beats of silence after the drum stroke are left out, and the first statement of the chant; both joins lie in silence. The two stretches before the beat are 4 dB up, so that the voice alone, which opens the film, is 7 dB under the beat and not 11 as in the piece. A rush of noise of our own rises into the title.",
+ "spans": [
+  {
+   "film": 0,
+   "piece": -0.0706,
+   "beats": 7,
+   "gain": 1.6,
+   "fade_in": 0.004,
+   "fade_out": 0.06
+  },
+  {
+   "film": 7,
+   "piece": 15.0232,
+   "beats": 10.6,
+   "gain": 1.6,
+   "fade_out": 0.4
+  },
+  {
+   "film": 17,
+   "piece": 30.9912,
+   "beats": 15,
+   "gain": 1.0,
+   "fade_in": 0.2
+  },
+  {
+   "film": 32,
+   "piece": 45.9912,
+   "beats": 2.6,
+   "gain": 1.0,
+   "wet": true,
+   "fade_out": 0.1
+  }
+ ],
+ "extra": [
+  {
+   "kind": "rush",
+   "to_frame": 512,
+   "length": 1.2,
+   "band": [
+    600,
+    9000
+   ],
+   "gain": 0.12
+  }
+ ],
+ "room": {
+  "seconds": 4.5,
+  "wet": 0.35
+ },
+ "fade_out": 0.6
+}
