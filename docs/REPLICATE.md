@@ -1,8 +1,9 @@
 # How to make the film again
 
-> **Status.** The text below describes version 3; the standing film is version 6. A version 10, the picture of
-> version 6 with a new score that has a voice, is waiting for the maker's verdict. The full history is in
-> `docs/worklog.md` and the reusable pipeline in `docs/PIPELINE.md`.
+> **Status.** The text below describes version 3. The finished films are the two finalists, version 6 and
+> version 10: the same picture with two different scores. The files each one is made of, and the commands that
+> build it, are in `docs/FINALISTS.md`. The full history is in `docs/worklog.md` and the reusable pipeline in
+> `docs/PIPELINE.md`.
 
 Everything below is what we actually ran for version 3. Paths are relative to the repository. `python` means
 the Python of the project's virtual environment.

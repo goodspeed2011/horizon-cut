@@ -1,137 +1,213 @@
-# Korea: 한국의 결
+# horizon-cut
 
-> **Status.** The text below describes version 3; the standing film is version 6. A version 10, the picture of
-> version 6 with a new score that has a voice, is waiting for the maker's verdict. The full history is in
-> `docs/worklog.md` and the reusable pipeline in `docs/PIPELINE.md`.
+![Ten shots of the film: the picture changes on every cut, the horizon stays where it is](docs/results/hero.gif)
 
-**모든 것에는 저마다의 결**
-
-A film of twenty seconds. 결 (*gyeol*) is the Korean word for the grain of a thing: the grain of wood, the
-weave of cloth, the ripple of water (물결), the run of a breath (숨결). The film goes through thirty-eight things
-from Korea, and in every one of them a curve crosses the frame like a horizon: a royal tomb in Gyeongju at
-dawn, a moon jar, a silicon wafer in the yellow light of a clean room, the skin of a drum, the roof of a car
-body under welding sparks, a pot of ramyeon, a thatched roof in snow, the cloud under a rocket. Old and new
-take turns. The cuts are hard and get faster, the horizon never moves, and each thing moves in its own way.
-
-Three words stand on the horizon one after another, 모든 것에는 / 저마다의 / 결 ("in everything / its own /
-grain"). The film ends on the tomb at night with 한국의 결 and Korea, and runs back into its first frame.
+**An AI agent made this 25-second match-cut film about Korea in two days. I did six things: say what I
+wanted, choose, watch, approve the spending, listen, decide. The agent did the rest. Model calls cost $15.87.**
 
 Languages: English (this file) · [한국어](README.ko.md) · [中文](README.zh.md)
 
-![A frame of every shot of version 3, in order](docs/contact-sheet-v3.jpg)
+## One line that never moves
 
-## Where the idea comes from
+38 shots, 37 hard cuts, 39 beats. In every shot something Korean makes a horizon: a royal tomb at dawn, a moon
+jar, a silicon wafer, a pot of ramyeon, a tiger in a folk painting, the cloud under a rocket. The top of that
+horizon sits on the same line of the frame from the first cut to the last. Three words stand on it one after
+another: 모든 것에는 / 저마다의 / 결, *in everything, its own grain*.
 
-The way the film is cut follows Anthropic's launch film for Claude Opus 5.5: hard cuts only, in every shot one
-arc whose top sits on the same line of the frame, shots that get shorter, single words standing on the line.
-We measured that film and took the numbers of its cut from it (`docs/rules.md`); the lengths of our 38 shots
-are its lengths. None of its pictures, sound or words are used here, and this project has no connection with
-Anthropic.
+![Twelve shots with the middle line drawn in: every horizon touches it](docs/results/line-sheet.jpg)
 
-What is ours: the subject, the pictures, the movement, the words, the sound, and all the code in this
-repository.
+## Which score would you keep? Sound on.
 
-## Three versions
+Ten versions were made. I got down to two and could not choose. **The picture is the same, frame for frame.
+Only the music differs**, so this needs sound.
 
-Versions 1 and 2 were built on another idea ("a moon rises everywhere"): the upper half of a round object in
-the middle of the frame, on a flat colour, as a still. Put together, it was a row of objects. Nothing moved,
-the arc was a different thing from the reference's horizon, and the lettering was plain. Version 3 starts
-again from what was measured:
+<!-- VIDEO: A/B -->
 
-- the arc is a horizon that crosses the whole frame, and what stands on it and behind it tells what the thing
-  is;
-- every picture is a scene with light, depth and a place, not an object on a colour;
-- every shot moves, and the camera never does;
-- the words are set in a serif and stand on the line;
-- there is sound: one plucked note on every cut, a drum where each word enters, a gong on the title.
+The clip plays the same ten seconds twice: first with score A, then with score B.
 
-`docs/worklog.md` has the whole story, with what went wrong.
+**A (version 6).** A beat made in code, under single strokes of a gayageum, drums and gongs that a music model
+recorded and the agent laid on the beats and cuts one by one. The beat stops dead for the tiger. It is the version I
+lived with longest. A listening model that was told nothing did not hear it as Korean, and did not take it for
+a professional record.
 
-## How it is made
+**B (version 10).** One whole piece from a music model: a woman sings old Korean exclamations
+(얼씨구 절씨구 지화자 좋다), a man shouts back (얼쑤, 좋다), a hip-hop beat comes in late. The same listening
+model called it "unmistakably from Korea" and "a professionally produced modern record". The tune moves little,
+and the voice is a model's, not a singer's.
 
-| Step | What happens | With what |
+Tell me which one you would keep: reply on X, or vote in [Discussions](../../discussions).
+
+The two full films are on the [Releases page](../../releases).
+
+<!-- VIDEO: v6 -->
+
+<!-- VIDEO: v10 -->
+
+## Why I did this
+
+I wanted to know three things.
+
+- Can an agent carry a craft-heavy film from an empty folder to a file I would post?
+- What does the whole pipeline look like when every step is written down, with the money and the mistakes?
+- Can the split be: the agent does the dirty work, I keep the taste and the wallet?
+
+So far: the picture gave way to measurement. The music did not. The agent cannot hear, and it wrote three
+scores by the book that I turned down on first listen. What fixed it was not a better prompt but a different
+method (below).
+
+## What the agent did, and what I did
+
+**The agent** (Claude Code):
+
+- measured the reference film frame by frame and wrote the rules of the cut from the numbers;
+- researched and fact-checked 44 Korean subjects and wrote every prompt;
+- wrote the tools in `tools/` and over 300 tests for them;
+- locked the horizon of 38 pictures onto one line (within 6 pixels where the outline is clean, 11 where it is
+  ragged, like fur or leaves), and caught video clips that crept off it by a fraction of a pixel a frame;
+- cut ten versions, quoted every spend before making it, logged all 91 paid calls;
+- ran every cut, crop, join, loudness pass and quality check, and wrote down what each one found.
+
+![1: the generated still with the crop the agent worked out. 2: the horizon locked on the line. 3: the same shot moving, in the film](docs/results/lock-steps.jpg)
+
+**I** said what I wanted, picked between options, watched every version at normal speed with the sound on,
+said yes or no to each quote, listened to every score, and decided. Most versions did not pass my review:
+
+| Version | What changed | Review notes |
 |---|---|---|
-| 1. Measure the reference | Where the cuts are, where the arc sits, how long each shot is, where the words enter | PostLumina (`scenes` analysis, QC), `tools/cuts.py`, `tools/arc.py`, `tools/measure_film.py` |
-| 2. Choose the subjects | A list of Korean things whose own outline can be a horizon, each checked against what the real thing looks like | `prompts/candidates-v4.json` |
-| 3. Write the prompts | One wording for the framing, the look and the no-lettering rule; the list only says what the thing is and where it is | `tools/prompt_sheet.py` → `prompts/candidates-v4.md` |
-| 4. Make the pictures | One still per subject, made again when the arc, the thing or the look was wrong | OpenAI's image model, through the image tool built into Codex |
-| 5. Lock the arc | Find the arc in each still and work out the crop that puts its top at the centre of the frame, at half height; scale and shift only. The crops are cut and scaled to 1920 x 1080: the start frames | `tools/arc.py`, `tools/lock.py`, `tools/lock_recipe.py`; PostLumina for the cropping |
-| 6. Make them move | Each start frame becomes a clip of four seconds. The prompt says what moves and that the camera, the framing and the arc stay where they are | Veo 3.1 Lite (image to video) on fal, through `tools/gen_video.py` and `prompts/motion-v1.json` |
-| 7. Choose the frames | From each clip, the run of frames in which the arc stays on the line and the most happens; then the arc is read again in that run and the clip is cropped where it sits off the line | `tools/clip_window.py` → `edits/cut-v3.json` |
-| 8. Lettering | The three words and the two titles, drawn by code as a transparent layer | `tools/titles.py` |
-| 9. Sound | Short recordings of a gayageum, a janggu and a jing are cut into single strokes, and the strokes are laid on the cuts | Lyria 3 on fal for the recordings (`tools/gen_music.py`, `prompts/sound-v1.json`); `tools/sound.py` and `edits/sound-v1.json` for the rest |
-| 10. Assemble | Take each shot's frames out of its clip, join the shots with hard cuts, lay the lettering over the film, put grain over everything, add the sound | PostLumina, with the filter graphs written by `tools/film_graph.py` |
-| 11. Check | Cuts on the right frames, arc on the line, no flashing, no dropped or repeated frames, loudness; one picture with a frame of every shot | `tools/measure_film.py`, PostLumina QC, `tools/contact_sheet.py` |
+| 1, 2 | Round objects on flat colours, stills, no sound | Rejected: static and lifeless; far from the reference |
+| 3 | Start again: a real horizon, scenes with light, every shot moves | Rejected: lacks tension and momentum |
+| 4 | New order, a grade per shot, push-ins | Rejected: uniform pacing, shots too short; the score has no Korean identity |
+| 5 | Cut to a beat; the tiger held for two beats | Direction approved: a clear improvement |
+| 6 | The moon jar turns, done in code | **Finalist** |
+| 7 | Score rewritten from books on Korean rhythm | Rejected: mechanical, monotonous percussion; weaker than 6 |
+| 8 | A folk tune taken from notation | Rejected: no improvement on 6; direction dropped |
+| 9 | Three whole pieces from music models | Rejected: benchmark against a real reference track first |
+| 10 | A Korean voice over a modern beat | **Finalist** |
 
-`docs/REPLICATE.md` has the commands. `docs/worklog.md` is the diary: every step, what it cost, which
-PostLumina jobs ran and what was found, including what went wrong.
+![Version 2, rejected: kimchi on a white background. Version 6: hands making kimchi, the heap as the horizon](docs/results/v2-vs-v6.jpg)
 
-## What is in this repository
+## How the agent learned to "hear"
 
-```
-tools/     the gauges, the lock, the prompt composer, the callers of the models, the sound, the lettering
-tests/     tests for all of the above (pytest)
-prompts/   the subject lists, the picture prompts, the motion prompts and the sound prompts, every version
-edits/     edit lists, lock recipes, hand-set lock hints, the score of the sound
-docs/      the rules of the cut, how to replicate, the work log, a contact sheet of the film
-costs/     every paid generation call, one line each
-```
+After the third rejected score the agent stopped composing and changed the method:
 
-Pictures, clips, sound and renders are not in the repository (see `.gitignore`); they are made from the
-files above.
+1. It measured two published pieces that join Korean tradition with pop (tempo, bass, loudness). Nothing of
+   them is in the film.
+2. It gave seven pieces to a listening model with the same neutral questions and no hints: where is this
+   from, and does it sound like a professional record? Only one piece was heard as Korean: the one with a Korean voice
+   singing Korean words. Instruments and scales did not carry the place.
+3. It set four gates a score must pass before I hear it: heard as Korean; heard as a professional record;
+   speech-to-text can write down the sung words; the hits fall on the cuts.
 
-## Requirements
+Version 10 is the first score that passed all four. Passing means fit to be heard. Whether it is good is still
+my call, and now yours.
 
-- Python 3.11 or later with `numpy` and `pillow` (`pyproject.toml`); `pytest` for the tests.
-- `ffmpeg` and `ffprobe` on the path.
-- PostLumina, for the media jobs: bringing files in, cropping the stills, taking the shots out of the clips,
-  joining, the finishing pass, loudness, QC.
-- An image model for the pictures. Any model can be used with the prompts in `prompts/`.
-- An account on fal for the clips and the recordings, with its key in the environment variable `FAL_KEY`.
-- A Korean serif font. We used MaruBuri SemiBold by NAVER, which is published under the SIL Open Font
-  License 1.1. The font file is not in this repository; `tools/titles.py` takes its path.
+## What it cost
+
+| | $ |
+|---|---|
+| Video clips for the film: Veo 3.1 Lite, 49 clips, 38 used | 10.00 |
+| Four other video models, tried on one shot each | 3.58 |
+| Music: recordings and whole pieces | 1.46 |
+| Blind listening | 0.47 |
+| Comparison stills | 0.36 |
+| **91 paid calls** | **15.87** |
+
+Not in that number: the Claude and OpenAI subscriptions I already had (the agent ran on one, the stills came
+through the other), and my own time. One request timed out and may have cost another $0.10.
+
+$7.45 of the $15.87 is in neither finalist. Most of it bought a decision, and each one is written up in
+[docs/COSTS.md](docs/COSTS.md). Every spend was quoted to me first and capped in code.
+
+## Eight things that went wrong
+
+1. Framed too close, a thing stops being itself: a royal tomb became a green hill.
+2. The video model creeps in on its subject even when told to hold still. Check the first and last frame of
+   every shot, not the middle.
+3. Asking a clip for film grain brought scratches, dust and stars. Add grain once, over the whole film.
+4. Small movements read as stills. Ask for one strong movement that never stops.
+5. A hit on every cut is not a pulse when the cuts are uneven. Name a beat and cut to it.
+6. Scores written from rules about the music were rejected by ear. Find a real reference first.
+7. To a listener who does not know the tradition, the voice carries the place. The instruments do not.
+8. The price a model service reports is not always the price on its model page. One lookup gave a single
+   number for every resolution, a quarter of the real 1080p price.
+
+All of them, with how each was found: [docs/PITFALLS.md](docs/PITFALLS.md).
+
+## Make one for your country
+
+The method is not about Korea. Pick a subject, and your agent can follow the same steps:
+
+- [AGENTS.md](AGENTS.md): instructions for an AI coding agent, with the places where it must stop and ask you.
+- [tools/README.md](tools/README.md): every tool, what it reads, what it writes, whether it costs money.
+- [docs/FINALISTS.md](docs/FINALISTS.md): exactly which files make v6 and v10, and how to build them again.
+- [docs/PIPELINE.md](docs/PIPELINE.md): the method, stage by stage.
 
 ```
 python -m venv .venv && .venv/bin/pip install numpy pillow pytest
 .venv/bin/python -m pytest -q
 ```
 
-## Models and money
+If you make one, open an issue with a link. I would like to see it.
 
-| What | Model | Cost |
-|---|---|---|
-| Pictures in the film | OpenAI's image model, through the image tool built into Codex. The tool does not report the model's version | included in a subscription |
-| Comparison of three image-to-video models on one shot | Veo 3.1 Lite, Kling 4.0 Flash, Seedance 2.5 Flash, all on fal | $1.69 |
-| Movement: 37 more clips and two retakes (the 38th clip is the Veo clip of the comparison) | Veo 3.1 Lite on fal, 1080p, no sound, $0.05 a second | $8.00 |
-| Recordings of three instruments and a background | Lyria 3 on fal, four recordings | $0.16 |
-| Two more image-to-video models tried on one shot after the film was assembled (not in the film) | HappyWan and Seedance 2.5, both on fal, 720p | $2.09 |
-| Twelve comparison pictures for version 1 (not in the film) | Seedream 5.5 on fal | $0.36 |
-| Subject research, prompts, code, edit | Claude (Claude Code) | not counted |
+## How it works
 
-Version 3 cost $9.85 in generation calls; with the comparison pictures of version 1 and the two later model
-trials, the project stands at $12.30.
+1. **Measure a reference film.** Where the cuts are, where the horizon sits, how shots move, how far the
+   picture jumps at a cut. Two independent cut lists must agree to the frame.
+2. **Choose subjects, write prompts.** Each subject names what must stay visible and what to avoid.
+3. **Generate stills.** Checked against photographs of the real thing. No lettering, no faces.
+4. **Lock the horizon.** Find the outline in each still and work out the crop that puts its top on the line.
+   Scale and shift only.
+5. **Make them move.** One image-to-video clip per shot, camera locked, one strong movement.
+6. **Cut to a beat.** An edit list in JSON: shots, lengths, grade, push-in, turn.
+7. **Titles.** Drawn by code as their own layer. Nothing on screen is generated lettering.
+8. **Join.** Hard cuts only. Then measure the joined film, not the parts.
+9. **Score.** Four gates before a person hears it.
+10. **Loudness and quality check.** About -14 LUFS, no flashing risk, every flag explained.
+11. **Watch.** Normal speed, sound on. No measurement replaces this.
 
-Every paid call goes through `tools/fal_client.py`, which looks up the price first, refuses to pass a cap per
-batch, and writes a line to `costs/cost_log.jsonl` as soon as the service has accepted the request.
+## What I used
 
-All pictures and all movement in the film are generated by AI, and so are the instrument recordings the sound
-is cut from. No face of a person is shown, and nothing on screen is generated lettering: every letter is drawn
-by code.
+- **Claude Code** as the agent, and a second agent session that made the stills with the image tool in Codex.
+- **fal** for the paid models: Veo 3.1 Lite for every clip in the film, Lyria 3 and ElevenLabs Music for the
+  music, an audio-understanding model for the blind listening, and six more models that were tried and not
+  kept.
+- **PostLumina** for every media job: cut detection, crops, joins, loudness, quality checks, reading the sung
+  words. It is a desktop media tool I am building, and this film was also a field test for it. What it could
+  not do is listed next to what it did.
+- **ffmpeg**, **Python** with numpy and pillow, and the MaruBuri typeface by NAVER (SIL Open Font License).
 
-## Status
+Each one, with what it did here and what it cost: [docs/STACK.md](docs/STACK.md).
 
-Version 3 is assembled: 38 shots, 502 frames, 20.08 seconds, with sound (`edits/cut-v3.json`,
-`edits/sound-v1.json`).
+## What is in this repository
 
-Checked: the 37 cuts are on the frames of the edit list; the top of every arc sits on the line, within the
-tolerance of rule 3 in `docs/rules.md` (ten shots carry a height correction); PostLumina's QC reports no
-flashing risk, no repeated or dropped frames and no black or frozen picture.
+```
+AGENTS.md          how an agent makes a new film with this repo
+tools/             the tools, with a catalog in tools/README.md
+tests/             pytest suite for the tools
+prompts/           subject lists, picture, motion and music prompts, every version
+edits/             edit lists, lock recipes, scores, every version
+costs/             cost_log.jsonl: every paid call, one line each
+docs/              FINALISTS, PIPELINE, PITFALLS, COSTS, STACK, rules, worklog, results/
+history/builders/  one-off scripts that built particular versions, kept as a record
+```
 
-Open:
+Pictures, clips, sound and renders are not in git. The finished films are on the Releases page.
 
-- Nobody has listened to it yet. The sound was built and measured (-17.2 LUFS, true peak -1.0 dBTP), not
-  heard, and whether the music is good is for a person to say.
-- QC reads the drum strokes that fall on cuts as clicks. They are left as they are until someone has listened.
-- The film is about 3 dB quieter than web video usually is. For posting there is a second file,
-  `cut-v3-x.mp4`: the same picture, untouched, with the sound 3.25 dB louder and a limiter at -1.5 dBFS
-  (-14.1 LUFS, true peak -1.5 dBTP). The limiter works on seven strokes, 0.06 % of the running time.
+## Not affiliated with Anthropic
+
+The way of cutting follows Anthropic's launch film for Claude Opus 5.5: hard cuts only, one horizon locked on
+the same line in every shot, single words standing on that line. The agent measured that film and took the
+numbers of its cut from it. None of its pictures, sound or words are used here, and this project has no
+connection with Anthropic.
+
+## AI-generated content
+
+All pictures, all movement and all music in the film are generated by AI models (listed in
+[docs/STACK.md](docs/STACK.md)). No face of a person is shown. Every letter on screen is drawn by code. The
+sung words are old Korean exclamations, each checked in the Standard Korean Language Dictionary.
+
+## License
+
+Code: MIT (see [LICENSE](LICENSE)). Documentation, prompts and edit lists: CC BY 4.0. The films and pictures
+made by the models are not covered by either license; the terms of the models listed in
+[docs/STACK.md](docs/STACK.md) apply to them.

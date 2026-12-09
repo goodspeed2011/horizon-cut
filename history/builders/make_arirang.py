@@ -1,5 +1,5 @@
 """Write edits/sound-v5.json: the score of version 3 with its zither riff replaced by the refrain of Arirang.
-Run from the repository root:  python tools/gauges/make_arirang.py edits/sound-v3.json edits/sound-v5.json"""
+Run from the repository root:  python history/builders/make_arirang.py edits/sound-v3.json edits/sound-v5.json"""
 import json, pathlib, sys
 
 src, dst = (pathlib.Path(a) for a in sys.argv[1:3])

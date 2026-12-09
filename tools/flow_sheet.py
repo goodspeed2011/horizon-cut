@@ -1,17 +1,27 @@
-"""What moves inside each shot of a film, and how: slide, turn, push in.
+"""What moves inside each shot of a film, and how: slide, turn, push in, above and below the middle line.
 
-    PYTHONPATH=tools python tools/gauges/flow_sheet.py FILM.mp4 SHOTS.json OUT_PREFIX [--gap 6]
+    python tools/flow_sheet.py FILM.mp4 SHOTS.json OUT_PREFIX [--gap 6]
+    python tools/flow_sheet.py renders/reference.mp4 reference-shots.json flow/reference
 
-SHOTS.json: a list of [start_frame, end_frame) pairs (or objects with start_frame / end_frame, or a cut list
-with `shots` holding `frames`). For every shot two frames `gap` apart round its middle are compared patch by
-patch (phase correlation), separately above and below the middle line, and a slide + turn + zoom is fitted to
-the patches. Rates are per second, lengths in pixels of a 1920-wide picture. Writes OUT_PREFIX.json and
-OUT_PREFIX-N.jpg (the middle frame of each shot with the patch movement drawn, enlarged 4 times).
-Run from the repository root with tools on PYTHONPATH: it uses tools/frames.py.
+Use it to measure how the shots of a reference film move (stage "measure the reference"), and to check that
+your own film moves the same way.
+
+In: a film (anything ffmpeg reads) and its shots, as JSON: a list of [start_frame, end_frame) pairs, or of
+objects with "start_frame" / "end_frame", or an edit list with "shots" holding "frames".
+
+How: for every shot two frames --gap frames apart round its middle are compared patch by patch (phase
+correlation of 96-pixel patches at 480 wide), separately above and below the middle line, and a slide + turn +
+zoom is fitted to the patch moves, dropping outliers. Rates are per second, lengths in pixels of a 1920-wide
+picture.
+
+Out: OUT_PREFIX.json ({"film", "fps", "shots": [{"shot", "start", "frames", "compared", "above", "below", "all",
+"patch_speed_px_s"}]}) and OUT_PREFIX-1.jpg, -2.jpg, ... (the middle frame of each shot with the patch moves
+drawn four times longer, 24 shots a sheet). It stops if OUT_PREFIX.json exists. One line per shot is printed.
 """
+import argparse
 import json
 import math
-import sys
+import pathlib
 
 import numpy as np
 from PIL import Image, ImageDraw
@@ -99,7 +109,7 @@ def fit(points, moves, weights):
 
 
 def read_shots(path, total):
-    d = json.load(open(path))
+    d = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     if isinstance(d, dict) and "shots" in d:
         d = d["shots"]
     out, f = [], 0
@@ -114,12 +124,16 @@ def read_shots(path, total):
     return [(a, min(b, total)) for a, b in out if a < total]
 
 
-def main():
-    args = sys.argv[1:]
-    gap = 6
-    if "--gap" in args:
-        i = args.index("--gap"); gap = int(args[i + 1]); args = args[:i] + args[i + 2:]
-    film, shots_path, prefix = args
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("film", help="video file")
+    ap.add_argument("shots", help="JSON list of shots, or an edit list")
+    ap.add_argument("prefix", help="OUT_PREFIX: writes OUT_PREFIX.json and OUT_PREFIX-N.jpg")
+    ap.add_argument("--gap", type=int, default=6, help="frames between the two frames compared (default 6)")
+    a = ap.parse_args(argv)
+    film, shots_path, prefix, gap = a.film, a.shots, a.prefix, a.gap
+    if pathlib.Path(prefix + ".json").exists():
+        raise SystemExit(f"{prefix}.json exists")
     info = probe(film)
     frames = [gray(f) for f in iter_frames(film, width=W)]
     colour = {}
@@ -136,17 +150,17 @@ def main():
     for i, f in enumerate(iter_frames(film, width=W)):
         if i in want:
             colour[i] = f.copy()
-    h = frames[0].shape[0]
+    h, w = frames[0].shape                   # a film narrower than W is read at its own width
     fps = info["fps"]
-    k = 1920.0 / W
+    k = 1920.0 / w
     result, tiles = [], []
     for idx, (a, b, f0, f1) in enumerate(plan):
         A, B = frames[f0], frames[f1]
         dt = (f1 - f0) / fps
         pts, mv, wt, where = [], [], [], []
-        for x, y in patches(h, W):
+        for x, y in patches(h, w):
             dx, dy, c = shift_between(A[y:y + PATCH, x:x + PATCH], B[y:y + PATCH, x:x + PATCH])
-            cx, cy = x + PATCH / 2 - W / 2, y + PATCH / 2 - h / 2
+            cx, cy = x + PATCH / 2 - w / 2, y + PATCH / 2 - h / 2
             pts.append((cx, cy)); mv.append((dx, dy)); wt.append(c if c > 1.0 else 0.0)
             where.append("below" if cy > 0 else "above")
         row = {"shot": idx + 1, "start": a, "frames": b - a, "compared": [f0, f1]}
@@ -177,19 +191,20 @@ def main():
         for (cx, cy), (dx, dy), w_ in zip(pts, mv, wt):
             if w_ <= 0:
                 continue
-            x0, y0 = cx + W / 2, cy + h / 2
+            x0, y0 = cx + w / 2, cy + h / 2
             dr.line([x0, y0, x0 + dx * 4, y0 + dy * 4], fill=(255, 255, 0), width=2)
             dr.ellipse([x0 - 2, y0 - 2, x0 + 2, y0 + 2], fill=(255, 0, 0))
         dr.text((6, 4), f"{idx + 1}", fill=(255, 255, 255))
         tiles.append(im)
-    json.dump({"film": film.split("/")[-1], "fps": fps, "shots": result}, open(prefix + ".json", "w"), indent=1)
+    pathlib.Path(prefix + ".json").write_text(json.dumps({"film": pathlib.Path(film).name, "fps": fps, "shots": result},
+                                                        indent=1), encoding="utf-8")
     cols, per = 4, 24
     for n in range(0, len(tiles), per):
         part = tiles[n:n + per]
         rows_n = (len(part) + cols - 1) // cols
-        sheet = Image.new("RGB", (cols * W, rows_n * h))
+        sheet = Image.new("RGB", (cols * w, rows_n * h))
         for i, t in enumerate(part):
-            sheet.paste(t, ((i % cols) * W, (i // cols) * h))
+            sheet.paste(t, ((i % cols) * w, (i // cols) * h))
         sheet.save(f"{prefix}-{n // per + 1}.jpg", quality=88)
     for r in result:
         def s(p):

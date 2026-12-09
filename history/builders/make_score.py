@@ -1,6 +1,6 @@
 """Write a draft of the v2 score with a few knobs, build it and profile it. Scratch helper.
 Run from the repository root:
-    GAUGE_SCRATCH=<folder> python tools/gauges/make_score.py NAME ['{"knob": value}']
+    GAUGE_SCRATCH=<folder> python history/builders/make_score.py NAME ['{"knob": value}']
 
 The draft score (score-NAME.json) and its sound (draft-NAME.wav) go into <folder>; without GAUGE_SCRATCH that is
 the system's temporary folder. A draft sound that exists is not replaced: give the next draft another name."""
@@ -45,4 +45,4 @@ if __name__ == "__main__":
     if out.exists(): raise SystemExit(f"{out} exists; give the draft another name")
     (S / f"score-{name}.json").write_text(json.dumps(sc, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, "tools/sound.py", "edits/cut-v3.json", str(S / f"score-{name}.json"), "--raw", "media/sound-raw", "--out", str(out)], check=True, stdout=subprocess.DEVNULL)
-    subprocess.run([sys.executable, str(HERE / "sound_profile.py"), str(out), "edits/cut-v3.json"], check=True)
+    subprocess.run([sys.executable, str(HERE.parents[1] / "tools" / "sound_profile.py"), str(out), "edits/cut-v3.json"], check=True)

@@ -1,6 +1,6 @@
 """Write a draft of the version 3 score: a modern beat made in code under the old instruments. Scratch helper.
 Run from the repository root:
-    GAUGE_SCRATCH=<folder> python tools/gauges/make_fusion.py NAME ['{"knob": value}']
+    GAUGE_SCRATCH=<folder> python history/builders/make_fusion.py NAME ['{"knob": value}']
 
 The draft score (fusion-NAME.json) and its sound (fusion-NAME.wav) go into <folder>; without GAUGE_SCRATCH that is
 the system's temporary folder. A draft sound that exists is not replaced: give the next draft another name."""
@@ -87,5 +87,5 @@ if __name__ == "__main__":
     if out.exists(): raise SystemExit(f"{out} exists; give the draft another name")
     (S / f"fusion-{name}.json").write_text(json.dumps(sc, ensure_ascii=False, indent=1))
     subprocess.run([sys.executable, "tools/sound.py", "edits/cut-v5.json", str(S / f"fusion-{name}.json"), "--raw", "media/sound-raw", "--out", str(out)], check=True, stdout=subprocess.DEVNULL)
-    subprocess.run([sys.executable, str(HERE / "sound_profile.py"), str(out), "edits/cut-v5.json"], check=True)
+    subprocess.run([sys.executable, str(HERE.parents[1] / "tools" / "sound_profile.py"), str(out), "edits/cut-v5.json"], check=True)
     subprocess.run([sys.executable, "tools/beat.py", "edits/cut-v5.json", "--sound", str(out)], check=True)

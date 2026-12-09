@@ -102,3 +102,50 @@ def test_the_log_knows_which_requests_it_has_already_costed(fal):
     assert not fc.logged("https://q/requests/r1")
     fc.log_cost("some/model", 4, "shot", "batch", request="https://q/requests/r1")
     assert fc.logged("https://q/requests/r1") and not fc.logged("https://q/requests/r2")
+
+
+@pytest.fixture
+def no_key(tmp_path, monkeypatch):
+    """A repository root with no key in it, and no key in the environment."""
+    root = tmp_path / "repo"
+    root.mkdir()
+    monkeypatch.setattr(fc, "ROOT", root)
+    monkeypatch.delenv("FAL_KEY", raising=False)
+    monkeypatch.delenv("FAL_ENV_FILE", raising=False)
+    return root
+
+
+def test_the_key_in_the_environment_comes_first(no_key, tmp_path, monkeypatch):
+    named = tmp_path / "named.env"
+    named.write_text("FAL_KEY=from-named-file\n")
+    (no_key / ".env").write_text("FAL_KEY=from-root-file\n")
+    monkeypatch.setenv("FAL_ENV_FILE", str(named))
+    monkeypatch.setenv("FAL_KEY", "from-environment")
+    assert fc._load_key() == "from-environment"
+
+
+def test_the_file_named_by_FAL_ENV_FILE_comes_before_the_one_in_the_root(no_key, tmp_path, monkeypatch):
+    named = tmp_path / "named.env"
+    named.write_text("OTHER=1\nFAL_KEY='from-named-file'\n")
+    (no_key / ".env").write_text("FAL_KEY=from-root-file\n")
+    monkeypatch.setenv("FAL_ENV_FILE", str(named))
+    assert fc._load_key() == "from-named-file"
+
+
+def test_the_env_file_in_the_repository_root_is_read_last(no_key, tmp_path, monkeypatch):
+    (no_key / ".env").write_text("FAL_KEY=from-root-file\n")
+    assert fc._load_key() == "from-root-file"
+    monkeypatch.setenv("FAL_ENV_FILE", str(tmp_path / "missing.env"))      # a named file that is not there
+    assert fc._load_key() == "from-root-file"
+
+
+def test_no_file_outside_the_repository_is_searched_unless_it_is_named(no_key, tmp_path, monkeypatch):
+    assert list(fc._env_files()) == [no_key / ".env"]
+    named = tmp_path / "named.env"
+    monkeypatch.setenv("FAL_ENV_FILE", str(named))
+    assert list(fc._env_files()) == [named, no_key / ".env"]
+
+
+def test_a_missing_key_is_an_error_that_says_where_to_put_it(no_key):
+    with pytest.raises(fc.FalError, match="FAL_ENV_FILE"):
+        fc._load_key()

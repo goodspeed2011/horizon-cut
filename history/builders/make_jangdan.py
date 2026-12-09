@@ -1,6 +1,6 @@
 """Write edits/sound-v4.json: the score of version 3 played the Korean way.
 Run from the repository root:
-    PYTHONPATH=tools python tools/gauges/make_jangdan.py edits/sound-v3.json edits/sound-v4.json media/sound-raw"""
+    PYTHONPATH=tools python history/builders/make_jangdan.py edits/sound-v3.json edits/sound-v4.json media/sound-raw"""
 import json, pathlib, sys
 import numpy as np
 import sound as sd

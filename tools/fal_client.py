@@ -6,7 +6,7 @@ The API key is never logged or put in an exception.
 Key lookup, in order:
   1. the FAL_KEY environment variable
   2. a FAL_KEY=... line in the file named by FAL_ENV_FILE
-  3. a FAL_KEY=... line in ../private/.env or ./.env, relative to the repository root
+  3. a FAL_KEY=... line in ./.env in the repository root (git ignores that file; never commit a key)
 
 Cap: FAL_BATCH_CAP_USD (default 2.0) per batch name. A call that would pass the cap raises BudgetError
 before anything is sent.
@@ -46,7 +46,6 @@ def _env_files():
     named = os.environ.get("FAL_ENV_FILE")
     if named:
         yield pathlib.Path(named)
-    yield ROOT.parent / "private" / ".env"
     yield ROOT / ".env"
 
 
@@ -62,7 +61,7 @@ def _load_key() -> str:
             if line.startswith("FAL_KEY="):
                 return line.split("=", 1)[1].strip().strip("'\"")
     raise FalError("FAL_KEY not found: set the FAL_KEY environment variable, or put a FAL_KEY=... line in a "
-                   "file and name it with FAL_ENV_FILE")
+                   "file and name it with FAL_ENV_FILE, or in .env in the repository root")
 
 
 def _scrub(s: str) -> str:

@@ -4,16 +4,18 @@ How to make a film of this kind again, and the mistakes not to repeat.
 
 The kind of film: still pictures made by an image model, made to move by an image-to-video model, every shot
 locked so that one convex arc sits at the same place in the frame, hard cuts on a beat, lettering drawn by code,
-and a score. This file is written from one such film, "Korea": 39 beats of 16 frames at 25 frames a second,
+and a score. In editing terms it is a match-cut film: every cut is a graphic match cut on a horizon line that
+all shots share. This file is written from one such film, "Korea": 39 beats of 16 frames at 25 frames a second,
 624 frames, 24.96 seconds. An AI agent did the work for one person, the maker, who watched, listened, approved
 every spend and decided.
 
 The way of cutting follows Anthropic's launch film for Claude Opus 5.5. None of its pictures, sound or words are
 used, and this project has no connection with Anthropic.
 
-Other files: `docs/worklog.md` is the full history, one row per step, with every cost and every finding.
+Other files: `docs/worklog.md` is the full history, one entry per step, with every cost and every finding.
 `docs/rules.md` has what was measured in the reference film and the rules taken from it. `docs/REPLICATE.md` has
-the exact commands of version 3. The numbers in this file are taken from those, from the tools' own
+the exact commands of version 3. `docs/FINALISTS.md` lists the files that make the two finalists, versions 6 and
+10, and the commands that build them. The numbers in this file are taken from those, from the tools' own
 descriptions, from `prompts/`, `edits/` and `costs/cost_log.jsonl`, and from our working notes.
 
 1. What you need
@@ -32,7 +34,7 @@ descriptions, from `prompts/`, `edits/` and `costs/cost_log.jsonl`, and from our
 | `ffmpeg` and `ffprobe` on the path | the tools read frames and sound through them | |
 | PostLumina | all handling of pictures, clips, sound and films | see below |
 | An image model | the stills | any model; ours came through a subscription, at no cost per picture |
-| An account with a hosted model service (fal) | clips, music, the listening model | the key in the environment variable `FAL_KEY`, or in a file named by `FAL_ENV_FILE`; never in the repository |
+| An account with a hosted model service (fal) | clips, music, the listening model | the key is looked for in the environment variable `FAL_KEY`, then in the file named by `FAL_ENV_FILE`, then in a `.env` file in the repository root, which git ignores; a key is never committed |
 | A serif font file for the language of the titles | the lettering | its path is given to `tools/titles.py`; the file is not in the repository |
 
 ```
@@ -40,8 +42,7 @@ python -m venv .venv && .venv/bin/pip install numpy pillow pytest
 .venv/bin/python -m pytest -q
 ```
 
-The tests are in `tests/`, and `pyproject.toml` puts `tools/` on their path. The suite stood at 283 tests when
-version 10 was made; `tests/test_lay_piece.py` was added after that.
+The tests are in `tests/`, and `pyproject.toml` puts `tools/` on their path. The suite has over 300 tests.
 
 Pictures, clips and sound live in `media/` and finished films in `renders/`. Both are kept out of git. In
 PostLumina the project folder is `media/`.
@@ -105,10 +106,10 @@ pitfalls we hit there.
 | A second opinion on the cuts | `tools/cuts.py`: the change of mean grey level from frame to frame |
 | Where is the arc | `tools/arc.py`, run by `tools/measure_film.py` on the first, middle and last frame of each shot; `--sheet` writes a picture for checking by eye |
 | Does a shot move at all | `tools/cuts.py`, `local_steps`: the largest change in any block of 30 x 30 pixels |
-| How does it move | `tools/gauges/flow_sheet.py`: slide, turn and growth of the picture above and below the middle line |
+| How does it move | `tools/flow_sheet.py`: slide, turn and growth of the picture above and below the middle line |
 | How far does the picture jump at a cut | `tools/cut_contrast.py`: colour and lightness of neighbouring shots |
 | Does it keep a beat | `tools/beat.py`: the beat that fits its cuts best, and where the strokes of its sound fall |
-| What does its sound do, in numbers | `tools/gauges/sound_profile.py`: level by time, energy by band, strokes, build |
+| What does its sound do, in numbers | `tools/sound_profile.py`: level by time, energy by band, strokes, build |
 | Flashing risk, loudness | PostLumina `run_qc` |
 
 **Out.** A table of numbers and the rules taken from them: `docs/rules.md`.
@@ -443,7 +444,7 @@ at normal speed with the sound on. The measurements do not replace that.
 - `costs/cost_log.jsonl`: one line per paid call, written by `tools/fal_client.py` as soon as the service has
   accepted the request. The addresses of the requests go into `costs/requests.local.jsonl`, which stays out of
   git.
-- `docs/worklog.md`: one row per step. What changed, what it cost, which PostLumina jobs ran, what was found,
+- `docs/worklog.md`: one entry per step. What changed, what it cost, which PostLumina jobs ran, what was found,
   and what could not be verified.
 - PostLumina's own history, with `record_external_work` for everything done outside it: the lock recipe, the
   generation calls, the lettering layer, the built sound, downloads.
@@ -466,7 +467,7 @@ sent.
 | Seedance 2.5 | `bytedance/seedance-2.5/us/image-to-video` | one clip of 4 s at 1280 x 720 on the wafer shot | $0.0214 per thousand tokens, counted as $0.473 a second | 1, $1.89 | Not adopted. The steadiest of all (the top sank 6 px in four seconds), but a white glare crossed the wafer and its colours faded, and it was the softest: 3 Mbit/s as delivered |
 | Lyria 3 | `fal-ai/lyria3` | six raw recordings of single instruments and a background; two whole pieces | $0.04 a call, about half a minute of sound | 9, $0.36 | Kept for raw recordings: the score of version 6 is cut from them. One request was refused by the content check and is counted. Its two whole pieces were not laid on the film |
 | Lyria 3.5 | `google/lyria-3.5` | five whole pieces from a prompt | $0.10 a piece | 5, $0.50 | Two became candidates a and b of version 9, rejected by ear. Two belong to a round that was stopped. Of the one with a voice, speech-to-text caught one garbled line |
-| ElevenLabs Music v2.5 | `elevenlabs/music/v2.5` | two whole pieces from a plan of sections with lengths | $0.60 a minute: $0.28 for 27.92 s, $0.32 for 32 s | 2, $0.60 | The first was candidate c of version 9, rejected with the others. The second, with lyric lines in the plan, is the score of version 10, waiting for the maker's verdict |
+| ElevenLabs Music v2.5 | `elevenlabs/music/v2.5` | two whole pieces from a plan of sections with lengths | $0.60 a minute: $0.28 for 27.92 s, $0.32 for 32 s | 2, $0.60 | The first was candidate c of version 9, rejected with the others. The second, with lyric lines in the plan, is the score of version 10, one of the two finalists |
 | A listening model | `fal-ai/audio-understanding` | nine blind listenings | $0.01 per 5 seconds of sound | 9, $0.47 | Kept as a gate for scores, with the limits given in section 5 |
 
 Spent, by batch:
@@ -497,86 +498,35 @@ job number and was sent again; the log has one charge for it, and the bill of th
 
 ## 4. Tools
 
-Every file in `tools/`, by stage. The first lines of each file say more.
+`tools/README.md` lists every tool by stage: what problem it solves, the command, what it reads and writes, and
+whether it costs money. In short:
 
-Measuring:
+- Measuring (`measure_film.py`, `flow_sheet.py`, `sound_profile.py`, `cut_contrast.py`, `beat.py`, `pulse.py`,
+  `hear.py`, `track_clip.py`, `measure_clip.py`) prints numbers and writes nothing into the work, so it can be
+  run on any film, ours or the reference.
+- Only `gen_seedream.py`, `gen_video.py`, `gen_music.py` and `blind_listen.py` cost money. All four go through
+  `fal_client.py`, which prices each call, holds it to a cap per batch and logs it.
+- The edit list (`edits/cut-v6.json` is the reference) drives the rest: `clip_window.py`, `film_graph.py`,
+  `titles.py`, `sound.py`, `contact_sheet.py`. Its fields are described in `tools/README.md`.
 
-| File | What it does |
-|---|---|
-| `frames.py` | Reads frames out of a video file with ffmpeg, without writing anything |
-| `arc.py` | Finds the arc in a frame: its highest point and its radius |
-| `cuts.py` | Frame-to-frame change: where the cuts are, and how much each shot moves |
-| `measure_film.py` | Measures a film shot by shot: length, movement, where the arc sits, the jump at every cut |
-| `cut_contrast.py` | How far the picture jumps at every cut, and an order of the shots that makes the jumps larger |
-| `beat.py` | Where the cuts of an edit list fall on the beat, which beat fits a list of cuts best, and whether the sound strikes on beats and cuts |
-| `pulse.py` | Where the beats of a piece of music fall: its tempo, its first beat, its bars, and what each beat holds |
-| `contact_sheet.py` | One picture with a frame of every shot of a finished film; with `--strip`, the band round the line at full size |
-
-Prompts and stills:
-
-| File | What it does |
-|---|---|
-| `prompt_sheet.py` | Turns the list of subjects into image prompts with one wording for the framing and the rules |
-| `gen_seedream.py` | Makes candidate pictures with Seedream 5.5, one per subject, through the cost guard |
-| `score_page.py` | A local page for scoring candidate pictures one at a time, shuffled and without file names |
-| `score_page.html` | The page that `score_page.py` serves |
-
-Lock:
-
-| File | What it does |
-|---|---|
-| `lock.py` | The crop that puts the top of a picture's arc on the line, by scale and shift only |
-| `lock_recipe.py` | Works out the lock crop for a set of stills, writes it as a recipe and says what is wrong with each picture |
-| `backdrop.py` | Continues the flat backdrop of a picture upward, so that a high arc needs less enlargement |
-
-Movement and edit:
-
-| File | What it does |
-|---|---|
-| `gen_video.py` | Turns locked start frames into clips with an image-to-video model, through the cost guard |
-| `clip_window.py` | Chooses, for every shot, the run of frames of its clip that goes into the film, and reads the arc again there |
-| `film_graph.py` | Writes the filter graphs that turn the clips into the film, for PostLumina `expression` jobs: runs of frames, crop, grade, push, turn, loop, lettering, grain |
-
-Lettering:
-
-| File | What it does |
-|---|---|
-| `titles.py` | Draws the lettering of the film as its own transparent layer, one frame per film frame |
-| `render_cut.py` | Renders a cut file of stills to a film or to single frames. Used for versions 1 and 2 |
-| `wordmark.py` | The geometry of the closing wordmark of versions 1 and 2, drawn with plain strokes |
-
-Sound:
-
-| File | What it does |
-|---|---|
-| `gen_music.py` | Makes raw recordings or whole pieces with a music model, one file per entry of a sound list, through the cost guard |
-| `sound.py` | Builds the sound of the film from a score: single strokes and notes on cuts and beats, stretches of a recording, bent notes, a drum machine and bass made in code, a room |
-
-Money:
-
-| File | What it does |
-|---|---|
-| `fal_client.py` | The cost guard: prices every call before it runs, holds it to a cap per batch, writes it to the cost log, and can collect a result that was paid for and lost |
-| `fal_schema.py` | Prints the input fields of a model on fal from its public schema. No key needed |
-
-`tools/gauges/` holds helper scripts written for one question or one file; `tools/gauges/README.md` lists them.
-Those named in this file: `flow_sheet.py` and `sound_profile.py` (stage 2.1), `make_kscore.py`, `blind_listen.py`
-and `hear.py` (section 5).
+Scripts that wrote one file of this film and are not maintained (the builders of `edits/cut-v5.json` and of the
+scores of versions 2 to 5) are kept in `history/builders/`, with a README that says which file each wrote.
 
 ## 5. The score
 
 Most rounds were lost here. The picture has stood since version 6. Four more versions changed only the score:
-three were rejected by ear and the fourth is waiting.
+three were rejected by ear, and the fourth, version 10, is one of two finalists: the maker could not choose
+between it and version 6.
 
 | Film version | Score | What it is | What became of it |
 |---|---|---|---|
-| 3 | `edits/sound-v1.json` | single recorded strokes laid on the cuts: a plucked note on every cut, a drum where each word enters, a gong on the title, over a quiet background | measured, not heard; the film was found not gripping |
+| 3 | `edits/sound-v1.json` | single recorded strokes laid on the cuts: a plucked note on every cut, a drum where each word enters, a gong on the title, over a quiet background | measured, not heard; the film was rejected for lacking tension |
 | 4 | `edits/sound-v2.json` | a low drum stroke on every cut, light strokes between the cuts, a held low tone, a rush of noise into the title | no pulse; the maker found it did not sound Korean |
-| 5 and 6 | `edits/sound-v3.json` | a beat made in code under a zither riff put together from single recorded notes, with drums and gongs | accepted by the maker; it stands |
-| 7 | `edits/sound-v4.json` | the same, with a drum cycle in three, a three-tone mode and bent notes, written from what is known of the music | rejected by ear: it thuds and is not pleasant |
-| 8 | `edits/sound-v5.json` | score 3 with the zither playing the refrain of a folk song, taken from a written score | rejected: no better than version 6 |
+| 5 and 6 | `edits/sound-v3.json` | a beat made in code under a zither riff put together from single recorded notes, with drums and gongs | accepted by the maker; version 6 is one of the two finalists |
+| 7 | `edits/sound-v4.json` | the same, with a drum cycle in three, a three-tone mode and bent notes, written from what is known of the music | rejected on listening: mechanical, monotonous percussion |
+| 8 | `edits/sound-v5.json` | score 3 with the zither playing the refrain of a folk song, taken from a written score | rejected: no improvement on version 6 |
 | 9 a, b, c | `edits/sound-v6-a.json`, `-b`, `-c` | whole pieces played by music models from our own descriptions, laid on the film's beat | all three rejected; the maker asked for a real reference |
-| 10 | `edits/sound-v7.json` | a piece with a singer, after two published references were measured | waiting for the maker |
+| 10 | `edits/sound-v7.json` | a piece with a singer, after two published references were measured | the other finalist: the maker could not choose between it and version 6 |
 
 ### 5.1 Do not compose from text
 
@@ -589,10 +539,11 @@ The rule that came out of it:
 
 1. Find a real published piece that does what the score should do. Give the maker two or three to hear and say
    which one you would follow and why.
-2. Get the maker's consent before downloading anything: file, source, size. Keep the files outside the
-   repository. Nothing of a reference goes into the film.
+2. Ask the maker before downloading anything: file, source, size. Use only a copy the maker is allowed to
+   analyse. Keep the files outside the repository. A reference is measured only: nothing of it goes into the
+   film.
 3. Measure the reference: tempo and bars (`tools/pulse.py`), sections, level by time and spectrum
-   (`tools/gauges/sound_profile.py`), loudness (PostLumina `loudness`).
+   (`tools/sound_profile.py`), loudness (PostLumina `loudness`).
 4. Only then make anything.
 
 Our two references were a 24-second teaser and a film about a city. Measured: the teaser has eleven seconds of
@@ -613,7 +564,7 @@ and an ending; sounds that do not ring false; and a place it is plainly from.
 ### 5.3 Blind listening
 
 A listening model, `fal-ai/audio-understanding`, takes a sound file and a question and answers in words. It
-costs $0.01 per 5 seconds of sound. `tools/gauges/blind_listen.py` gives each sound the same neutral question in
+costs $0.01 per 5 seconds of sound. `tools/blind_listen.py` gives each sound the same neutral question in
 seven points and tells the model nothing else:
 
 1. genre and style;
@@ -722,7 +673,7 @@ hang chosen stretches of the piece on chosen beats of the film.
    `film` is the film beat a stretch starts on, `piece` the beat of the piece it is taken from, `beats` its
    length. `gain` balances the parts against each other, `wet` puts a stretch in the room, `shift` moves a part
    whose beats lie off the line of the whole piece.
-4. `python tools/gauges/make_kscore.py edits/piece-v7.json edits/sound-vN.json` writes the score: one `span`
+4. `python tools/lay_piece.py edits/piece-v7.json edits/sound-vN.json` writes the score: one `span`
    layer of `tools/sound.py` per stretch, tuned so that a beat of the piece is as long as a beat of the film. A
    stretch starts 8 ms before its beat, so that the stroke on the beat is whole, and overlaps the stretch
    before it by a fade of 12 ms. `tests/test_lay_piece.py` checks that the specs in `edits/` give the scores
@@ -743,7 +694,7 @@ Pitfalls:
   in `tools/beat.py`). A detector written for the occasion read our two places about 30 ms early. The cut check
   showed it, and the sound was built again.
 - `tools/sound.py` drops anything that would start before time 0. The stretch at film beat 0 gets no lead-in:
-  it starts on its beat, and `make_kscore.py` leaves the 8 ms out there.
+  it starts on its beat, and `lay_piece.py` leaves the 8 ms out there.
 - Join stretches only in silence or on a beat, with a short fade. Keep the piece in its own order where
   possible. The candidates of version 9 were cut into five or six stretches each (`edits/piece-v6-a.json`,
   `-b`, `-c`), with parts left out and in one case moved; the piece of version 10 is laid almost as it was
@@ -761,7 +712,7 @@ Pitfalls:
   For the other it read 89.6 a minute, which is right, and marked the reading not usable; the last nine
   seconds of that film are silent. Tempo, bars and levels per beat come from `tools/pulse.py`.
 - Read bars or key. `tools/pulse.py` takes the bars from where the low strokes are hardest;
-  `tools/gauges/hear.py` reads the strongest tone of every half beat and the key that fits.
+  `tools/hear.py` reads the strongest tone of every half beat and the key that fits.
 - Say what a piece of music sounds like. `listen` writes down speech; given music without words it reports no
   speech. That question went to the listening model.
 - Lay single strokes on beats, bend a note, or lay bars of a piece on the beats of a film. That is
@@ -833,7 +784,8 @@ Join and checks
 
 Score
 
-- [ ] A real published reference found, heard by the maker, downloaded with consent, measured.
+- [ ] A real published reference found and heard by the maker; downloaded only after the maker agreed (name,
+      source, size); a copy the maker is allowed to analyse; measured only.
 - [ ] Sung words checked in a dictionary.
 - [ ] Tempo asked for in the prompt; real tempo read; piece tuned by cents.
 - [ ] `listen` writes down the words (free) before a blind listening is paid for.
@@ -848,7 +800,7 @@ Delivery and records
 
 - [ ] Posting file near -14 LUFS, limiter at -1.5 dBFS, measured after.
 - [ ] The maker has watched at normal speed with the sound on.
-- [ ] Cost log complete; worklog row written with cost, jobs, findings and limits.
+- [ ] Cost log complete; worklog entry written with cost, jobs, findings and limits.
 - [ ] Work done outside PostLumina entered with `record_external_work`.
 - [ ] No key, no path of the machine and no reference material in the repository.
 - [ ] Commit and publish only when the maker says so.

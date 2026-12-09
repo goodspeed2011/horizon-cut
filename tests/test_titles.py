@@ -87,3 +87,12 @@ def test_the_layer_movie_is_never_written_over_an_existing_file(tmp_path):
     out = tmp_path / "t.mov"; out.write_bytes(b"x")
     with pytest.raises(SystemExit):
         tt.main(["x.json", "--out", str(out)])
+
+
+def test_a_font_that_cannot_be_read_stops_the_tool_before_anything_is_written(tmp_path):
+    import json
+    edit = tmp_path / "cut.json"; edit.write_text(json.dumps(cut()))
+    out = tmp_path / "t.mov"
+    with pytest.raises(SystemExit, match="cannot read the font"):
+        tt.main([str(edit), "--font", str(tmp_path / "missing.otf"), "--out", str(out)])
+    assert not out.exists()

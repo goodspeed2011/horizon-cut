@@ -1,15 +1,13 @@
-"""tools/gauges/make_kscore.py: the score that lays stretches of a played piece on the beats of the film."""
+"""tools/lay_piece.py: the score that lays stretches of a played piece on the beats of the film."""
 import json
 import math
 import pathlib
-import sys
 
 import pytest
 
-ROOT = pathlib.Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools" / "gauges"))
+import lay_piece as mk
 
-import make_kscore as mk  # noqa: E402
+ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 FILM_BEAT = 16 / 25            # seconds: 16 frames at 25 a second
 PAIRS = [("piece-v6-a.json", "sound-v6-a.json"), ("piece-v6-b.json", "sound-v6-b.json"),
@@ -98,3 +96,17 @@ def test_the_beat_a_stretch_is_hung_on_falls_on_its_beat_of_the_film(piece):
         assert lands == pytest.approx(want["film"] * FILM_BEAT, abs=2e-4)
         assert layer["start"] >= 0 and layer["beats"][0] >= 0                          # nothing is laid before the film
         assert math.isclose(s["period"] / speed, FILM_BEAT, abs_tol=1e-5)
+
+
+def test_the_command_writes_the_score_and_will_not_write_over_one(tmp_path):
+    src, out = tmp_path / "spec.json", tmp_path / "score.json"
+    src.write_text(json.dumps(spec([{"film": 0, "piece": 0, "beats": 8}])), encoding="utf-8")
+    mk.main([str(src), str(out)])
+    assert json.loads(out.read_text(encoding="utf-8")) == mk.score(spec([{"film": 0, "piece": 0, "beats": 8}]))
+    with pytest.raises(SystemExit):
+        mk.main([str(src), str(out)])
+
+
+def test_another_film_beat_can_be_named():
+    made = mk.score(spec([{"film": 0, "piece": 0, "beats": 8}], period=0.5), film_beat=12 / 24)
+    assert made["layers"][0]["tune"] == 0

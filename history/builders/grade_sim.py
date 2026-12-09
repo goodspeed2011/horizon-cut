@@ -1,6 +1,6 @@
 """Scratch: what the per-shot grade (ffmpeg eq + vignette, as film_graph will write them) does to the middle frames.
 Run from the repository root:
-    GAUGE_SCRATCH=<folder> python tools/gauges/grade_sim.py TABLE.json NAME [places whose shots stay ...]
+    GAUGE_SCRATCH=<folder> python history/builders/grade_sim.py TABLE.json NAME [places whose shots stay ...]
 
 TABLE.json is {shot id: [lift, saturation, vignette]}. The middle frame of every shot of version 3 is read from
 <folder>/v3-mids.npy, an array of pictures in the order of edits/cut-v3.json, which has to be there already:

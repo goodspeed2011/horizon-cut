@@ -1,6 +1,6 @@
 """Write edits/cut-v5.json: the 38 shots on a beat of 16 frames, with holds and runs. Scratch helper.
 Run from the repository root:
-    python tools/gauges/build_cut_v5.py [--write]
+    python history/builders/build_cut_v5.py [--write]
 
 It reads edits/cut-v4.json, the finished version 4 (renders/cut-v4.mp4, for the colour of each shot) and the clips
 in media/video-raw, and two small lists kept beside this script: v5-new-clips.json (the second takes and their

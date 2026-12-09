@@ -129,6 +129,11 @@ def main(argv=None):
     for p in (args.out, args.png):
         if p is not None and p.exists():
             raise SystemExit(f"{p} exists; choose a new name")
+    if args.font:                        # read the font before anything is written, not at the first word
+        try:
+            _font(args.font, 12, args.font_index)
+        except OSError as e:
+            raise SystemExit(f"cannot read the font {args.font}: {e}")
     cut = json.loads(args.cut.read_text(encoding="utf-8"))
     if args.png is not None:
         layer(cut, args.frame, args.font, args.font_index).save(args.png)
