@@ -23,7 +23,8 @@ Only the music differs**, so this needs sound.
 
 https://github.com/user-attachments/assets/325247c4-943a-478f-b184-41ce90ce1de8
 
-The clip plays the same ten seconds twice: first with score A, then with score B.
+The clip plays the same ten seconds twice: first with score A, then with score B. The player starts muted:
+click its speaker icon to hear the music.
 
 **A (version 6).** A beat made in code, under single strokes of a gayageum, drums and gongs that a music model
 recorded and the agent laid on the beats and cuts one by one. The beat stops dead for the tiger. It is the version I
