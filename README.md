@@ -21,7 +21,7 @@ another: 모든 것에는 / 저마다의 / 결, *in everything, its own grain*.
 Ten versions were made. I got down to two and could not choose. **The picture is the same, frame for frame.
 Only the music differs**, so this needs sound.
 
-<!-- VIDEO: A/B -->
+https://github.com/user-attachments/assets/325247c4-943a-478f-b184-41ce90ce1de8
 
 The clip plays the same ten seconds twice: first with score A, then with score B.
 
@@ -35,13 +35,17 @@ a professional record.
 model called it "unmistakably from Korea" and "a professionally produced modern record". The tune moves little,
 and the voice is a model's, not a singer's.
 
-Tell me which one you would keep: reply on X, or vote in [Discussions](../../discussions).
+Tell me which one you would keep: reply to @goodspeed2011 on X, or vote in [Discussions](../../discussions/2).
 
-The two full films are on the [Releases page](../../releases).
+The two full films are below, 25 seconds each, in 720p. The 1080p files are on the [Releases page](../../releases).
 
-<!-- VIDEO: v6 -->
+**A (version 6)**
 
-<!-- VIDEO: v10 -->
+https://github.com/user-attachments/assets/d9e15370-898d-4cd5-b15e-43964b524cc9
+
+**B (version 10)**
+
+https://github.com/user-attachments/assets/fe6b6577-4e61-4c5d-a2cc-836ab40119f9
 
 ## Why I did this
 
@@ -147,7 +151,7 @@ python -m venv .venv && .venv/bin/pip install numpy pillow pytest
 .venv/bin/python -m pytest -q
 ```
 
-If you make one, open an issue with a link. I would like to see it.
+If you make one, open an issue with a link, or tag @goodspeed2011 on X. I would like to see it.
 
 ## How it works
 

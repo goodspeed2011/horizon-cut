@@ -16,7 +16,7 @@
 
 모두 열 개의 버전을 만들었습니다. 두 편까지 추렸지만 하나를 고르지 못했습니다. **화면은 프레임 하나까지 똑같습니다. 음악만 다릅니다.** 그래서 소리를 켜고 보셔야 합니다.
 
-<!-- VIDEO: A/B -->
+https://github.com/user-attachments/assets/325247c4-943a-478f-b184-41ce90ce1de8
 
 이 클립은 같은 10초를 두 번 보여 줍니다. 처음에는 음악 A, 그다음에는 음악 B가 나옵니다.
 
@@ -24,13 +24,17 @@
 
 **B(버전 10).** 음악 모델이 만든 곡 한 편입니다. 여자 목소리가 옛 추임새(얼씨구 절씨구 지화자 좋다)를 부르고, 남자가 받아 외치고(얼쑤, 좋다), 힙합 비트가 늦게 들어옵니다. 같은 청취 모델이 이 곡을 "틀림없이 한국"이라고, "전문적으로 제작된 현대 음반"이라고 했습니다. 선율은 거의 움직이지 않고, 목소리는 가수가 아니라 모델의 것입니다.
 
-어느 쪽을 남기실지 알려 주세요. X에 답글을 남기시거나 [Discussions](../../discussions)에서 투표해 주세요.
+어느 쪽을 남기실지 알려 주세요. X에서 @goodspeed2011에게 답글을 남기시거나 [Discussions](../../discussions/2)에서 투표해 주세요.
 
-두 편의 전체 영상은 [Releases 페이지](../../releases)에 있습니다.
+아래는 두 편의 전체 영상입니다. 각 25초, 720p입니다. 1080p 파일은 [Releases 페이지](../../releases)에 있습니다.
 
-<!-- VIDEO: v6 -->
+**A(버전 6)**
 
-<!-- VIDEO: v10 -->
+https://github.com/user-attachments/assets/d9e15370-898d-4cd5-b15e-43964b524cc9
+
+**B(버전 10)**
+
+https://github.com/user-attachments/assets/fe6b6577-4e61-4c5d-a2cc-836ab40119f9
 
 ## 이 일을 한 이유
 
@@ -123,7 +127,7 @@ python -m venv .venv && .venv/bin/pip install numpy pillow pytest
 .venv/bin/python -m pytest -q
 ```
 
-만드셨다면 링크와 함께 이슈를 열어 주세요. 보고 싶습니다.
+만드셨다면 링크와 함께 이슈를 열어 주시거나 X에서 @goodspeed2011을 태그해 주세요. 보고 싶습니다.
 
 ## 만드는 방법
 

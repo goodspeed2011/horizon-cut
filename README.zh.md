@@ -16,7 +16,7 @@
 
 一共做了十版。我筛到剩两版，选不出来。**画面逐帧相同，只有配乐不同**，所以要开着声音看。
 
-<!-- VIDEO: A/B -->
+https://github.com/user-attachments/assets/325247c4-943a-478f-b184-41ce90ce1de8
 
 这段视频把同样的十秒放两遍：先是配乐 A，再是配乐 B。
 
@@ -24,13 +24,17 @@
 
 **B（第 10 版）。** 音乐模型生成的一整首曲子：女声唱韩国的老感叹词（얼씨구 절씨구 지화자 좋다），男声喊着应和（얼쑤、좋다），嘻哈节拍到后面才进来。同一个听音模型说它“毫无疑问来自韩国”，是“专业制作的现代唱片”。旋律起伏很小，声音是模型的，不是歌手的。
 
-告诉我你会留哪一版：在 X 上回复，或者到 [Discussions](../../discussions) 投票。
+告诉我你会留哪一版：在 X 上回复 @goodspeed2011，或者到 [Discussions](../../discussions/2) 投票。
 
-两支完整的片子在 [Releases 页面](../../releases)。
+下面是两支完整的片子，各 25 秒，720p。1080p 的文件在 [Releases 页面](../../releases)。
 
-<!-- VIDEO: v6 -->
+**A（第 6 版）**
 
-<!-- VIDEO: v10 -->
+https://github.com/user-attachments/assets/d9e15370-898d-4cd5-b15e-43964b524cc9
+
+**B（第 10 版）**
+
+https://github.com/user-attachments/assets/fe6b6577-4e61-4c5d-a2cc-836ab40119f9
 
 ## 我为什么做这件事
 
@@ -123,7 +127,7 @@ python -m venv .venv && .venv/bin/pip install numpy pillow pytest
 .venv/bin/python -m pytest -q
 ```
 
-如果你做了一支，开个 issue 贴上链接。我想看看。
+如果你做了一支，开个 issue 贴上链接，或者在 X 上 @goodspeed2011。我想看看。
 
 ## 怎么做的
 
